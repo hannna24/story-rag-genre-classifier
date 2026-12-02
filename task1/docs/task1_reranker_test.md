@@ -121,13 +121,13 @@ outcomes; the first set had 61 items and 122). Files: `artifacts/eval/questions_
 
 ## Limits
 - 61 items, a choice among three candidates on the same items (hence the corrected threshold), questions written and checked by Claude.
-- This measures ranking only; the answers themselves are not evaluated yet.
+- This measures ranking only; the answers are evaluated in `task1_reranker_e2e.md`.
 - T4 latency only; nothing is measured on the CPU.
 
-## Decision and what is open
-- **Provisionally adopted for Task 1 (GPU): gte-reranker-modernbert-base.** Today's reranker stays until the confirmation below passes.
-- **Confirmation (our rule):** build reworded and no-name questions for the 70 paragraphs of the 170-question set that were never used,
-  and run today's search and the winner once on them. Expect the same direction; the effect is large, so about 50 paired items are enough.
+## Decision after the first run
+- **Provisionally adopted for Task 1 (GPU): gte-reranker-modernbert-base**, until the confirmation below (which it passed).
+- **Confirmation (our rule, done):** reworded and no-name questions for the 70 paragraphs of the 170-question set that were never used,
+  and today's search and the winner run once on them (45 paired items were enough; the result is below).
 - **Task 3 (CPU):** gte is smaller than today's reranker (149M against 278M parameters), so it could also be faster on the laptop, but
   that depends on a llama.cpp conversion and a CPU measurement that have not been done.
 

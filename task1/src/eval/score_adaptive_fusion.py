@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-score_adaptive_fusion.py — Task 1 experiment: is the retrieval approach of the "task1_organized" notebook better than ours?
+score_adaptive_fusion.py — Task 1 experiment: is adaptive weighted fusion better than our search?
 ==========================================================================================================================
 
 The approach (src/retrieval/adaptive_fusion.py, copied as faithfully as possible, nothing tuned): BM25 and dense search over
@@ -15,10 +15,10 @@ retrieval experiments (no GPU is needed for that): its stories are taken in the 
 
 Variants compared on the same questions
     BM25 alone / dense alone (the two ingredients, story by story)
-    fused with a fixed dense weight 1 / 3 / 5 (the notebook's own baselines)
-    ADAPTIVE with the notebook's settings (T 1.4, weights 0.5 / 5)              <- the approach
+    fused with a fixed dense weight 1 / 3 / 5 (its own baselines)
+    ADAPTIVE with its own settings (T 1.4, weights 0.5 / 5)              <- the approach
     ours: hybrid pool without a reranker / with bge-reranker-base / with gte-reranker-modernbert-base (today)
-and, as the notebook itself did, the three settings (T, w_low, w_high) re-tuned on the first half of OUR questions (the 61
+and, as the approach itself did, the three settings (T, w_low, w_high) re-tuned on the first half of OUR questions (the 61
 pairs the reranker was chosen on) and tested on the second half (the 45 held-out pairs).
 
 Usage
@@ -55,13 +55,13 @@ LABEL = {"original": "original", "reworded": "reworded", "no_name": "no name", "
 FIXED = (1, 3, 5)
 VARIANTS = ["bm25", "dense", "fixed1", "fixed3", "fixed5", "adaptive", "ours_hybrid", "ours_bge", "ours_gte"]
 NAME = {"bm25": "BM25 alone", "dense": "dense alone", "fixed1": "fused, dense weight 1", "fixed3": "fused, dense weight 3",
-        "fixed5": "fused, dense weight 5", "adaptive": "**ADAPTIVE (the notebook's approach)**",
+        "fixed5": "fused, dense weight 5", "adaptive": "**ADAPTIVE (the approach)**",
         "ours_hybrid": "ours: hybrid, no reranker", "ours_bge": "ours: + bge reranker (before)",
         "ours_gte": "ours: + gte reranker (today)"}
 # The rule (docs/task1_adaptive_fusion.md, fixed before the run): A beats B only if, on the reworded + no-name questions, hit@1 is
 # at least 5 points higher (exact McNemar p < 0.05) and on the original questions hit@1 is not more than 2 points lower.
 RULE = {"min_gain": 0.05, "p": 0.05, "orig_max_drop": 0.02}
-GRID = {"T": [1.2, 1.4, 1.6, 1.8, 2.0, 2.5], "w_low": [0.5, 1.0], "w_high": [3.0, 5.0]}  # the notebook's own grid
+GRID = {"T": [1.2, 1.4, 1.6, 1.8, 2.0, 2.5], "w_low": [0.5, 1.0], "w_high": [3.0, 5.0]}  # its own grid
 
 
 def rank_of(stories: list, gold: int) -> int:
@@ -159,7 +159,7 @@ def verdict(rows: list[dict], a: str, b: str) -> dict:
 
 
 def macro_objective(rows: list[dict], T: float, w_low: float, w_high: float) -> float:
-    """The notebook's tuning objective: mean over question types of (hit@1 + hit@5) / 2, for one setting."""
+    """The tuning objective: mean over question types of (hit@1 + hit@5) / 2, for one setting."""
     per = collections.defaultdict(list)
     for r in rows:
         fused, _ = AdaptiveFusion.fuse(r["bm25"], r["dense"], r["conf"], T, w_low, w_high)
@@ -169,7 +169,7 @@ def macro_objective(rows: list[dict], T: float, w_low: float, w_high: float) -> 
 
 
 def tune(rows: list[dict]) -> dict:
-    """The notebook's honest tuning: grid search on one half of the stories, report on the other half (here: our 61 selection pairs
+    """The honest tuning: grid search on one half of the stories, report on the other half (here: our 61 selection pairs
     / our 45 held-out pairs, which share no paragraph)."""
     tune_rows = [r for r in rows if r["split"] == "selection"]
     eval_rows = [r for r in rows if r["split"] == "held-out"]
@@ -179,7 +179,7 @@ def tune(rows: list[dict]) -> dict:
             for T, wl, wh in itertools.product(GRID["T"], GRID["w_low"], GRID["w_high"])]
     grid.sort(key=lambda g: -g["objective"])
     best = grid[0]
-    settings = {"notebook settings": SETTINGS, "tuned on our 61 pairs": {k: best[k] for k in ("T", "w_low", "w_high")},
+    settings = {"original settings": SETTINGS, "tuned on our 61 pairs": {k: best[k] for k in ("T", "w_low", "w_high")},
                 "fixed weight 1": {"T": float("inf"), "w_low": 1.0, "w_high": 1.0},
                 "fixed weight 5": {"T": float("inf"), "w_low": 5.0, "w_high": 5.0}}
     result = {}
@@ -196,13 +196,13 @@ def tune(rows: list[dict]) -> dict:
 # --------------------------------------------------------------------------- #
 def render(rows: list[dict], res: dict) -> str:
     hard = [r for r in rows if r["type"] in ("reworded", "no_name")]
-    L = ["# Retrieval approach of the notebook `task1_organized`, tested on our questions\n",
+    L = ["# Adaptive weighted fusion, tested on our questions\n",
          f"{len(rows)} questions = {sum(r['type'] == 'original' for r in rows)} original + {sum(r['type'] == 'reworded' for r in rows)} reworded + "
          f"{sum(r['type'] == 'no_name' for r in rows)} no-name phrasings of the same paragraphs. Nothing was re-chunked or re-embedded. "
          "hit@1 = the right STORY is first, hit@5 = it is among the first five (the approach finds stories, not passages).\n",
          "## Verdict by the rule fixed before the run\n"]
-    for key, text in (("vs_ours_gte", "Is the notebook's approach better than today's pipeline (hybrid + gte reranker)?"),
-                      ("vs_fixed1", "Does adaptive weighting beat equal weights (the notebook's own baseline) on our questions?")):
+    for key, text in (("vs_ours_gte", "Is adaptive weighted fusion better than today's pipeline (hybrid + gte reranker)?"),
+                      ("vs_fixed1", "Does adaptive weighting beat equal weights (its own baseline) on our questions?")):
         v = res["verdicts"][key]
         if not v["computed"]:
             L.append(f"- {text} **not computed** (the saved results of our pipeline were not found).")
@@ -240,17 +240,17 @@ def render(rows: list[dict], res: dict) -> str:
         conf[r["type"]].append(r["conf"])
     L += ["", "## How often BM25 is confident (the dial of the approach)\n",
           f"Confidence = best story score / second-best; at least {SETTINGS['T']} means the dense list gets weight {SETTINGS['w_low']}, otherwise {SETTINGS['w_high']}. "
-          "The notebook's medians on its own questions: original named 1.89, unnamed 1.59, thematic 1.41, paraphrased about 1.1.\n",
+          "The median confidence on its own questions: original named 1.89, unnamed 1.59, thematic 1.41, paraphrased about 1.1.\n",
           "| Question type | median confidence | share with BM25 trusted |", "|---|---|---|"]
     for t in TYPES:
         if conf[t]:
             L.append(f"| {LABEL[t]} | {statistics.median(conf[t]):.2f} | {pct(np.mean([c >= SETTINGS['T'] for c in conf[t]]))} |")
     tu = res["tuning"]
-    L += ["", "## The notebook's tuning, redone on our data (grid on the 61 selection pairs, report on the 45 held-out pairs)\n"]
+    L += ["", "## The tuning, redone on our data (grid on the 61 selection pairs, report on the 45 held-out pairs)\n"]
     if tu["computed"]:
         b = tu["best"]
         L.append(f"Best on the selection pairs: T = {b['T']}, w_low = {b['w_low']}, w_high = {b['w_high']} (objective {100 * b['objective']:.1f}). "
-                 f"The notebook's own values were T = {SETTINGS['T']}, w_low = {SETTINGS['w_low']}, w_high = {SETTINGS['w_high']}.\n")
+                 f"Its own values were T = {SETTINGS['T']}, w_low = {SETTINGS['w_low']}, w_high = {SETTINGS['w_high']}.\n")
         L += ["| Setting, on the 45 held-out pairs | original hit@1 / hit@5 | reworded | no name |", "|---|---|---|---|"]
         for name, v in tu["held_out"].items():
             cells = [f"{pct(v['by_type'][t]['hit1'])} / {pct(v['by_type'][t]['hit5'])}" if v["by_type"][t] else "—" for t in TYPES]

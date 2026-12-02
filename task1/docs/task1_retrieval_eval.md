@@ -31,7 +31,7 @@ Indexes: `artifacts/index_shift` (7,037 chunks), `artifacts/index_greedy` (6,643
 | Header | chunk vector vs its body 0.923, vs its header 0.491 | the Title/Genre header does not dominate |
 
 No bug: the model is used correctly. The problem is ranking, which is what a reranker fixes.
-(The diagnosis report file was lost when the Colab runtime ended; these numbers are from its printed output.)
+(The diagnosis report file was not kept; these numbers are from its printed output.)
 
 ### 3. Fixing the ranking — 170 clean questions, shift
 | Mode | recall@5 | MRR@10 | Median latency (T4) |
@@ -46,7 +46,7 @@ No bug: the model is used correctly. The problem is ranking, which is what a rer
 - **A wider fusion pool does not help** (−1 to −2 questions): RRF only sees ranks, so a chunk dense ranks 40th adds ~1/100 to its score and stays out of the top 5.
 - **A reranker does**: +10 questions (0.894 → 0.953). The cross-encoder reads question and passage together instead of comparing two separately made vectors.
 - **bge-reranker-base chosen over Qwen3-Reranker-0.6B**: equal accuracy (1 question apart), 6× faster, half the parameters (278M vs 600M). Reranker input is `embed_text` (title / genre / section header + chunk), ~56 candidates per question.
-- **Open for Task 3:** 306 ms on a T4 for ~56 passages will be several times slower on CPU. Next measurement: CPU latency, and recall vs a smaller pool (e.g. 15 + 15).
+- **CPU cost:** 306 ms on a T4 for ~56 passages is several times slower on a CPU; the CPU latency and a smaller pool are measured in Task 3.
 
 ### 4. Lexical vs paraphrased questions (keyword only, shift)
 | Split | Questions | Keyword recall@5 |
@@ -54,21 +54,21 @@ No bug: the model is used correctly. The problem is ranking, which is what a rer
 | Lexical (question reuses the paragraph's words) | 158 | 0.899 |
 | Paraphrased | 12 | 0.583 |
 
-Keyword search collapses when the wording changes — the reason dense vectors stay in the pipeline. 12 questions is far too few to quote a number (one question = 8 points); a 200-question paraphrase set (`make_questions.py --paraphrase`) is the next run.
+Keyword search collapses when the wording changes — the reason dense vectors stay in the pipeline. 12 questions is far too few to quote a number (one question = 8 points); reworded and no-name versions of the same questions were tested later (`task1_hard_questions.md`: keyword recall@5 0.93 original, 0.31 reworded, 0.23 no name on 61 paired items).
 
 ## GPU measurements (evidence for the 24 GB budget)
 | Component | Measured on T4 |
 |---|---|
 | Qwen3-Embedding-0.6B, fp16, embedding 7,037 chunks (batch 32) + 999 whole stories (batch 2) | peak **1.51 GB**; 139 s chunks + 161 s stories |
 | Qwen3.5-4B, bf16 weights (incl. vision encoder) | **~9.3 GB** (8 long stories per batch did not fit in 15 GB; 4 with automatic splitting did) |
-| Qwen3.5-4B story cards (step 5) | 8 stories in 8.6 min → ~16 h for 999 on a T4 (no native bf16, no fast DeltaNet kernels). Paused; redo on an L4 |
+| Qwen3.5-4B story cards (step 5) | 8 stories in 8.6 min → ~16 h for 999 on a T4 (no native bf16, no fast DeltaNet kernels). Paused; not redone (Claude wrote the 999 summaries instead, see `task1_overview.md`) |
 | Whole stories through the embedder at batch 32 | out of memory on 15 GB → batch 2 |
 | **Full chatbot** — Qwen3.5-4B bf16 + Qwen3-Embedding-0.6B + bge-reranker-base, 4 questions of ~2k prompt tokens (Kaggle, 2× T4, model split across both) | peak **8.03 + 3.64 = 11.68 GB**; LLM 7.5–20 s per answer, search + rerank 0.1–0.3 s (first call 11.6 s incl. model load) |
 
 **JAX caveat.** `bm25s` imports JAX when it is installed (Colab, Kaggle) and JAX reserves ~75% of GPU 0. That caused every unexplained out-of-memory above ("14 GB in use, 3 GB by PyTorch"). `search.py` and `6_build_indexes.py` now pin JAX to the CPU before importing bm25s.
 
 ## Decisions
-1. Chatbot retrieval for detail questions: **hybrid (BM25 + Qwen3-Embedding, RRF, 30 + 30) → bge-reranker-base**, top 5 to the LLM.
+1. Chatbot retrieval for detail questions: **hybrid (BM25 + Qwen3-Embedding, RRF, 30 + 30) → bge-reranker-base**, top 5 to the LLM. (The decision at the time of these 170 questions. Since 2026-12-01 the reranker is gte-reranker-modernbert-base and the LLM reads the best 4 chunks ± 1 neighbour; see `task1_reranker_test.md`.)
 2. Chunk set: **shift** (tie with greedy on retrieval; kept as built).
 3. Fusion pool: **30 per method** (wider measured, no gain).
-4. Still to measure: paraphrase set (200), CPU latency of embedder + reranker, story cards on an L4.
+4. Measured later: reworded and no-name questions (`task1_hard_questions.md`) and the CPU latency of embedder and reranker (Task 3). Not done: story cards (see the overview).

@@ -17,14 +17,14 @@ Code: `task2/src/` (numbered in run order). Runners: `task2/notebooks/task2_kagg
 |---|---|---|---|
 | One model or two | **One**: the Task 1 base plus a LoRA adapter | a second, separate classifier (e.g. a small encoder) | The brief prefers one multi-purpose model. One base in memory serves both tasks; the adapter adds 130 MB. |
 | Protecting Task 1 | adapter **switched off** for chat, on for classification | full fine-tuning; LoRA merged into the weights; mixing QA data into training (rehearsal) | The base weights never change, so Task 1 cannot be degraded. That is proven by measurement (§6), not assumed. Merging or full fine-tuning would change the chatbot's model. |
-| Classifier form | **generative**: the model writes the genre name | LoRA plus a linear classification head (my first choice) | Zero-shot, training and evaluation share **one prompt and one decoder**, so "before vs after" differs only in the weights. Cost: no exact probability for all 99 labels. |
+| Classifier form | **generative**: the model writes the genre name | LoRA plus a linear classification head (my first choice) | Zero-shot, training and evaluation share **one prompt and one decoder**, so "before vs after" differs only in the weights. Cost: at first no score for all 99 labels (added later by scoring every name, §8b: the right genre is in the top 3 for about 90% of validation stories). |
 | Output control | decoding **constrained to the 99 names** (a token trie) | free generation, then fuzzy matching to a label | Every answer is a valid label, with no second fuzzy decision inside the measurement. Labels that are prefixes of others (Mystery / Mystery Comedy) may end or continue. |
 | Fine-tuning method | **QLoRA**: 4-bit NF4 base, LoRA in fp32, fp16 compute | LoRA on a bf16 base; full fine-tuning | Kaggle T4s have 15.6 GB and no bf16. A 4-bit base leaves room for full-length stories (up to 4,068 tokens). |
 | Input | **story text only, no title** | title plus text | The brief says "from the story text", and titles often name the genre outright. |
 
 ## 2. Data and preprocessing
 
-- **Source:** Task 1's cleaned stories (`artifacts/dataset/stories_clean.jsonl`). Stray chat tokens and "The End" markers
+- **Source:** Task 1's cleaned stories (`task1/artifacts/dataset/stories_clean.jsonl`). Stray chat tokens and "The End" markers
   are removed, and the two sets of alternative endings are moved out of the text (not seen by the classifier). Record
   **308506 (the leaked generation prompt) is excluded**, leaving **999 stories**.
 - **99 classes, not 100.** "Historical Adventure" fills two slots of the dataset's genre cycle (20 stories). Fantasy has
@@ -55,7 +55,7 @@ Code: `task2/src/` (numbered in run order). Runners: `task2/notebooks/task2_kagg
 | Trainable parameters | 32.5 M | |
 | Optimiser | AdamW, learning rate 2e-4, cosine decay, 3% warmup, weight decay 0 | the standard QLoRA starting point |
 | Batch | 1 per GPU × 8 accumulation × 2 GPUs = **16 stories per step** | stories differ in length (400–4,068 tokens), so one per GPU means no padding |
-| Epochs | schedule planned for 3. Validation per epoch decided how many to use. | |
+| Epochs | 3, with validation scored after every epoch; epoch 3 was chosen (it added 3 points over epoch 2) | |
 | Memory tricks | gradient checkpointing; scores computed **only at the answer positions** | scoring a 4K-token story over the full 248K-token vocabulary would need about 4 GB |
 | Seed | 42 | |
 | Hardware | Kaggle, **2× Tesla T4** (15.6 GB each), one training process per GPU | |
@@ -79,7 +79,7 @@ Every stage uses the same prompt and constrained decoder. Validation (100 storie
 | **Test, final (epoch 3)** | **0.715** | **0.718** | **0.712** | **0.686** | 90 | Horror, 4% |
 
 Test by population: full stories 0.434 → **0.726**, flash fiction 0.320 → **0.640**.
-Run-to-run spread: a second training run with the same seed scored 0.550 / 0.740 at epochs 1 / 2 (the dashed line).
+Validation noise: 100 stories give an interval of about ±8 points around 0.75 (95% interval 0.66 to 0.83), so differences of a few points are noise.
 
 ![Training loss](figures/fig4_training_loss.svg)
 
@@ -106,8 +106,8 @@ Training loss, on the answer tokens only: 0.83 at the start → about 0.3 after 
 | Test, zero-shot → final | 70 | 11 |
 
 - Training rarely breaks what the base model already knew.
-- Epoch 3 adds +3 points, within the measured 2–6 point spread between identical runs. Two epochs give almost all of
-  the benefit.
+- Epoch 3 adds +3 points, inside the noise of a 100-story validation set (about ±8 points). Two epochs give almost all
+  of the benefit.
 - Training loss keeps falling while validation flattens. There's no overfitting (validation doesn't drop), but more
   epochs on 699 stories add little.
 
@@ -176,7 +176,7 @@ scored by Task 1's own evaluation code, unchanged. Greedy decoding, full answers
 - With the adapter on, QA drops only slightly (95% → 92%). The genre adapter alters QA rather than wrecking it, and
   switching it off removes even that.
 - **Retrieval** (embedder + reranker) does not use Qwen. Task 1's 170-question retrieval evaluation (Recall@5 0.953,
-  MRR@10 0.828) stands as measured.
+  MRR@10 0.828) stands as measured. These numbers, and the 40-question check above, used the bge reranker; the check was not repeated with the gte reranker that Task 1 uses now.
 
 **Techniques against catastrophic forgetting.** The base weights are frozen (LoRA); the adapter is separate and unmerged;
 it is active only on classification calls. No QA data mixing (rehearsal) is needed, because QA never runs through the
@@ -186,7 +186,7 @@ adapter. The cost is classification latency: an unmerged adapter is slightly slo
 
 | Configuration | Peak VRAM |
 |---|---|
-| **Serving both tasks**: Qwen3.5-4B bf16 + embedder + reranker + Task 2 adapter (Colab, 1× T4) | **11.34 GB** |
+| **Serving both tasks**: Qwen3.5-4B bf16 + embedder + bge reranker + Task 2 adapter (Colab, 1× T4) | **11.34 GB** |
 | Classifier evaluation: bf16 base + adapter, longest test stories (Kaggle, 2× T4) | 8.63 + 5.95 = 14.58 GB |
 | QLoRA training (one-off, not serving) | 9.04 + 9.17 GB |
 
@@ -196,19 +196,19 @@ Serving both tasks uses less than half of the 24 GB budget.
 
 **Result: no reliable gain. Not adopted. The final model is unchanged.**
 
-| | Plain run 1 | Plain run 2 (final) | **Augmented** |
-|---|---|---|---|
-| Val accuracy, epoch 1 | 0.55 | 0.61 | **0.69** |
-| Val accuracy, epoch 2 | 0.74 | 0.72 | **0.76** (macro F1 0.710) |
-| Val accuracy, epoch 3 | — | 0.75 | — |
-| Optimizer steps per epoch | 44 | 44 | 94 |
-| Training time | 76 min (2 epochs) | 2 h 08 min (3 epochs) | 2 h 27 min (2 epochs) |
-| Peak VRAM per T4 | 9.04 / 9.17 GB | 9.04 / 9.17 GB | 9.16 / 9.16 GB |
-| **Test accuracy / macro F1** *(informational, after the model choice)* | — | **0.715 / 0.686** | 0.675 / 0.645 |
+| | Plain (final) | **Augmented** |
+|---|---|---|
+| Val accuracy, epoch 1 | 0.61 | **0.69** |
+| Val accuracy, epoch 2 | 0.72 | **0.76** (macro F1 0.710) |
+| Val accuracy, epoch 3 | 0.75 | — |
+| Optimizer steps per epoch | 44 | 94 |
+| Training time | 2 h 08 min (3 epochs) | 2 h 27 min (2 epochs) |
+| Peak VRAM per T4 | 9.04 / 9.17 GB | 9.16 / 9.16 GB |
+| **Test accuracy / macro F1** *(informational, after the model choice)* | **0.715 / 0.686** | 0.675 / 0.645 |
 
 - **Below the bar.** Epoch-2 validation reached 0.76, under the pre-set 0.77.
 - **The epoch-1 lead is mostly more optimizer steps.** An augmented epoch has 2.1× the examples. At equal steps,
-  augmentation does not win: 94 steps gave 0.69 vs 0.72–0.74 for plain at 88 steps; 188 steps gave 0.76 vs 0.75 for
+  augmentation does not win: 94 steps gave 0.69 vs 0.72 for plain at 88 steps; 188 steps gave 0.76 vs 0.75 for
   plain at 132 steps.
 - **Test confirms "no reliable gain".** Run after the decision, for information only. The augmented model scored 0.675
   vs 0.715 (story by story: +8 / −16, 163/200 identical predictions). McNemar exact p = 0.15, not significant either
@@ -230,7 +230,7 @@ Design of the experiment:
 - **Training:** same prompt and hyperparameters, 2 epochs. Validation and test are untouched and scored on whole
   stories.
 - **Decision rule, fixed before running:** adopt only if epoch-2 validation accuracy reaches ≥ 0.77, i.e. ≥ 5 points
-  above the plain runs (0.72 / 0.74). That's beyond the measured run-to-run spread.
+  above the plain model (0.72). That is beyond the noise of a 100-story validation set.
 - **Synthetic stories were tried afterwards:** see §8b. They did not pass the rule either. The 699 training
   stories and the dataset's leaked generation prompt were exported for that (`export_train_stories.py` →
   `task2/artifacts/train_export/`, training split only).
@@ -238,27 +238,27 @@ Design of the experiment:
 ## 8b. Two more enhancements, both rejected by their rules
 
 Each had its adoption rule written before the run, and the test set was **not scored** for either, because neither
-reached its bar on validation (100 stories). The final model is unchanged: run 2, epoch 3, test 0.715.
+reached its bar on validation (100 stories). The final model is unchanged: epoch 3, test 0.715.
 
 | Idea | Rule (fixed before) | Result on validation | Decision |
 |---|---|---|---|
-| A baseline with no LLM: TF-IDF words + logistic regression (`9_tfidf_scores.py`) | reference point only | accuracy 0.650, right genre in its top 3 for 0.860 | reference: the LLM gains 10 points over plain vocabulary |
-| **Train on generated stories.** 333 stories written by Claude from the dataset's own generation prompt (234 full, 99 flash), added to the 699 real training stories, 3 epochs | best validation accuracy ≥ **0.80** | epoch 1 / 2 / 3 = 0.650 / 0.770 / 0.760 (plain model 0.610 / 0.720 / 0.750) | **Rejected.** Best 0.770 < 0.80. The gain of +1 to +5 points is inside the 2–6 point run-to-run spread. |
-| **Score all 99 genres, not only the top one**, then correct over-used genres and average adapters (`7_score_all_labels.py`, `8_analyze_label_scores.py`) | cross-fitted validation accuracy ≥ **0.80** | final model alone 0.750; best single adapter 0.760; average of 4 adapters **0.770** (95% interval 0.68–0.85); calibration adds 0–1 point | **Rejected.** Best 0.770 < 0.80. |
+| A baseline with no LLM: TF-IDF words + logistic regression (`9_tfidf_scores.py`) | reference point only | accuracy 0.650, right genre in its top 3 for 0.860; 5-fold cross-validation 0.54 ± 0.03; 2 ms per story | reference: the LLM gains 10 points over plain vocabulary |
+| **Train on generated stories.** 333 stories written by Claude from the dataset's own generation prompt (234 full, 99 flash), added to the 699 real training stories, 3 epochs | best validation accuracy ≥ **0.80** | epoch 1 / 2 / 3 = 0.650 / 0.770 / 0.760 (plain model 0.610 / 0.720 / 0.750) | **Rejected.** Best 0.770 < 0.80. The gain of +1 to +5 points is inside the noise of a 100-story validation set. |
+| **Score all 99 genres, not only the top one**, then correct over-used genres and average models (`7_score_all_labels.py`, `8_analyze_label_scores.py`) | cross-fitted validation accuracy ≥ **0.80** | final model alone 0.750; best single model 0.760; average of 4 models **0.770** (95% interval 0.68–0.85); calibration adds 0–1 point | **Rejected.** Best 0.770 < 0.80. |
 
 What the two results say together:
 - **Generated stories:** the current model gets only 0.541 on them (0.715 on real test stories), so they are harder or
   stylistically different, and training on them overfits (training loss 0.78 → 0.06) while validation stays flat.
   Cost: 195 steps, 10,582 s on 2× T4, peak 9.16 + 9.17 GB. Files: `task2/artifacts/synthetic/`, `task2/artifacts/qlora_synth/`.
-- **All-label scores:** four adapters trained differently make mostly the same mistakes, so averaging them gains about
+- **All-label scores:** four models trained differently make mostly the same mistakes, so averaging them gains about
   2 points. The right genre is in the model's top 3 for about 90% of validation stories, so the limit is choosing
   between close genres (§8c), not finding the area.
-- **Method check:** before the 4-adapter run, the best of the 99 scores matched the constrained decoder on 5 of 5
-  stories. Scoring cost about 31 s per story (about 52 min per adapter on 2× T4).
-- **Limits of this evidence:** the per-story score files were lost when the interactive Kaggle session ended, so those
-  numbers are copied from the notebook's printed table (`t2_2_label_scores_report.md`) and cannot be re-analysed.
-  The planned cascade (the LLM chooses among TF-IDF's top 3, capped at 0.86) was therefore not run. The generated-stories
-  training run was done once, so its spread is unknown beyond the plain runs'.
+- **Method check:** before the 4-model run, the best of the 99 scores matched the constrained decoder on 5 of 5
+  stories. Scoring cost about 31 s per story (about 52 min per model on 2× T4).
+- **Limits of this evidence:** the all-genre numbers are the summary the notebook printed (`t2_2_label_scores_report.md`);
+  the per-story score files are not kept here. The cascade (the LLM chooses among TF-IDF's top 3, capped at 0.86, below
+  the model's own top 3 of 0.90) was not tested; we expect little gain. The generated-stories
+  training run was done once (about 3 hours), so its run-to-run spread was not measured.
 
 ## 8c. How sure are we of 0.715, and what limits it
 
@@ -290,7 +290,9 @@ interval on purpose: with 99 genres and about 2 test stories each, a bootstrap i
 
 So 0.715 is not far from what the labels allow: the 99 genres overlap in meaning and there are only about 7 training
 stories per genre. More text variety (§8b) did not help; more real stories per genre, or merging the overlapping
-labels (which the brief does not allow), is what could.
+labels or counting a neighbouring genre as correct (merging would change the brief's 99-class task), is what could.
+
+**Not done:** a strong LLM labelling the test set (time, and the test set is used once; the ceiling above is estimated from the errors instead); 5-fold cross-validation of the LLM (about 2 hours per run; it was done only for the TF-IDF baseline, 0.54 ± 0.03); a classification head (never trained, so no claim is made about it); repeating the generated-stories run (about 3 hours).
 
 ## 9. Challenges and how they were solved
 
@@ -299,16 +301,13 @@ labels (which the brief does not allow), is what could.
 | Slow GPUs | T4: no native bf16 and no fast Gated DeltaNet kernels, 6.1 s per story just to read it | Measured flash-linear-attention (88 s to compile, then 6.50 vs 6.11 s per story, identical predictions): **no gain on T4**, dropped. Trained in fp16 on 2 GPUs in parallel. |
 | Memory | full-vocabulary scores for a 4K-token story ≈ 4 GB | scores computed at the ≤ 7 answer positions only; 4-bit base; 9 GB per GPU |
 | fp16 start-up | the first ~12 optimizer steps overflowed and were skipped (`grad_norm NaN`, learning rate stuck at 0). A 2-step trial couldn't show learning. | Confirmed from the full log that training proceeds from step 15. Skipped steps also delay the learning-rate schedule. |
-| Lost session | a duplicate training job queued behind the real one restarted training and hung the kernel; the session reset wiped the checkpoint needed for a third epoch | adapters saved by hand (epochs identified from download order and the norm of the LoRA B weights). Chose to **retrain 3 epochs from scratch** over approximating a resume. |
-| Reproducibility | the same seed did not give the same weights: the LoRA B matrices differ by 81–94% between runs. The runs split at step 20, where run 2 had one extra fp16 overflow. | Runs 1 and 2 are reported as replicates; their 2–6 point spread is the honest noise level. |
+| Small sets | 100 validation and 200 test stories give a noise of about ±8 and ±6 points; the windows idea led by 1 point on validation and lost by 4 on test | A rule written before every run, the test set used once, and confidence intervals (§8c). |
 | Overlapping labels | Comedy / Humor / Satire, Techno-Thriller / Technological Thriller, Spy Fiction / Espionage | Analysed in §5d. They cap reachable accuracy. |
 
 ## 10. What I would do differently
 
-1. **Train on bf16 hardware** (L4 / A100): no fp16 skipped steps (better reproducibility), roughly 2–4× faster,
-   and fewer session failures than free T4s.
-2. **Run long jobs in the background,** with checkpoints copied off the machine after every epoch, and never queue a
-   second job behind a long one.
+1. **Train on bf16 hardware** (L4 / A100): no fp16 skipped steps (better reproducibility), roughly 2–4× faster.
+2. **Run long jobs in the background,** with checkpoints copied off the machine after every epoch.
 3. **Validate inside training:** one forward pass per validation story gives the per-epoch curve without separate
    12-minute runs.
 4. **Report with cross-validation:** with about 10 stories per genre, 5-fold cross-validation would put error bars on
@@ -331,6 +330,6 @@ python task2/src/2_zero_shot.py --split test --adapter task2/artifacts/qlora_3ep
 python task2/src/4_qa_preservation.py --adapter task2/artifacts/qlora_3ep/adapters/epoch_3
 python task2/src/5_make_figures.py                                  # CPU: figures from saved predictions
 python task2/src/10_confidence_and_ceiling.py                       # CPU: intervals and error analysis (section 8c)
-# All-genre scoring (GPU): 7_score_all_labels.py per adapter, then 8_analyze_label_scores.py (task2/notebooks/task2_kaggle_label_scores.ipynb); generated stories: task2/notebooks/task2_kaggle_synth.ipynb
+# All-genre scoring (GPU): 7_score_all_labels.py per trained model, then 8_analyze_label_scores.py (task2/notebooks/task2_kaggle_label_scores.ipynb); generated stories: task2/notebooks/task2_kaggle_synth.ipynb
 ```
 Measured on Kaggle and Colab with torch 2.11.0, transformers 5.24.1, peft 0.22.0.

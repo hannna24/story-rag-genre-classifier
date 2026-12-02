@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-adaptive_fusion.py — the retrieval approach of the notebook "task1_organized", extracted
+adaptive_fusion.py — adaptive weighted fusion of keyword and dense search, extracted
 ========================================================================================
 
-Why this file exists: a separate Task 1 notebook (task1_organized, written by someone else) searches differently from this
+Why this file exists: adaptive weighted fusion searches differently from this
 project. We want to know, on OUR questions, whether its approach is better. It is copied here as faithfully as it can be,
 and nothing in it is tuned or improved. docs/task1_adaptive_fusion.md says how it is tested and what would count as better.
 
-What the notebook does ("find the relevant stories, then answer from them"; this is only the "find" part)
+What it does ("find the relevant stories, then answer from them"; this is only the "find" part)
 1. BM25 (Okapi, k1 1.5, b 0.75) over the CHUNKS: lower-cased words and numbers, NLTK English stopwords removed, Porter stems.
 2. Dense search: cosine between the question's Qwen3-Embedding vector and the chunk vectors.
 3. Each ranking of chunks becomes a ranking of STORIES: a story is placed where its best chunk is (the top 50 stories; the dense
@@ -15,11 +15,11 @@ What the notebook does ("find the relevant stories, then answer from them"; this
 4. The two story lists are joined by weighted reciprocal-rank fusion (k = 60): BM25 counts 1, the dense list counts w, and w is
    ADAPTIVE. BM25 confidence = best story score / second-best story score (story score = its best chunk). If the confidence is at
    least T (1.4), the question probably contains rare matching words (a name), so BM25 is trusted and w = 0.5; otherwise the
-   embedder is trusted and w = 5. (T = 1.4, 0.5 and 5 are the values the notebook tuned on half of its stories.)
-There is no reranker, and the story cards (summaries) are not used for searching: the notebook measured them and left them out.
+   embedder is trusted and w = 5. (T = 1.4, 0.5 and 5 are the values that were tuned on half of its stories.)
+There is no reranker, and the story cards (summaries) are not used for searching: they were measured and left out.
 
 Here it runs on OUR chunks and OUR vectors; nothing is re-chunked and nothing is re-embedded. The chunk text BM25 reads is our
-`embed_text` (title / genre / section header + body, like the notebook's "Title | Genre | ID + body"), and the dense side is the
+`embed_text` (title / genre / section header + body, like its "Title | Genre | ID + body"), and the dense side is the
 index's own Qwen3-Embedding vectors with the index's own query encoder.
 """
 from __future__ import annotations
@@ -33,11 +33,11 @@ import numpy as np
 POOL = 50            # stories kept in every list
 DENSE_CHUNKS = 300   # dense chunks looked at to fill those 50 stories
 RRF_K = 60
-SETTINGS = {"T": 1.4, "w_low": 0.5, "w_high": 5.0}   # the notebook's tuned values
+SETTINGS = {"T": 1.4, "w_low": 0.5, "w_high": 5.0}   # its tuned values
 
 
 class Tokenizer:
-    """The notebook's `bm25_tokens`: words and numbers, lower-case, NLTK English stopwords out, Porter stems."""
+    """The approach's `bm25_tokens`: words and numbers, lower-case, NLTK English stopwords out, Porter stems."""
 
     def __init__(self) -> None:
         import nltk

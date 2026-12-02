@@ -36,7 +36,7 @@ that lost its story. The first is the mechanism worth watching: the better the p
 * the setup is the one of the first check: on the 40 cases of that check bge passes 38 ± 1 and gte 36 ± 1.
 
 **What each outcome leads to**
-* R1 and R2 both met → **gte becomes the default for good** (`DEFAULT_RERANKER = GTE_RERANKER` in `src/retrieval/search.py`; docs, CLAUDE.md and the deck say so). The Task 3 CPU chatbot stays on its bge Q8_0
+* R1 and R2 both met → **gte becomes the default for good** (`DEFAULT_RERANKER = GTE_RERANKER` in `src/retrieval/search.py`; docs and the deck say so). The Task 3 CPU chatbot stays on its bge Q8_0
   reranker (the gte GGUF conversion is untested; left for later by the user).
 * R1 or R2 not met → **bge stays for good.** gte is recorded as "far better answers on the hard questions (+26 points), failed the regression safeguard" with the cases that failed. Fixing
   the mechanism (an out-of-scope guard, pinning the story in follow-ups) would be a separate test with its own rule, not part of this one.

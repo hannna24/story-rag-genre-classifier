@@ -99,7 +99,7 @@ What the numbers say:
 
 ## What it leads to
 The exploratory finding puts the headroom in passage ranking: a candidate set that contains the answer for 93% of no-name questions
-produces a top 5 that contains it for 36%. The next candidate is a stronger reranker on saved candidate sets (Qwen3-Reranker-0.6B,
-bge-reranker-v2-m3). Two cautions: Qwen3-Reranker-0.6B was 6 times slower than bge-reranker-base on a T4 (docs/task1_retrieval_eval.md),
+produces a top 5 that contains it for 36%. That led to a stronger-reranker test on saved candidate sets (`task1_reranker_test.md`: Qwen3-Reranker-0.6B,
+bge-reranker-v2-m3, gte-reranker-modernbert-base; gte won). Two cautions at the time: Qwen3-Reranker-0.6B was 6 times slower than bge-reranker-base on a T4 (docs/task1_retrieval_eval.md),
 so it would be a GPU-only choice that does not fit the CPU deployment of Task 3; and any tuned follow-up should be tested on the 70
 paragraphs of the 170-question set that this work did not use, not on the 61 items used here.

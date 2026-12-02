@@ -37,7 +37,7 @@ All arms end the same way: **gte-reranker-modernbert-base scores every candidate
 (question, passage) pair on its own, so adding candidates never changes the scores of the others; no "second pass" over old candidates is needed.
 
 * **T — today (control).** Today's pool (saved: BM25 30 + dense 30, equal-weight RRF, ≤ 60 chunks) → gte. Re-scored in the same run, so every arm is measured on the same machine and library versions.
-* **A — the adaptive search + gte (what was asked).** Run the notebook's approach exactly as in `src/retrieval/adaptive_fusion.py` (BM25 with stems and stop words + dense, story lists, weighted RRF,
+* **A — the adaptive search + gte (what was asked).** Run the adaptive approach exactly as in `src/retrieval/adaptive_fusion.py` (BM25 with stems and stop words + dense, story lists, weighted RRF,
   T 1.4 / weights 0.5 and 5, nothing tuned) → its best **K** stories → **all chunks of those stories are added to today's pool** → gte. **Primary: K = 5.**
 * **E — story expansion (new, no new search).** gte scores today's pool; the best **M** stories (each placed by its best chunk's score) get **all their chunks** added; only the new chunks are scored;
   everything is ranked by gte. **Primary: M = 3.**
@@ -87,7 +87,7 @@ Two comparisons, each arm against T. **Arm X beats T** only if all four hold:
 * E cannot find a story that is not among today's candidates (about 2–3% of the hard questions); A can, in principle.
 * Claude wrote our questions, and 212 hard questions give wide intervals for differences of a few points.
 * The selection pairs were used to choose gte and were looked at for the ceiling table above; the held-out pairs are the clean check (condition 4).
-* A is run on our chunks and vectors, not the notebook's own chunking; its settings were tuned on the notebook's questions and did not transfer in the earlier test (the confidence dial is "BM25 trusted" for only
+* A is run on our chunks and vectors, not its own chunking; its settings were tuned on its own questions and did not transfer in the earlier test (the confidence dial is "BM25 trusted" for only
   13–14% of our reworded / no-name questions). Nothing is re-tuned here.
 * gte is the chatbot's default reranker for good since the larger regression check of 2026-12-01 (`docs/task1_reranker_regression.md`); this test builds on gte and pins it by name. Story expansion with bge as the story picker is not tested: bge has the right story first for only about half of the hard questions.
 
@@ -137,5 +137,5 @@ reads?") shows that on the GPU the right passage is in the prompt as often with 
 the grading; on the CPU the gain (+2.8 points of prompt coverage on the hard questions, none on the easy ones) costs about 5–6 s a question, which is not a good trade today. The finding that matters stays: with gte the
 remaining misses on the hard questions happen before the reranker (the right story is a candidate, its right paragraph is not), and the neighbour window already hides most of them from the LLM.
 
-Nothing in the chatbot was changed (`src/retrieval/story_expansion.py` is not called by it). Deck slides 58 and 59 (2026-12-01). If Task 3 latency improves enough to pay 5 s, the CPU rule is the place to look again (E5 gives
+Nothing in the chatbot was changed (`src/retrieval/story_expansion.py` is not called by it). Deck slides 64 and 65. If Task 3 latency improves enough to pay 5 s, the CPU rule is the place to look again (E5 gives
 79% against 75% in the CPU prompt).

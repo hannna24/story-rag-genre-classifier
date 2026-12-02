@@ -1,4 +1,4 @@
-# Task 2 — current classifier on the generated stories (T2-4, step 1)
+# Task 2 — current classifier on the generated stories
 
 Model: Qwen3.5-4B + adapter `task2/artifacts/qlora_3ep/adapters/epoch_3`. Same prompt and constrained decoder as `2_zero_shot.py`; story text only. Script: `task2/src/6_check_synthetic.py`.
 

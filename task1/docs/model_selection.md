@@ -9,7 +9,7 @@ never run.
 |---|---|---|
 | Answer LLM and router (Task 1) | **Qwen/Qwen3.5-4B** | thinking off: `enable_thinking=False` in the chat template |
 | Genre classifier (Task 2) | same Qwen3.5-4B base + a generative QLoRA adapter (writes the genre name, constrained to the 99 labels) | adapter on for classification only, so QA runs on the untouched base |
-| Embedding (chunks, story cards, queries) | **Qwen/Qwen3-Embedding-0.6B** | 1024-d (Matryoshka: can truncate to 512/256); instruction prefix on queries only |
+| Embedding (chunks, whole stories, queries) | **Qwen/Qwen3-Embedding-0.6B** | 1024-d (Matryoshka: can truncate to 512/256); instruction prefix on queries only |
 | Reranker | **Alibaba-NLP/gte-reranker-modernbert-base** (bge-reranker-base until 2026-12-01) | chosen by measurement, not on paper: `task1_retrieval_eval.md`, `task1_reranker_test.md`, `task1_reranker_e2e.md`, `task1_reranker_regression.md` |
 | Challengers actually measured | Qwen3.5-2B: on the CPU (Task 3), 75% of the 40 chatbot cases pass against 90% for the 4B, 1.6× faster | the embedding challengers below were not run: only Qwen3-Embedding-0.6B was measured |
 
@@ -67,7 +67,7 @@ prompt reading; 2B rejected on quality), Lookup / Summarize modes with no LLM ca
 rejected (no gain). Summaries are not story cards (step 5 was paused); Claude wrote all 999 offline instead.
 
 ## Risks
-- **Hallucination:** small models answer closed-book questions badly (Artificial Analysis Omniscience: 80% hallucination rate for Qwen3.5-4B). Mitigation: answer only from retrieved text, cite chunk ids, say "not in the stories" when retrieval finds nothing, and measure faithfulness in the eval.
+- **Hallucination:** small models answer closed-book questions badly (Artificial Analysis Omniscience: 80% hallucination rate for Qwen3.5-4B). Mitigation: answer only from retrieved text, cite chunk ids, say "not in the stories" when retrieval finds nothing, and faithfulness was measured in the answers check (15.6% of the answers with gte and 14.6% with bge state a fact the passages do not support; `task1_reranker_e2e.md`).
 - **New architecture:** Qwen3.5 needs recent transformers / vLLM; llama.cpp support comes via community GGUFs. Pin versions in `requirements.txt`. (Outcome: transformers runs it on the T4, slowly — no native bf16, no fast DeltaNet kernels; the official llama.cpp b12845 CPU build runs the unsloth Q4_K_M GGUF in Task 3.)
 - **Task 2 approach (decided 2026-11-28, revised the same day):** generative QLoRA. The model answers the zero-shot prompt with the genre name, decoding constrained to the 99 labels. First choice was LoRA + a linear head (one forward pass, faster on CPU); switched so that training, the zero-shot baseline and evaluation share one prompt and one decoder, and the classifier is the unchanged causal LM plus an adapter. The CPU cost of decoding ≤ 7 answer tokens is small next to reading a ~1.6K-token story. 4-bit base because Kaggle T4s have 15.6 GB and no bf16.
 

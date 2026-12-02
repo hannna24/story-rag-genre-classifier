@@ -37,9 +37,9 @@ question ─► Router (LLM) ───┬─ METADATA: id / count / list / genre
 | What did Thorn's grandfather do in 'Eldoria's Enchanted Whispers'? | detail, scoped | former adventurer; helped Thorn find the Sword of Eldoria; solved riddles | ✅ |
 | Why did he do that? | follow-up | saw Thorn's determination; wanted to protect Eldoria | ✅ |
 | How many children do the Winstons have? | detail, soft scope | two, Emily and Daniel | ✅ |
-| Is there a story about a haunted house? | theme | 5 titles, 4 horror + "Neighbors of Hope" (Suburban Drama) | partly — whole-story vectors; story cards should fix |
+| Is there a story about a haunted house? | theme | 5 titles, 4 horror + "Neighbors of Hope" (Suburban Drama) | partly — whole-story vectors (story cards were not built) |
 
-Peak VRAM (LLM + embedder + reranker): **8.06 + 3.67 = 11.73 GB** across the two T4s. LLM 8–24 s per answer on a T4 without the fast DeltaNet kernels; search + rerank 0.1–0.3 s.
+Peak VRAM (LLM + embedder + bge reranker, the reranker at the time): **8.06 + 3.67 = 11.73 GB** across the two T4s. LLM 8–24 s per answer on a T4 without the fast DeltaNet kernels; search + rerank 0.1–0.3 s.
 
 ## Bugs found by running it (and fixed)
 1. Example citation copied into every answer → removed from the prompt; `[n]` converted to "(Title, id)".
@@ -63,7 +63,7 @@ Same 46 routing cases (`src/eval/router_cases.jsonl`):
 
 The 4 LLM-router "failures": (1) "How many stories are in the dataset?" — answer still correct, label differed; the fast path now catches it. (2) "Which stories are about time travel?" — a topic search instead of listing the Time Travel genre; both answer it, case now accepts either. (3) "And how does it end?" — summary of the last story instead of chunk search; both answer it (the whole story surely contains the ending), case accepts either. (4) **"How many stories are about dragons?" — routed to a dataset count, which would have answered "999": a real bug**, fixed in the database check (a count with no genre or name is the total, unless it names a topic → closest matches, said honestly) and with a prompt example.
 
-Open: a fair comparison needs routing questions neither router has seen (to be written by a person); and 6 s per routing call on a T4 without the fast DeltaNet kernels must be re-measured on an L4 and on CPU (Task 3), where prompt caching of the fixed system prompt applies.
+Open then: a fair comparison needs routing questions neither router has seen (to be written by a person). The routing call took about 6 s on a T4 without the fast DeltaNet kernels; in the later 40-case run the median was 4.95 s (CPU: Task 3).
 
 ## End-to-end set, routing + retrieval (81-case stratified set, Kaggle 2× T4, 2026-11-27, answers skipped)
 `src/eval/build_e2e_set.py` merges 192 generated questions (most asked 4 ways), 71 database cases and 27 hand-written hard negatives / regressions / follow-ups into 290 cases; `e2e_small.jsonl` is a stratified 81-case subset. `src/eval/eval_e2e.py` runs the real chatbot per case.
@@ -72,11 +72,11 @@ Open: a fair comparison needs routing questions neither router has seen (to be w
 |---|---|---|---|---|
 | Rules | 86% | 90% | 76 ms | 0 / 81 |
 | Hybrid (previous design) | **94%** | **95%** | 6.4 s | 63 / 81 |
-| LLM only (current) | *not run yet* | | | 81 / 81 |
+| LLM only (current), measured later on all 290 cases with the gte reranker, one T4 | 92% | 99% | 4.6 s | 290 / 290 |
 
 The hybrid wins where users phrase things freely: casual / typo questions 25% → 100%, count phrasings 50% → 100%, "which stories mention Mr. Black" 0% → 75%. It costs ~6 s per LLM-routed question on a T4.
 Failures and fixes: "How many Romance stories?" lost the partial genre (bug in the count check, fixed); "983561 — what kind of story is it?" → summary instead of genre, "Where does Mr. Black show up?" → ask-back instead of a list, "Tell me about Thomas." → list instead of ask-back, "Tell me about The Chameleon in story 769020" → summary instead of detail (rules made the same mistake): prompt examples added, with different names / ids from the test set to avoid tuning on it. Rule router: "Mr." broke name extraction ("Black" looked up instead of "Mr. Black"), fixed.
-Latency: the router now replies in compact JSON (one-letter keys, empty fields left out), ~10–20 tokens instead of ~45; generation was most of the ~6 s. To re-measure.
+Latency: the router now replies in compact JSON (one-letter keys, empty fields left out), ~10–20 tokens instead of ~45; generation was most of the ~6 s. Measured later: median 4.95 s per routing call on a T4 (40-case run).
 
 ## Router decision: LLM only (2026-11-28)
 The hybrid router answered about a fifth of the questions with whole-question rules (18 of 81 in the end-to-end set)
@@ -108,7 +108,7 @@ and sent the rest to the LLM. It was replaced by the **LLM router alone**:
   **LLM only, measured end to end since (2026-12-01, one T4, full answers, gte reranker):** 267 of 290 cases pass
   (92%) and 286 of 290 get the right route (99%), median 4.6 s per question (`artifacts/eval/regression_full/`,
   `docs/task1_reranker_regression.md`); on the 40-case stratified subset (Task 2 QA check, bge) 95% pass and 40 / 40
-  routes. The weakest family is out-of-scope questions (4 of 10 pass), sent down the metadata or theme route.
+  routes. The weakest family is out-of-scope questions (gte 4 of 10 pass, bge 5 of 10), sent down the metadata or theme route.
 
 ## Reranker decision: gte-reranker-modernbert-base is the default (2026-12-01, final)
 | | |
@@ -119,12 +119,12 @@ and sent the rest to the LLM. It was replaced by the **LLM router alone**:
 | Retrieval evidence | harder questions (reworded / no name): recall@5 0.57 → 0.77 and 0.36 → 0.74 on the 61 paired items it was chosen on, confirmed on 45 unseen ones: original 0.96 → 0.98, reworded 0.56 → 0.89, no name 0.29 → 0.67 (`docs/task1_reranker_test.md`, rule fixed before each run) |
 | Answers evidence | correct answers on the 212 hard questions **50% → 77%** (p < 0.0001), wrong answers 17 against 17, original questions 92% → 94% (`docs/task1_reranker_e2e.md`) |
 | Safety evidence | the small safeguard (40 cases) was missed by one case (36 against 38), so the default went back to bge for a few hours; the larger check (290 cases, rule fixed before the run, `docs/task1_reranker_regression.md`) found **267 against 267** and met both rules (R1 overall within 7 cases, R2 at most 2 more failures among the 31 no-answer cases: +1) |
-| Cost | about 2× slower on a T4 (~440 vs ~210 ms per 60-passage pool), smaller in memory; CPU not measured (the CPU chatbot still uses bge as a Q8_0 GGUF; the gte conversion for llama.cpp is untested) |
-| Known weakness, not the reranker's | out-of-scope questions that the router sends to the theme or metadata route are answered instead of refused (5 of 10 cases fail with either reranker) |
+| Cost | about 2× slower on a T4 (415 vs 210 ms per question), smaller in memory; CPU not measured (the CPU chatbot still uses bge as a Q8_0 GGUF; the gte conversion for llama.cpp is untested) |
+| Known weakness, not the reranker's | out-of-scope questions that the router sends to the theme or metadata route are answered instead of refused (bge passes 5 of the 10 out-of-scope cases, gte 4) |
 
-## Still to do
-- End-to-end run of the LLM-only router (command above); replaces the hybrid row in the end-to-end table.
-- The reranker decision is closed (gte, 2026-12-01). Still open: an out-of-scope guard in the router (5 of 10 out-of-scope cases fail with either reranker), and gte on the CPU deployment.
-- End-to-end evaluation on a question set: answer correctness, faithfulness, refusals (questions with no answer), and the `--min-score` refusal threshold.
-- An unseen routing test set.
-- Summaries (whole story, slow on T4) and story cards (L4).
+## Open points
+- Closed: the LLM-only router was run end to end on the 290-case suite (92% pass, 99% right route; `artifacts/eval/regression_full/`).
+- The reranker decision is closed (gte, 2026-12-01). Not tested: an out-of-scope guard in the router (bge passes 5 of 10 out-of-scope cases, gte 4), and gte on the CPU deployment.
+- Closed: answer correctness and faithfulness were graded by Claude agents on 358 questions (`task1_reranker_e2e.md`), and refusals were measured on the 40 false-premise questions and the 31 no-answer cases. A score floor (`--min-score`) cannot refuse false premises (`task1_hard_questions.md`).
+- Not done: a routing test set written by a person and unseen by the router.
+- Summaries: Claude wrote all 999 for the Summarize mode (read in 0.6 s). Story cards (an LLM summary per story for theme search) were not built.

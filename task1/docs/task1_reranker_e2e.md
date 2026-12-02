@@ -85,7 +85,7 @@ without error; every answer has a grade; the second judge agrees on correct vs n
 reranked top 5 equals the earlier retrieval experiment's (same top-1 and same five passages) for at least 95% of the questions of each system,
 which shows that the switch loads the same model and ranks the same.
 
-Outcomes. All hold → gte stays, the docs and CLAUDE.md say so. Claim fails → the default goes back to bge (`DEFAULT_RERANKER =
+Outcomes. All hold → gte stays, and the docs say so. Claim fails → the default goes back to bge (`DEFAULT_RERANKER =
 BASELINE_RERANKER` in `search.py`); the retrieval result stands but "does not carry to answers", and the reader or the prompt is what to look
 at next. A safeguard fails → back to bge, and the failing cases are read before anything else.
 

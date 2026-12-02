@@ -83,15 +83,15 @@ the answer step, which the end-to-end run has to measure.
 
 ## Limits
 - 61 paired items: intervals are about ± 12 points, so only large differences are claimed.
-- Questions are written and checked by Claude, not by a person; the 20-question read in `hard_set/set_report.md` is still to do.
+- Questions are written and checked by Claude, not by a person; a 20-question human read of `hard_set/set_report.md` was not done.
 - No-name questions are long (median 30 words) because they need detail to point to one story.
 - The stories are formulaic and some repeat paragraphs, so the gold paragraph can be matched by an identical one elsewhere (flagged items are
   left out of the paired set).
 - One embedder, one reranker, one run: the reranker comparison is for bge-reranker-base only.
 
-## Next (proposal, to be confirmed)
-1. **Story-level search from the 999 summaries we already have** (the planned story cards, T1-3), then choose the passage inside the
-   chosen stories only. It targets finding the story and would also cut reranker work on CPU.
-2. **A stronger reranker on the saved pools** (Qwen3-Reranker-0.6B, bge-reranker-v2-m3): the pools are saved, so this is one short run.
-Rule to set before the run: adopt only if paired no-name recall@5 rises by at least 10 points (exact McNemar p < 0.05) and the original
+## What followed
+1. **Story-level search from the 999 summaries we already have**, then choose the passage inside the
+   chosen stories only. Run and rejected: no-name recall@5 0.36 → 0.38 (10 points needed), original 0.98 → 0.85 (`task1_story_level_search.md`).
+2. **A stronger reranker on the saved pools** (Qwen3-Reranker-0.6B, bge-reranker-v2-m3, gte-reranker-modernbert-base): adopted. gte-reranker-modernbert-base lifts no-name recall@5 from 0.36 to 0.74 (`task1_reranker_test.md`).
+A rule was set before each run: adopt only if recall@5 on the hard questions rises by at least 10 points (exact McNemar p < 0.05 for the story-level search, p < 0.017 for the three-reranker test) and the original
 questions lose no more than 2 points.

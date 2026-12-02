@@ -8,8 +8,8 @@ The design, the rule and the prediction are in docs/task1_story_expansion.md and
 For each of the 318 questions (the 106 paired items of the harder set, each asked three ways) it
   1. takes today's candidate pool (saved by the earlier retrieval experiments: BM25 30 + dense 30, RRF, at most 60 chunks) and scores
      it with gte-reranker-modernbert-base: the control "T", re-scored on this machine so that every arm shares one setup;
-  2. takes the best 5 stories by those scores (E: story expansion) and the best 10 stories of the adaptive search (A: the approach of the
-     notebook "task1_organized", src/retrieval/adaptive_fusion.py, nothing tuned), and scores every chunk of those stories that is not
+  2. takes the best 5 stories by those scores (E: story expansion) and the best 10 stories of the adaptive search (A: the adaptive approach of
+     src/retrieval/adaptive_fusion.py, nothing tuned), and scores every chunk of those stories that is not
      in the pool yet;
   3. saves every score. analyze_story_expansion.py then builds each arm (E with M = 1..5 stories, A with K = 1..10, both together)
      from these scores alone, so it needs no GPU and the settings can be compared without another run.

@@ -14,7 +14,7 @@ the alternatives considered, the trade-offs and the full numbers.
 | **Example questions and the chatbot's real answers** (every question type, failures included) | [`task1_examples.md`](task1_examples.md) |
 | Harder questions (reworded, no names, false premises) | [`task1_hard_questions.md`](task1_hard_questions.md) |
 | Reranker switch bge → gte: test, confirmation, answers check, regression check | [`task1_reranker_test.md`](task1_reranker_test.md), [`task1_reranker_e2e.md`](task1_reranker_e2e.md), [`task1_reranker_regression.md`](task1_reranker_regression.md) |
-| Experiments tried and rejected | [`task1_story_level_search.md`](task1_story_level_search.md), [`task1_adaptive_fusion.md`](task1_adaptive_fusion.md), [`task1_story_expansion.md`](task1_story_expansion.md) |
+| Experiments tried and not adopted | [`task1_story_level_search.md`](task1_story_level_search.md), [`task1_adaptive_fusion.md`](task1_adaptive_fusion.md), [`task1_story_expansion.md`](task1_story_expansion.md) |
 
 ## 0. Assumptions
 Where the brief and the data disagree, or the brief leaves a choice open, this is what we decided (evidence in
@@ -25,7 +25,7 @@ Where the brief and the data disagree, or the brief leaves a choice open, this i
 | "1,000 stories" | **999 stories.** Row id 308506 is the prompt that generated the dataset, not a story: kept in the metadata (`valid: false`), left out of every index | answering from it would invent a "story" |
 | "100 genres" | **99 genres.** Two genre slots are both "Historical Adventure" (20 stories; every other genre has 10) | counted in the data; Task 2 is therefore a 99-class problem |
 | "What is the story with ID 523 about?" | **No story has id 523.** Ids are random (1,328–998,783), not row numbers; the chatbot says so and does not map 523 to row 523 | guessing a row would give a confident wrong answer |
-| Titles identify stories | **Not always**: two titles are each shared by two different stories (735471 / 623181, 320505 / 632633); the chatbot asks which one | the brief's "Summarize the story titled …" is ambiguous for these |
+| Titles identify stories | **Not always**: two titles are each carried by two different stories (735471 / 623181, 320505 / 632633; each pair differs only in capitalization); the chatbot asks which one | the brief's "Summarize the story titled …" is ambiguous for these |
 | Answers "based on the actual story content" | The chatbot answers only from passages it retrieved and says "I can't find that in these stories" otherwise; it does not use the LLM's general knowledge | the brief asks for answers that exist in the stories |
 | Defective stories | 9 stories end mid-sentence and 2 carry alternative endings; the LLM is told so, and alternative endings are never presented as the real ending | source defects, not ours to repair |
 | "Any question" | Questions about the dataset itself (counts, lists, genres, ids) are answered exactly from SQLite, not from retrieved text | vector search can only approximate a count or a list |
@@ -46,7 +46,7 @@ changed the design:
   - Two titles are each shared by two different stories.
   - 9 stories end mid-sentence.
   - 2 stories carry a set of alternative endings.
-- **Two populations.** Rows 0–899 are full stories (median 1,186 tokens, max 3,668). Rows 900–999 are flash fiction
+- **Two populations.** Rows 0–899 are full stories (median about 1,230 tokens, max 3,668). Rows 900–999 are flash fiction
   (125–285 tokens). The longest story fits easily in the LLM's context, so "summarise story X" can read the whole story.
 
 ## 2. Architecture
@@ -72,7 +72,7 @@ Add metadata per chunk (character and place names, flags for truncated stories a
 **Online (`src/retrieval/`, `src/chatbot/`).** The answer LLM routes every question (`llm_router.py`): it returns a
 small JSON route, and every id, title, genre and name in it is checked in SQLite (`db_checks.py`) before use.
 The database alone decides that an id is missing, a title is shared or a name is ambiguous. Of the five paths, only
-DETAIL and STORY call the LLM a second time to write the answer. Answers cite their sources as "(Title, id)".
+DETAIL and STORY call the LLM a second time to write the answer. Answers cite their sources as "(Title, id)". The app (`src/chatbot/app.py`) has three modes: Chat is the pipeline above (detail question median 14.1 s on a T4: router 4.95 s, search and rerank 0.26 s, LLM answer 8.9 s; other routes 3.6–4.8 s); Lookup answers an id, genre or title straight from SQLite in 0.03–10 ms with no model; Summarize reads a story's pre-written summary from `summaries.db` in under 1 s with no model.
 
 ## 3. Key decisions
 | Decision | Chosen | Main alternatives | Evidence / reason |
@@ -106,7 +106,7 @@ separate Claude agents, [`task1_hard_questions.md`](task1_hard_questions.md)). b
 0.98 / 0.57 / 0.36 (original / reworded / no name). gte-reranker-modernbert-base, chosen by a rule fixed before the
 run, gives **0.98 / 0.77 / 0.74**, and was confirmed on 45 unseen paragraphs (0.98 / 0.89 / 0.67). On the
 answers, judged blind by two Claude judges who agree on 96%: correct answers on the 212 hard questions 50% → 77%,
-original questions 92% → 94%, wrong answers 17 = 17. Cost: about 2× the reranking time on a GPU (0.44 vs 0.21 s).
+original questions 92% → 94%, wrong answers 17 = 17. Cost: about 2× the reranking time on a GPU (415 vs 210 ms per question).
 
 MRR@10 with each reranker, computed from the reranked top 10 that the answers check saved (same 318 questions,
 same run, `artifacts/eval/answers/answers.jsonl`; these 106 original questions are not the 170 above, so compare
@@ -154,7 +154,7 @@ few of them:
 | **Full chatbot + Task 2 genre adapter**, one T4, bge reranker (Task 2 QA check) | peak **11.34 GB** |
 | **Full chatbot as shipped (gte reranker)**, packaged submission run on Kaggle 2× T4, 7 questions (2026-12-02) | peak **7.81 + 3.68 = 11.49 GB** |
 | LLM + embedder + **both** rerankers (bge and gte) in one process, one T4 (answers check / regression check) | peak 11.44 / 13.4 GB |
-| Retrieval (hybrid + rerank) per question | 0.1–0.3 s with bge; gte reranking ~0.44 s per question |
+| Retrieval (hybrid + rerank) per question | 0.1–0.3 s with bge; gte reranking ~0.42 s per question |
 | Whole detail question, one T4 (router + retrieval + answer) | median 13.1 s (290-case run, gte); 14.1 s (40-case run, bge: router 4.95 + retrieval 0.26 + answer 8.9) |
 
 Task 1 and Task 2 together peak at **11.34 GB on one T4** (measured, bge), under half of the 24 GB budget. The
@@ -165,13 +165,13 @@ chatbot as shipped, with gte, peaks at **11.49 GB** (measured); even a process h
 took 131 s: the model downloads its GPU kernels and warms up. The first theme and detail questions also load their
 parts once (25 s, 31 s). After that, questions take 4.5–14 s, as in the measurements above.
 
-## 6. Known limitations and next steps
+## 6. Known limitations
 - **Theme search uses whole-story vectors.** Story cards (an LLM summary per story) were paused: on a T4, 8 stories
   took 8.6 min (~16 h for all 999). Claude later wrote all 999 summaries for the Summarize mode (Task 3,
   `artifacts/cache/summaries.db`), but the THEME path still searches whole-story vectors, so some theme lists
   include an off-target title.
-- **Out-of-scope questions are the weakest family** (4 of 10 pass with either reranker): the router sends half of
-  them down the metadata or theme route. A separate out-of-scope check before routing would be the fix; not tested.
+- **Out-of-scope questions are the weakest family** (bge passes 5 of 10, gte 4 of 10): the router sends half of
+  them down the metadata or theme route. A separate out-of-scope check before routing would be the fix; not tested. On the 40 false-premise questions (a real character, an event that never happens; run without the router) gte answered "can't find" for 33, corrected the premise for 6 and went along with it for 1; of the 31 "not in these stories" cases in the 290-case suite, gte fails 7 and bge 6.
 - **Answer quality is judged by LLMs, not people.** The answers check used two blind Claude judges (96% agreement);
   the end-to-end cases use their own rule checks. No human-graded set.
 - **Routing test cases were written by the developer and by Claude agents.** A fully independent, human-written set

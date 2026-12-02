@@ -8,7 +8,7 @@ Reads the saved predictions and training logs (nothing is re-run) and writes:
     task2/docs/figures/fig1_metrics_by_epoch.svg   validation accuracy / macro F1 per epoch
     task2/docs/figures/fig2_gained_lost.svg        stories gained / lost between stages
     task2/docs/figures/fig3_confusion_test.svg     test confusion matrix, genres involved in errors
-    task2/docs/figures/fig4_training_loss.svg      training loss per logged step (run 2)
+    task2/docs/figures/fig4_training_loss.svg      training loss per logged step
     task2/docs/figures/confusion_test_full.csv     the full 99 × 99 test confusion matrix
 
 Colours: the validated reference palette (categorical slots 1–3; blue↔red diverging
@@ -71,13 +71,10 @@ def svg(w: int, h: int, body: list[str], title: str) -> str:
 
 # ---------------------------------------------------------------------------- #
 def fig_epochs(labels) -> None:
-    run2 = [("eval_epoch_0", A / "qlora/eval_epoch_0/predictions_val.jsonl")] + \
+    epochs = [("eval_epoch_0", A / "qlora/eval_epoch_0/predictions_val.jsonl")] + \
            [(f"e{e}", A / f"qlora_3ep/eval_epoch_{e}/predictions_val.jsonl") for e in (1, 2, 3)]
-    run1 = [A / f"qlora/eval_epoch_{e}/predictions_val.jsonl" for e in (0, 1, 2)]
-    acc2, f12 = zip(*[acc_f1(load(p), labels) for _, p in run2])
-    acc1 = [acc_f1(load(p), labels)[0] for p in run1]
-    series = [("s1", "Accuracy (run 2)", list(acc2)), ("s2", "Macro F1 (run 2)", list(f12)),
-              ("s3", "Accuracy (run 1, replicate)", acc1)]
+    acc2, f12 = zip(*[acc_f1(load(p), labels) for _, p in epochs])
+    series = [("s1", "Accuracy", list(acc2)), ("s2", "Macro F1", list(f12))]
     W, H, L, R, T, B = 760, 420, 64, 250, 56, 56
     lo, hi = 0.3, 0.8
     x = lambda e: L + e * (W - L - R) / 3
@@ -94,7 +91,7 @@ def fig_epochs(labels) -> None:
     label_y = {}
     for cls, name, vals in series:
         pts = " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(vals))
-        dash = ' stroke-dasharray="6 4"' if "replicate" in name else ""
+        dash = ""
         b.append(f'<polyline class="{cls}" points="{pts}" style="fill:none" stroke-width="2"{dash}/>')
         for i, v in enumerate(vals):
             b.append(f'<circle class="{cls} ring" cx="{x(i):.1f}" cy="{y(v):.1f}" r="5" stroke-width="2" '
@@ -194,7 +191,7 @@ def fig_loss() -> int:
     smax = 132
     x = lambda s: L + s / smax * (W - L - R)
     y = lambda v: T + (1.0 - v) / 1.0 * (H - T - B)
-    b = [f'<text class="t1" x="{L}" y="26" font-size="16" font-weight="600">Training loss (answer tokens only), run 2</text>',
+    b = [f'<text class="t1" x="{L}" y="26" font-size="16" font-weight="600">Training loss (answer tokens only)</text>',
          f'<text class="t2" x="{L}" y="44" font-size="12">Mean over each 5-step window · 44 steps per epoch · 2× T4</text>']
     for v in (0.0, 0.25, 0.5, 0.75, 1.0):
         b.append(f'<line class="grid" x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}" stroke-width="1"/>'
