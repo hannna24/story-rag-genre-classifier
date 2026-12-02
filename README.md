@@ -41,6 +41,16 @@ from Hugging Face on first use.
 **Where to run commands:** Task 1 commands run from inside `task1/` (`cd task1`). Task 2 and Task 3 commands run
 from the project root; their code reads Task 1's data and code from `task1/`.
 
+## Hardware used
+| Work | Hardware |
+|---|---|
+| Task 1: indexing (chunks, BM25, SQLite), unit tests | Laptop CPU (below) |
+| Task 1: embeddings, retrieval and reranker evaluations | Colab 1× T4 (16 GB) and Kaggle 1× T4 |
+| Task 1: chatbot end to end, VRAM measurement | Kaggle 2× T4 (peak 11.49 GB with the gte reranker) |
+| Task 2: zero-shot baseline, QLoRA training, evaluation | Kaggle 2× T4 (training peak 9.2 GB per GPU) |
+| Tasks 1 + 2 together (Task 1 preserved check) | Colab 1× T4 (peak 11.34 GB) |
+| Task 3: all CPU benchmarks | Laptop: Intel Core i7-1065G7 (4 cores / 8 threads), 15.8 GB RAM, Windows 11, Python 3.12, llama.cpp b12845 (CPU build), on AC power; no GPU used |
+
 ## Task 1: run the chatbot
 ```bash
 cd task1
