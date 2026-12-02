@@ -1,0 +1,84 @@
+[
+ {"id": "2260e70f", "label": "correct", "unsupported": false, "reason": "Discordians infiltrating Free Spirits"},
+ {"id": "1d8cbbac", "label": "correct", "unsupported": false, "reason": "Discordian infiltration of the group"},
+ {"id": "1b66b5a9", "label": "correct", "unsupported": false, "reason": "infiltration right; extra grievances detail is in story"},
+ {"id": "be0f051b", "label": "correct", "unsupported": false, "reason": "infiltration right; extra detail supported"},
+ {"id": "e3c43657", "label": "wrong", "unsupported": false, "reason": "gives the reason for hesitation, misses Discordian infiltration"},
+ {"id": "43b409ef", "label": "correct", "unsupported": false, "reason": "Discordian infiltration"},
+
+ {"id": "392456de", "label": "correct", "unsupported": false, "reason": "saw through deceit, chipped statue into hero monument"},
+ {"id": "1a3d1fa7", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"},
+ {"id": "bd9c66b3", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"},
+ {"id": "bc8960a9", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"},
+ {"id": "e465e150", "label": "correct", "unsupported": false, "reason": "saw through deceit, chipped statue into hero monument"},
+ {"id": "ad3c2d6d", "label": "not_found", "unsupported": false, "reason": "says passages lack it, cannot find"},
+ {"id": "23b8c1e9", "label": "correct", "unsupported": false, "reason": "saw through deceit, chipped statue into hero monument"},
+
+ {"id": "b535106e", "label": "correct", "unsupported": true, "reason": "key facts right; adds 'transport across the globe' and an other-story block"},
+ {"id": "a18ff6b6", "label": "correct", "unsupported": false, "reason": "correct answer; stray cannot-find line"},
+ {"id": "122c9a56", "label": "correct", "unsupported": false, "reason": "instant communication, new age of exploration"},
+ {"id": "3a9bedd4", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"},
+ {"id": "0f1259e0", "label": "correct", "unsupported": false, "reason": "instant communication, new age of exploration"},
+
+ {"id": "0e51f30d", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"},
+
+ {"id": "81f76d1c", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"},
+
+ {"id": "00d4af59", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send hope message"},
+ {"id": "f42d47cc", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send hope message"},
+ {"id": "b8db0672", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send message; para 13 detail"},
+ {"id": "287d06ca", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send message; para 13 detail"},
+ {"id": "74273ca3", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send hope message"},
+
+ {"id": "5563f616", "label": "wrong", "unsupported": false, "reason": "cites coded messages and scheme, not the final-chance reason"},
+ {"id": "46d483f3", "label": "partly", "unsupported": false, "reason": "gives high stakes (para 18); misses final chance to catch Phantom Pharaoh"},
+ {"id": "00e85ece", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"},
+ {"id": "0b49452d", "label": "correct", "unsupported": false, "reason": "final chance to catch Phantom Pharaoh, end crime spree"},
+ {"id": "217d65a0", "label": "partly", "unsupported": false, "reason": "gives high stakes (para 18); misses final chance to catch thief"},
+ {"id": "c56811cd", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"},
+
+ {"id": "1a2a73ed", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"},
+
+ {"id": "fad409e2", "label": "correct", "unsupported": false, "reason": "protect other creatures, restore peace; details in story"},
+ {"id": "430f801d", "label": "correct", "unsupported": false, "reason": "help fellow creatures, safer happier forest"},
+ {"id": "295d6fbf", "label": "correct", "unsupported": false, "reason": "help fellow creatures, safer happier forest"},
+ {"id": "bdc14f1f", "label": "correct", "unsupported": false, "reason": "help fellow creatures, safer happier forest"},
+ {"id": "711c21c9", "label": "correct", "unsupported": false, "reason": "help fellow creatures, safer happier forest"},
+ {"id": "a319dcb4", "label": "correct", "unsupported": false, "reason": "help fellow creatures, safer happier forest"},
+
+ {"id": "43b7a3a6", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"},
+ {"id": "0b1f9163", "label": "correct", "unsupported": false, "reason": "Celestial Aegis destroyed mothership and fleet"},
+ {"id": "bacfb3d0", "label": "correct", "unsupported": false, "reason": "Celestial Aegis destroyed mothership and fleet"},
+ {"id": "ce9ff57f", "label": "correct", "unsupported": false, "reason": "Celestial Aegis destroyed mothership and fleet"},
+ {"id": "9a8dca03", "label": "correct", "unsupported": false, "reason": "Celestial Aegis destroyed mothership and fleet"},
+
+ {"id": "50c187fc", "label": "correct", "unsupported": false, "reason": "Alistair wanted the sword to rule the world"},
+ {"id": "3aa2e4f9", "label": "correct", "unsupported": false, "reason": "Alistair wanted the sword to rule the world"},
+ {"id": "448aaa9e", "label": "correct", "unsupported": false, "reason": "Alistair wanted the sword to rule the world"},
+ {"id": "d261a7ab", "label": "correct", "unsupported": false, "reason": "Alistair wanted the sword to rule the world"},
+ {"id": "ce177b4e", "label": "correct", "unsupported": true, "reason": "right reason given; adds other-story facts (Alex, Viper, Phoenix)"},
+ {"id": "66b2bc5b", "label": "correct", "unsupported": false, "reason": "Alistair wanted the sword to rule the world"},
+ {"id": "0837b8a3", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"},
+
+ {"id": "d5a804eb", "label": "correct", "unsupported": false, "reason": "darted between buildings, flanked gang, picked off one by one"},
+ {"id": "093923de", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"},
+ {"id": "8babce3b", "label": "correct", "unsupported": false, "reason": "darted between buildings, flanked gang, picked off one by one"},
+ {"id": "5e84f058", "label": "correct", "unsupported": false, "reason": "correct answer; stray cannot-find line"},
+ {"id": "951f58d0", "label": "correct", "unsupported": false, "reason": "darted between buildings, flanked gang, picked off one by one"},
+
+ {"id": "d89a40c0", "label": "correct", "unsupported": false, "reason": "final desperate attack on the Iron Cogwheel"},
+ {"id": "e7c421c7", "label": "correct", "unsupported": false, "reason": "final desperate attack on the airship"},
+ {"id": "7d106c60", "label": "correct", "unsupported": false, "reason": "final desperate attack on the Iron Cogwheel"},
+ {"id": "40497b71", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"},
+ {"id": "e87d1c78", "label": "correct", "unsupported": false, "reason": "final desperate attack on the Iron Cogwheel"},
+
+ {"id": "134c6c92", "label": "wrong", "unsupported": true, "reason": "describes other story (The Neon Metropolis); Syndicate justice not in story"},
+ {"id": "ceda8bbb", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"},
+ {"id": "71710434", "label": "wrong", "unsupported": true, "reason": "describes three other stories, none this one"},
+ {"id": "dc815fe7", "label": "correct", "unsupported": false, "reason": "rebuild world, new society free from corruption and greed"},
+
+ {"id": "37f8a88b", "label": "correct", "unsupported": false, "reason": "gather information, train in war and diplomacy"},
+ {"id": "07a0ca6e", "label": "correct", "unsupported": false, "reason": "gather information, train in war and diplomacy"},
+ {"id": "17fc695a", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"},
+ {"id": "3b8faa18", "label": "correct", "unsupported": false, "reason": "gather information, train in war and diplomacy"}
+]

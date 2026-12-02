@@ -1,0 +1,38 @@
+{
+ "args": {
+  "index": "artifacts/index_shift",
+  "out_dir": "artifacts/eval/expansion",
+  "limit": 0,
+  "seed": 42,
+  "reranker": "cross-encoder:Alibaba-NLP/gte-reranker-modernbert-base",
+  "stub": false
+ },
+ "reranker": "cross-encoder:Alibaba-NLP/gte-reranker-modernbert-base",
+ "dtype": "fp16",
+ "n_questions": 318,
+ "n_scored_this_run": 318,
+ "settings": {
+  "E_MAX": 5,
+  "A_MAX": 10,
+  "adaptive": {
+   "T": 1.4,
+   "w_low": 0.5,
+   "w_high": 5.0
+  }
+ },
+ "load_s": 4.9,
+ "query_embed_s": 34.9,
+ "extra_chunks_median": 71.0,
+ "ms_per_question_median": 935.2,
+ "peak_vram_gb": 1.9,
+ "wall_s_this_run": 348.0,
+ "hardware": {
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "gpu": "Tesla T4",
+  "peak_vram_gb": 1.9,
+  "transformers": "5.24.1",
+  "sentence_transformers": "6.3.0"
+ }
+}

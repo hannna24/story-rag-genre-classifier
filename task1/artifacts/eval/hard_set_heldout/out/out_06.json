@@ -1,0 +1,102 @@
+[
+  {
+    "item": "l0189",
+    "reworded": "In what way did Samuel exploit the gale to overcome the band of lawbreakers?",
+    "reworded_name": "Samuel",
+    "no_name": "How did the town lawman, a reformed bandit, use a sudden dust-laden gale during a street shootout to cut down the crew of a man seeking revenge for his slain brother?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0190",
+    "reworded": "What strict schedule does Horace keep from dawn until bedtime?",
+    "reworded_name": "Horace",
+    "no_name": "What strict daily schedule did the bachelor who inherited a rickety house from a great-aunt keep before becoming obsessed with a sinister porcelain doll?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0192",
+    "reworded": "What nagging sense of emptiness troubled James despite his comfortable, uneventful existence?",
+    "reworded_name": "James",
+    "no_name": "What did the office worker in a busy metropolis, surrounded by devoted relatives and companions, sense was lacking before he bought his wife an antique grandfather clock that trapped them in a repeating day?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": "The original is a why-question, but the gold paragraph gives no reason: it only says he felt something was missing despite an ordinary life (job, family, friends). Both questions therefore ask about that fact (what he felt was lacking) instead of why."
+  },
+  {
+    "item": "l0193",
+    "reworded": "What is Jim best known for, admired by his colleagues and dreaded by crooks?",
+    "reworded_name": "Jim",
+    "no_name": "Who is the tenacious police sleuth, dreaded by crooks in a huge, busy metropolis, who is hunting the thief that stole a wealthy family's priceless meteorite jewel during an engagement party?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": "The original asks who the feared investigator is; a reworded question must contain a name, so it cannot ask for it. It asks the converse instead (what Jim is known for: a skilled, relentless investigator respected by peers and feared by the underworld), which is the same fact in the gold paragraph. The no_name question keeps the 'who' form."
+  },
+  {
+    "item": "l0194",
+    "reworded": "Why does Thomas rise at such an early hour each morning?",
+    "reworded_name": "Thomas",
+    "no_name": "Why does the man employed at a pastry shop, who later quits to roam the globe with a free-spirited woman, rise so early each morning?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0195",
+    "reworded": "How did the public regard Lila and her partner once their deeds came to light?",
+    "reworded_name": "Lila",
+    "no_name": "How did the public react to the painter and his sweetheart, a crime boss's daughter, once they exposed her father's criminal empire and got him arrested?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0196",
+    "reworded": "How did Aria, together with her comrades, finally come face to face with the enemy leader?",
+    "reworded_name": "Aria",
+    "no_name": "How did the young woman who gained elemental abilities from a fallen meteorite, together with her resistance comrades, finally corner the ruthless chief of the sinister organization hunting her?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0197",
+    "reworded": "What larger scheme did the Eagle uncover behind the secretive network's penetration of the two rival superpowers' spy agencies?",
+    "reworded_name": "Eagle",
+    "no_name": "What was the ultimate aim of the secret network that planted moles in the spy agencies of both superpowers, as uncovered by the undercover operative posing as a defector?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0198",
+    "reworded": "What was the party trying to achieve by crossing the arid wasteland with Alistair as their pathfinder?",
+    "reworded_name": "Alistair",
+    "no_name": "What shared aim bound together the ten-strong party, among them a woman seeking her missing sister and a discharged soldier, as they crossed the blistering sands behind their veteran navigator?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0199",
+    "reworded": "Why did Jake let his friendship slip away as he grew conceited and set his sights on professional stardom?",
+    "reworded_name": "Jake",
+    "no_name": "Why did the factory owner's basketball-loving son, pushed toward the pros by his father, grow conceited and drift away from his friend, the farmer's son, who was stuck at home managing an ailing father's land?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  }
+]

@@ -1,0 +1,97 @@
+{
+ "hardware": {
+  "cpu": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+  "physical_cores": 4,
+  "logical_cores": 8,
+  "ram_gb": 15.8,
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10"
+ },
+ "n_questions": 5,
+ "threads": 4,
+ "torch_imported_before_llama_path": false,
+ "app_mem_start": {
+  "rss_gb": 0.09,
+  "private_gb": 0.51,
+  "peak_gb": 0.09
+ },
+ "embed_server_load_s": 6.3,
+ "rerank_server_load_s": 2.6,
+ "llama_embed_ms_per_query": 1084.4,
+ "llama_dense": {
+  "latency_ms_median": 1033.12,
+  "latency_ms_p95": 1053.31,
+  "recall@1": 0.4,
+  "recall@5": 0.6,
+  "recall@10": 0.8,
+  "story_recall@5": 0.6,
+  "mrr@10": 0.525,
+  "n": 5
+ },
+ "llama_rerank": {
+  "latency_ms_median": 77603.02,
+  "latency_ms_p95": 80056.32,
+  "recall@1": 0.8,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "story_recall@5": 1.0,
+  "mrr@10": 0.9,
+  "n": 5
+ },
+ "app_mem_llama_path": {
+  "rss_gb": 0.14,
+  "private_gb": 0.58,
+  "peak_gb": 0.14
+ },
+ "torch_imported_after_llama_path": false,
+ "embed_server_mem": {
+  "rss_gb": 0.74,
+  "private_gb": 0.46,
+  "peak_gb": 0.74
+ },
+ "rerank_server_mem": {
+  "rss_gb": 0.32,
+  "private_gb": 0.24,
+  "peak_gb": 0.32
+ },
+ "torch_embed_ms_per_query": 2390.6,
+ "torch_dense": {
+  "latency_ms_median": 2320.11,
+  "latency_ms_p95": 2328.78,
+  "recall@1": 0.4,
+  "recall@5": 0.6,
+  "recall@10": 0.8,
+  "story_recall@5": 0.6,
+  "mrr@10": 0.525,
+  "n": 5
+ },
+ "torch_rerank": {
+  "latency_ms_median": 68934.98,
+  "latency_ms_p95": 71545.49,
+  "recall@1": 0.8,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "story_recall@5": 1.0,
+  "mrr@10": 0.9,
+  "n": 5
+ },
+ "app_mem_torch_models_added_gb": 4.32,
+ "app_mem_after_torch": {
+  "rss_gb": 4.22,
+  "private_gb": 4.94,
+  "peak_gb": 4.31
+ },
+ "query_cosine": {
+  "min": 0.9991,
+  "median": 0.9992,
+  "mean": 0.9992
+ },
+ "rerank_score_spearman": {
+  "n_queries": 3,
+  "min": 0.998,
+  "median": 0.9988
+ },
+ "rerank_same_top1": "3/3",
+ "rerank_same_gold_rank": "5/5",
+ "wall_s": 1342.3
+}

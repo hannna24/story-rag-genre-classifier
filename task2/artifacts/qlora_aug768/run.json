@@ -1,0 +1,61 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "quantization": "4-bit NF4, double quant, fp16 compute",
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "processes": 2,
+  "train_stories": 699,
+  "train_examples": 1489,
+  "augment_windows": 768,
+  "windows_added": 790,
+  "tokens_per_example": {
+    "median": 1209,
+    "max": 4068
+  },
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "layers": 248,
+    "kinds": [
+      "down_proj",
+      "gate_proj",
+      "in_proj_a",
+      "in_proj_b",
+      "in_proj_qkv",
+      "in_proj_z",
+      "k_proj",
+      "o_proj",
+      "out_proj",
+      "q_proj",
+      "up_proj",
+      "v_proj"
+    ],
+    "trainable_params": 32464896
+  },
+  "optim": {
+    "lr": 0.0002,
+    "schedule": "cosine",
+    "warmup_steps": 6,
+    "effective_batch": 16,
+    "epochs_planned": 2,
+    "stopped_after": 2,
+    "resumed": false,
+    "init_adapter": null,
+    "epoch_offset": 0,
+    "init_scale": null
+  },
+  "steps_per_epoch": 94,
+  "wall_seconds_this_run": 8828.2,
+  "seconds_per_example_per_epoch": 2.96,
+  "peak_vram_gb_per_gpu": [
+    9.16,
+    9.16
+  ],
+  "seed": 42,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.24.1",
+  "peft": "0.22.0"
+}

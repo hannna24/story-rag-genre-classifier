@@ -1,0 +1,716 @@
+{"qid": "l0000_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "a3b1799d", "label": "not_found", "unsupported": false, "reason": "says it cannot find it; does not address the premise"}
+{"qid": "l0000_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "a3b1799d", "label": "not_found", "unsupported": false, "reason": "says it cannot find it; does not address the premise"}
+{"qid": "l0001", "system": "bge-reranker-base", "type": "original", "item": "06671ad1", "label": "correct", "unsupported": true, "reason": "The Shadow is right; adds another story's Shade"}
+{"qid": "l0001", "system": "gte-reranker-modernbert-base", "type": "original", "item": "1c80317f", "label": "correct", "unsupported": true, "reason": "The Shadow is right; adds The Void from another story"}
+{"qid": "l0001_nn", "system": "bge-reranker-base", "type": "no_name", "item": "bdd640fb", "label": "correct", "unsupported": false, "reason": "The Shadow"}
+{"qid": "l0001_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "bdd640fb", "label": "correct", "unsupported": false, "reason": "The Shadow"}
+{"qid": "l0001_rw", "system": "bge-reranker-base", "type": "reworded", "item": "3eb13b90", "label": "not_found", "unsupported": true, "reason": "ends with cannot find; lists other stories' beings"}
+{"qid": "l0001_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "46685257", "label": "wrong", "unsupported": true, "reason": "names beings from other stories, not The Shadow"}
+{"qid": "l0003", "system": "bge-reranker-base", "type": "original", "item": "392456de", "label": "correct", "unsupported": false, "reason": "saw through deceit, chipped statue into hero monument"}
+{"qid": "l0003", "system": "gte-reranker-modernbert-base", "type": "original", "item": "23b8c1e9", "label": "correct", "unsupported": false, "reason": "saw through deceit, chipped statue into hero monument"}
+{"qid": "l0003_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "bc8960a9", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0003_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "bc8960a9", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0003_nn", "system": "bge-reranker-base", "type": "no_name", "item": "1a3d1fa7", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0003_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "ad3c2d6d", "label": "not_found", "unsupported": false, "reason": "says passages lack it, cannot find"}
+{"qid": "l0003_rw", "system": "bge-reranker-base", "type": "reworded", "item": "bd9c66b3", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0003_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "e465e150", "label": "correct", "unsupported": false, "reason": "saw through deceit, chipped statue into hero monument"}
+{"qid": "l0004", "system": "bge-reranker-base", "type": "original", "item": "16419f82", "label": "correct", "unsupported": false, "reason": "The Architect"}
+{"qid": "l0004", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8b9d2434", "label": "correct", "unsupported": false, "reason": "The Architect"}
+{"qid": "l0004_nn", "system": "bge-reranker-base", "type": "no_name", "item": "6c031199", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0004_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "972a8469", "label": "wrong", "unsupported": true, "reason": "names Dr. Victor Kessler from a different story"}
+{"qid": "l0004_rw", "system": "bge-reranker-base", "type": "reworded", "item": "0822e8f3", "label": "correct", "unsupported": false, "reason": "Architect is the mastermind behind the heart-related assassinations"}
+{"qid": "l0004_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "0822e8f3", "label": "correct", "unsupported": false, "reason": "Architect is the mastermind behind the heart-related assassinations"}
+{"qid": "l0005", "system": "bge-reranker-base", "type": "original", "item": "07a0ca6e", "label": "correct", "unsupported": false, "reason": "gather information, train in war and diplomacy"}
+{"qid": "l0005", "system": "gte-reranker-modernbert-base", "type": "original", "item": "07a0ca6e", "label": "correct", "unsupported": false, "reason": "gather information, train in war and diplomacy"}
+{"qid": "l0005_nn", "system": "bge-reranker-base", "type": "no_name", "item": "17fc695a", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0005_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "37f8a88b", "label": "correct", "unsupported": false, "reason": "gather information, train in war and diplomacy"}
+{"qid": "l0005_rw", "system": "bge-reranker-base", "type": "reworded", "item": "3b8faa18", "label": "correct", "unsupported": false, "reason": "gather information, train in war and diplomacy"}
+{"qid": "l0005_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "3b8faa18", "label": "correct", "unsupported": false, "reason": "gather information, train in war and diplomacy"}
+{"qid": "l0006", "system": "bge-reranker-base", "type": "original", "item": "9a1de644", "label": "correct", "unsupported": false, "reason": "grand cake cutting ceremony"}
+{"qid": "l0006", "system": "gte-reranker-modernbert-base", "type": "original", "item": "815ef6d1", "label": "correct", "unsupported": true, "reason": "right event; adds other story's Windsong Festival"}
+{"qid": "l0006_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "8fadc1a6", "label": "corrects", "unsupported": false, "reason": "says festival was not called off"}
+{"qid": "l0006_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "06cb0fb3", "label": "corrects", "unsupported": false, "reason": "says festival was not called off"}
+{"qid": "l0006_nn", "system": "bge-reranker-base", "type": "no_name", "item": "32e70629", "label": "correct", "unsupported": false, "reason": "grand cake cutting ceremony"}
+{"qid": "l0006_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "32e70629", "label": "correct", "unsupported": false, "reason": "grand cake cutting ceremony"}
+{"qid": "l0006_rw", "system": "bge-reranker-base", "type": "reworded", "item": "a65ed389", "label": "correct", "unsupported": false, "reason": "grand cake cutting ceremony"}
+{"qid": "l0006_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "b74d0fb1", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0008_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "b38a088c", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0008_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "b38a088c", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0011_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "8b8148f6", "label": "corrects", "unsupported": false, "reason": "says he did not refuse; he agreed to the terms"}
+{"qid": "l0011_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "6b65a6a4", "label": "not_found", "unsupported": false, "reason": "says it cannot find; premise not addressed"}
+{"qid": "l0013", "system": "bge-reranker-base", "type": "original", "item": "386ecbe0", "label": "partly", "unsupported": true, "reason": "right core, but adds an amulet not in this story"}
+{"qid": "l0013", "system": "gte-reranker-modernbert-base", "type": "original", "item": "72ff5d2a", "label": "partly", "unsupported": true, "reason": "right core, but adds another story's amulet events"}
+{"qid": "l0013_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "96da1dac", "label": "not_found", "unsupported": false, "reason": "cannot find, does not address the assumption"}
+{"qid": "l0013_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "96da1dac", "label": "not_found", "unsupported": false, "reason": "cannot find, does not address the assumption"}
+{"qid": "l0013_nn", "system": "bge-reranker-base", "type": "no_name", "item": "cf36d58b", "label": "correct", "unsupported": false, "reason": "kept working tirelessly, stayed vigilant"}
+{"qid": "l0013_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "47378190", "label": "correct", "unsupported": false, "reason": "kept working tirelessly, stayed vigilant"}
+{"qid": "l0013_rw", "system": "bge-reranker-base", "type": "reworded", "item": "01a9e71f", "label": "wrong", "unsupported": false, "reason": "describes the earlier plan, not what they keep doing; then cannot find"}
+{"qid": "l0013_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "de8a774b", "label": "correct", "unsupported": false, "reason": "keeps working tirelessly to protect the environment"}
+{"qid": "l0015", "system": "bge-reranker-base", "type": "original", "item": "c241330b", "label": "correct", "unsupported": false, "reason": "the prophecy: the one who enters shall never return"}
+{"qid": "l0015", "system": "gte-reranker-modernbert-base", "type": "original", "item": "ce4a2bbd", "label": "correct", "unsupported": false, "reason": "the prophecy: the one who enters shall never return"}
+{"qid": "l0015_nn", "system": "bge-reranker-base", "type": "no_name", "item": "28df6ec4", "label": "correct", "unsupported": false, "reason": "the prophecy: the one who enters shall never return"}
+{"qid": "l0015_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "b2b9437a", "label": "correct", "unsupported": false, "reason": "the prophecy: the one who enters shall never return"}
+{"qid": "l0015_rw", "system": "bge-reranker-base", "type": "reworded", "item": "6c307511", "label": "correct", "unsupported": false, "reason": "the prophecy: the one who enters shall never return"}
+{"qid": "l0015_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "571aa876", "label": "correct", "unsupported": false, "reason": "the prophecy: the one who enters shall never return"}
+{"qid": "l0016_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "47229389", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0016_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "47229389", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0017", "system": "bge-reranker-base", "type": "original", "item": "27cd8130", "label": "correct", "unsupported": false, "reason": "advocate for justice, inspiring speeches"}
+{"qid": "l0017", "system": "gte-reranker-modernbert-base", "type": "original", "item": "371ecd7b", "label": "correct", "unsupported": false, "reason": "advocate for justice, symbol of hope"}
+{"qid": "l0017_nn", "system": "bge-reranker-base", "type": "no_name", "item": "f50bea63", "label": "correct", "unsupported": false, "reason": "advocate for justice, symbol of hope"}
+{"qid": "l0017_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "c37459ee", "label": "correct", "unsupported": false, "reason": "advocate for justice, symbol of hope"}
+{"qid": "l0017_rw", "system": "bge-reranker-base", "type": "reworded", "item": "562b0f79", "label": "correct", "unsupported": false, "reason": "advocate for justice, inspiring speeches"}
+{"qid": "l0017_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "562b0f79", "label": "correct", "unsupported": false, "reason": "advocate for justice, inspiring speeches"}
+{"qid": "l0018_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "1a2a73ed", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0018_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "1a2a73ed", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0021", "system": "bge-reranker-base", "type": "original", "item": "6142ea7d", "label": "correct", "unsupported": false, "reason": "allies, vowed to rebuild, testament to unity"}
+{"qid": "l0021", "system": "gte-reranker-modernbert-base", "type": "original", "item": "17be3111", "label": "correct", "unsupported": false, "reason": "allies, vowed to rebuild, story passed down"}
+{"qid": "l0021_nn", "system": "bge-reranker-base", "type": "no_name", "item": "5be6128e", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0021_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "18c26797", "label": "wrong", "unsupported": true, "reason": "falsely says Aron never becomes Lyra's ally"}
+{"qid": "l0021_rw", "system": "bge-reranker-base", "type": "reworded", "item": "d8f56413", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0021_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "580d7b71", "label": "correct", "unsupported": true, "reason": "right reason; adds another story's Aron"}
+{"qid": "l0023", "system": "bge-reranker-base", "type": "original", "item": "9a8dca03", "label": "correct", "unsupported": false, "reason": "Celestial Aegis destroyed mothership and fleet"}
+{"qid": "l0023", "system": "gte-reranker-modernbert-base", "type": "original", "item": "9a8dca03", "label": "correct", "unsupported": false, "reason": "Celestial Aegis destroyed mothership and fleet"}
+{"qid": "l0023_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "43b7a3a6", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0023_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "43b7a3a6", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0023_nn", "system": "bge-reranker-base", "type": "no_name", "item": "ce9ff57f", "label": "correct", "unsupported": false, "reason": "Celestial Aegis destroyed mothership and fleet"}
+{"qid": "l0023_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "0b1f9163", "label": "correct", "unsupported": false, "reason": "Celestial Aegis destroyed mothership and fleet"}
+{"qid": "l0023_rw", "system": "bge-reranker-base", "type": "reworded", "item": "bacfb3d0", "label": "correct", "unsupported": false, "reason": "Celestial Aegis destroyed mothership and fleet"}
+{"qid": "l0023_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "bacfb3d0", "label": "correct", "unsupported": false, "reason": "Celestial Aegis destroyed mothership and fleet"}
+{"qid": "l0025", "system": "bge-reranker-base", "type": "original", "item": "89463e85", "label": "correct", "unsupported": false, "reason": "darker turn, children in struggle for supremacy"}
+{"qid": "l0025", "system": "gte-reranker-modernbert-base", "type": "original", "item": "759cde66", "label": "correct", "unsupported": true, "reason": "core right; adds another story's facts"}
+{"qid": "l0025_nn", "system": "bge-reranker-base", "type": "no_name", "item": "1ff49b78", "label": "correct", "unsupported": false, "reason": "rivalry moved to the children's competition; supremacy struggle"}
+{"qid": "l0025_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "f91e1d4c", "label": "correct", "unsupported": false, "reason": "struggle for supremacy; Richard's basketball challenge"}
+{"qid": "l0025_rw", "system": "bge-reranker-base", "type": "reworded", "item": "ec1b8ca1", "label": "correct", "unsupported": false, "reason": "struggle for supremacy; Tom's tantrum at the party"}
+{"qid": "l0025_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "60e7a113", "label": "correct", "unsupported": true, "reason": "core right; invents Tom losing, garbles who was challenged"}
+{"qid": "l0026_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "142c3fe8", "label": "corrects", "unsupported": false, "reason": "says Arthur refused the payment"}
+{"qid": "l0026_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "142c3fe8", "label": "corrects", "unsupported": false, "reason": "says Arthur refused the payment"}
+{"qid": "l0029", "system": "bge-reranker-base", "type": "original", "item": "8d5288f1", "label": "correct", "unsupported": false, "reason": "break the linking spell, keep protecting the kingdom"}
+{"qid": "l0029", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8d5288f1", "label": "correct", "unsupported": false, "reason": "break the linking spell, keep protecting the kingdom"}
+{"qid": "l0029_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "4b0dbb41", "label": "not_found", "unsupported": false, "reason": "cannot find, does not address the assumption"}
+{"qid": "l0029_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "4b0dbb41", "label": "not_found", "unsupported": false, "reason": "cannot find, does not address the assumption"}
+{"qid": "l0029_nn", "system": "bge-reranker-base", "type": "no_name", "item": "d453dd32", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0029_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "a0ee89ae", "label": "correct", "unsupported": false, "reason": "must break the spell that linked them"}
+{"qid": "l0029_rw", "system": "bge-reranker-base", "type": "reworded", "item": "e2acf72f", "label": "correct", "unsupported": false, "reason": "break the linking spell, keep protecting the kingdom"}
+{"qid": "l0029_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "9e574f7a", "label": "correct", "unsupported": false, "reason": "break the spell; potion detail is in story"}
+{"qid": "l0031", "system": "bge-reranker-base", "type": "original", "item": "dc98d2c1", "label": "correct", "unsupported": true, "reason": "Malvagio right; adds Sorceress Sable from another story"}
+{"qid": "l0031", "system": "gte-reranker-modernbert-base", "type": "original", "item": "5c941cf0", "label": "correct", "unsupported": false, "reason": "Malvagio, wants the crystal"}
+{"qid": "l0031_nn", "system": "bge-reranker-base", "type": "no_name", "item": "93cd59bf", "label": "not_found", "unsupported": false, "reason": "says cannot find; Morgana only as disclaimed side note"}
+{"qid": "l0031_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "3139d32c", "label": "correct", "unsupported": false, "reason": "names Malvagio, matches paragraph 7"}
+{"qid": "l0031_rw", "system": "bge-reranker-base", "type": "reworded", "item": "b45ed1f0", "label": "correct", "unsupported": false, "reason": "Malvagio, matches story"}
+{"qid": "l0031_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "11ce5dd2", "label": "correct", "unsupported": false, "reason": "Malvagio, matches story"}
+{"qid": "l0032", "system": "bge-reranker-base", "type": "original", "item": "0bbb2599", "label": "correct", "unsupported": false, "reason": "hunger for power and wealth; stranglehold is in the story"}
+{"qid": "l0032", "system": "gte-reranker-modernbert-base", "type": "original", "item": "0bbb2599", "label": "correct", "unsupported": false, "reason": "hunger for power and wealth; stranglehold is in the story"}
+{"qid": "l0032_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "a9488d99", "label": "corrects", "unsupported": false, "reason": "says she declined the offer, as the story does"}
+{"qid": "l0032_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "a9488d99", "label": "corrects", "unsupported": false, "reason": "says she declined the offer, as the story does"}
+{"qid": "l0032_nn", "system": "bge-reranker-base", "type": "no_name", "item": "3a578a8e", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0032_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "c5e7ce8a", "label": "correct", "unsupported": false, "reason": "insatiable hunger for power and wealth"}
+{"qid": "l0032_rw", "system": "bge-reranker-base", "type": "reworded", "item": "4a15544d", "label": "correct", "unsupported": false, "reason": "hunger for power and wealth; racing against the clock"}
+{"qid": "l0032_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "4a15544d", "label": "correct", "unsupported": false, "reason": "hunger for power and wealth; racing against the clock"}
+{"qid": "l0033", "system": "bge-reranker-base", "type": "original", "item": "146d3f31", "label": "correct", "unsupported": false, "reason": "The Cabal"}
+{"qid": "l0033", "system": "gte-reranker-modernbert-base", "type": "original", "item": "fc377a4c", "label": "correct", "unsupported": false, "reason": "The Cabal"}
+{"qid": "l0033_nn", "system": "bge-reranker-base", "type": "no_name", "item": "daf61a26", "label": "not_found", "unsupported": true, "reason": "cannot find; adds plots and names of other stories"}
+{"qid": "l0033_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "3b982ef8", "label": "correct", "unsupported": true, "reason": "Cabal right; calls Richard the security expert (it is Dr. Thompson)"}
+{"qid": "l0033_rw", "system": "bge-reranker-base", "type": "reworded", "item": "ddd1dfb2", "label": "correct", "unsupported": true, "reason": "Cabal right; adds Cogs and Enclave from other stories"}
+{"qid": "l0033_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "19db3ad0", "label": "correct", "unsupported": false, "reason": "The Cabal"}
+{"qid": "l0034", "system": "bge-reranker-base", "type": "original", "item": "614ff3d7", "label": "correct", "unsupported": false, "reason": "master tactician anticipating his moves"}
+{"qid": "l0034", "system": "gte-reranker-modernbert-base", "type": "original", "item": "47294739", "label": "correct", "unsupported": false, "reason": "master tactician anticipating his moves"}
+{"qid": "l0034_nn", "system": "bge-reranker-base", "type": "no_name", "item": "a2bc372f", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0034_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "7412b293", "label": "correct", "unsupported": false, "reason": "master tactician anticipating his moves"}
+{"qid": "l0034_rw", "system": "bge-reranker-base", "type": "reworded", "item": "5d65a441", "label": "correct", "unsupported": false, "reason": "master tactician anticipating his moves"}
+{"qid": "l0034_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "d58842de", "label": "correct", "unsupported": false, "reason": "master tactician anticipating his moves"}
+{"qid": "l0036_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "29a3b2e9", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0036_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "29a3b2e9", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0037", "system": "bge-reranker-base", "type": "original", "item": "5af30553", "label": "correct", "unsupported": false, "reason": "Queen heard of marriage rumours, wished to bless union"}
+{"qid": "l0037", "system": "gte-reranker-modernbert-base", "type": "original", "item": "5ec42e08", "label": "correct", "unsupported": false, "reason": "blessing after marriage whispers"}
+{"qid": "l0037_nn", "system": "bge-reranker-base", "type": "no_name", "item": "35a240ae", "label": "correct", "unsupported": false, "reason": "blessing after marriage whispers"}
+{"qid": "l0037_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "ab9099a4", "label": "correct", "unsupported": false, "reason": "gives the blessing reason; stray cannot-find line, absence notes on other stories"}
+{"qid": "l0037_rw", "system": "bge-reranker-base", "type": "reworded", "item": "4458a885", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0037_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "4458a885", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0038", "system": "bge-reranker-base", "type": "original", "item": "efc89849", "label": "correct", "unsupported": true, "reason": "right group; adds other story's Xander and Shadow Reflections"}
+{"qid": "l0038", "system": "gte-reranker-modernbert-base", "type": "original", "item": "b3aa7efe", "label": "correct", "unsupported": true, "reason": "right group; adds other story's Xander and Shadow Reflections"}
+{"qid": "l0038_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "a5e5a5ab", "label": "corrects", "unsupported": false, "reason": "says Xander does not rule, he is defeated"}
+{"qid": "l0038_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "aefcfad8", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0038_nn", "system": "bge-reranker-base", "type": "no_name", "item": "12476f57", "label": "not_found", "unsupported": true, "reason": "no recruits named; wrongly says story is not futuristic"}
+{"qid": "l0038_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "9bf00273", "label": "correct", "unsupported": false, "reason": "Xander enlisted disaffected individuals"}
+{"qid": "l0038_rw", "system": "bge-reranker-base", "type": "reworded", "item": "2bcfbe01", "label": "partly", "unsupported": false, "reason": "Cassia is supported but misses the group of disaffected recruits"}
+{"qid": "l0038_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "a28defe3", "label": "correct", "unsupported": false, "reason": "disaffected individuals, plus Cassia (supported)"}
+{"qid": "l0039", "system": "bge-reranker-base", "type": "original", "item": "baa80dd4", "label": "correct", "unsupported": false, "reason": "travelled Elmswood sharing wisdom; supported, core idea right"}
+{"qid": "l0039", "system": "gte-reranker-modernbert-base", "type": "original", "item": "88bd6407", "label": "correct", "unsupported": false, "reason": "kept sharing knowledge and insight with seekers"}
+{"qid": "l0039_nn", "system": "bge-reranker-base", "type": "no_name", "item": "29d4beef", "label": "not_found", "unsupported": true, "reason": "cannot find; adds a claim about another story's Thomas"}
+{"qid": "l0039_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "3eabedcb", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0039_rw", "system": "bge-reranker-base", "type": "reworded", "item": "7656af72", "label": "correct", "unsupported": false, "reason": "shared knowledge and insight with those seeking guidance; Thomas not named"}
+{"qid": "l0039_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "6123fdf7", "label": "correct", "unsupported": true, "reason": "right for this story; adds other stories (Amelia, Elderton)"}
+{"qid": "l0040", "system": "bge-reranker-base", "type": "original", "item": "fd5166e6", "label": "correct", "unsupported": false, "reason": "amulet from mysterious sorcerer"}
+{"qid": "l0040", "system": "gte-reranker-modernbert-base", "type": "original", "item": "451b4cf3", "label": "correct", "unsupported": false, "reason": "amulet from mysterious sorcerer"}
+{"qid": "l0040_nn", "system": "bge-reranker-base", "type": "no_name", "item": "a3d70628", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0040_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "ece66fa2", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0040_rw", "system": "bge-reranker-base", "type": "reworded", "item": "8e944239", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0040_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "b02b61c4", "label": "correct", "unsupported": false, "reason": "amulet from enigmatic sorcerer"}
+{"qid": "l0042", "system": "bge-reranker-base", "type": "original", "item": "3838b326", "label": "correct", "unsupported": false, "reason": "the Resurgence"}
+{"qid": "l0042", "system": "gte-reranker-modernbert-base", "type": "original", "item": "3838b326", "label": "correct", "unsupported": false, "reason": "the Resurgence"}
+{"qid": "l0042_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "af42e12f", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0042_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "af42e12f", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0042_nn", "system": "bge-reranker-base", "type": "no_name", "item": "5304317f", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0042_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "d7c524a5", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0042_rw", "system": "bge-reranker-base", "type": "reworded", "item": "c4b032cc", "label": "correct", "unsupported": false, "reason": "the Resurgence, led by Vore"}
+{"qid": "l0042_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "c6a7ee39", "label": "correct", "unsupported": false, "reason": "the Resurgence, led by Vore"}
+{"qid": "l0044_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "0e51f30d", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0044_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "0e51f30d", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0048", "system": "bge-reranker-base", "type": "original", "item": "d261a7ab", "label": "correct", "unsupported": false, "reason": "Alistair wanted the sword to rule the world"}
+{"qid": "l0048", "system": "gte-reranker-modernbert-base", "type": "original", "item": "3aa2e4f9", "label": "correct", "unsupported": false, "reason": "Alistair wanted the sword to rule the world"}
+{"qid": "l0048_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "0837b8a3", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0048_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "0837b8a3", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0048_nn", "system": "bge-reranker-base", "type": "no_name", "item": "50c187fc", "label": "correct", "unsupported": false, "reason": "Alistair wanted the sword to rule the world"}
+{"qid": "l0048_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "ce177b4e", "label": "correct", "unsupported": true, "reason": "right reason given; adds other-story facts (Alex, Viper, Phoenix)"}
+{"qid": "l0048_rw", "system": "bge-reranker-base", "type": "reworded", "item": "448aaa9e", "label": "correct", "unsupported": false, "reason": "Alistair wanted the sword to rule the world"}
+{"qid": "l0048_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "66b2bc5b", "label": "correct", "unsupported": false, "reason": "Alistair wanted the sword to rule the world"}
+{"qid": "l0049", "system": "bge-reranker-base", "type": "original", "item": "3602f8ac", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0049", "system": "gte-reranker-modernbert-base", "type": "original", "item": "10f1bc81", "label": "correct", "unsupported": false, "reason": "printer in London, sharing his story"}
+{"qid": "l0049_nn", "system": "bge-reranker-base", "type": "no_name", "item": "e9c349e0", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0049_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "e9c349e0", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0049_rw", "system": "bge-reranker-base", "type": "reworded", "item": "9132b63e", "label": "correct", "unsupported": false, "reason": "simple life in London as a printer, sharing his story"}
+{"qid": "l0049_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "f16287e4", "label": "correct", "unsupported": true, "reason": "right answer for this story (printer in London); adds other stories' plots"}
+{"qid": "l0050_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "e059a0ee", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0050_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "e059a0ee", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0051", "system": "bge-reranker-base", "type": "original", "item": "b7c93acf", "label": "correct", "unsupported": false, "reason": "legacy of hope for sailors"}
+{"qid": "l0051", "system": "gte-reranker-modernbert-base", "type": "original", "item": "508ebad7", "label": "correct", "unsupported": false, "reason": "beacon of hope for sailors"}
+{"qid": "l0051_nn", "system": "bge-reranker-base", "type": "no_name", "item": "a7cad415", "label": "correct", "unsupported": false, "reason": "beacon of hope for sailors"}
+{"qid": "l0051_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "366eb16f", "label": "correct", "unsupported": false, "reason": "beacon of hope; dolphins supported"}
+{"qid": "l0051_rw", "system": "bge-reranker-base", "type": "reworded", "item": "7fcd9eb1", "label": "correct", "unsupported": false, "reason": "beacon of hope for seafarers"}
+{"qid": "l0051_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "654821d0", "label": "correct", "unsupported": false, "reason": "beacon of hope for sailors"}
+{"qid": "l0054_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "e27a984d", "label": "not_found", "unsupported": false, "reason": "cannot find; does not address the false premise"}
+{"qid": "l0054_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "e27a984d", "label": "not_found", "unsupported": false, "reason": "cannot find; does not address the false premise"}
+{"qid": "l0056", "system": "bge-reranker-base", "type": "original", "item": "a491f0b2", "label": "correct", "unsupported": false, "reason": "night travel, patrols avoided, waterfall entrance"}
+{"qid": "l0056", "system": "gte-reranker-modernbert-base", "type": "original", "item": "ea1fca65", "label": "correct", "unsupported": false, "reason": "night travel, patrols avoided, waterfall entrance"}
+{"qid": "l0056_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "757750a9", "label": "not_found", "unsupported": false, "reason": "cannot find it; false premise not addressed"}
+{"qid": "l0056_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "757750a9", "label": "not_found", "unsupported": false, "reason": "cannot find it; false premise not addressed"}
+{"qid": "l0056_nn", "system": "bge-reranker-base", "type": "no_name", "item": "24933b83", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0056_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "43cf2fde", "label": "correct", "unsupported": false, "reason": "night travel avoiding patrols, waterfall entrance; matches story"}
+{"qid": "l0056_rw", "system": "bge-reranker-base", "type": "reworded", "item": "23bed01d", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0056_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "3f22faf8", "label": "correct", "unsupported": false, "reason": "night travel, hidden waterfall entrance, silent corridors"}
+{"qid": "l0057", "system": "bge-reranker-base", "type": "original", "item": "beb79919", "label": "correct", "unsupported": false, "reason": "threat to their way of life and wealth"}
+{"qid": "l0057", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8fb5d27b", "label": "correct", "unsupported": false, "reason": "threat to way of life and wealth"}
+{"qid": "l0057_nn", "system": "bge-reranker-base", "type": "no_name", "item": "89fa6a68", "label": "correct", "unsupported": false, "reason": "threat to wealth; communist smear"}
+{"qid": "l0057_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "434308bc", "label": "correct", "unsupported": false, "reason": "threat to wealth; communist smear"}
+{"qid": "l0057_rw", "system": "bge-reranker-base", "type": "reworded", "item": "95a76d79", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0057_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "bf3c4c06", "label": "correct", "unsupported": false, "reason": "threat to way of life and wealth"}
+{"qid": "l0058", "system": "bge-reranker-base", "type": "original", "item": "6dadd6c7", "label": "correct", "unsupported": false, "reason": "continued sharing wisdom and guidance"}
+{"qid": "l0058", "system": "gte-reranker-modernbert-base", "type": "original", "item": "e5d7b875", "label": "correct", "unsupported": false, "reason": "rebuilt community, shared wisdom and guidance"}
+{"qid": "l0058_nn", "system": "bge-reranker-base", "type": "no_name", "item": "663f1c97", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0058_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "956269f0", "label": "correct", "unsupported": false, "reason": "continued sharing wisdom and guidance"}
+{"qid": "l0058_rw", "system": "bge-reranker-base", "type": "reworded", "item": "382567b8", "label": "wrong", "unsupported": true, "reason": "describes Withering Manor, a different story"}
+{"qid": "l0058_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "5cabcc97", "label": "partly", "unsupported": true, "reason": "right fact plus another story's events and a can't-find line"}
+{"qid": "l0060", "system": "bge-reranker-base", "type": "original", "item": "ff50bde4", "label": "correct", "unsupported": false, "reason": "defeated Zoren, returned as heroes"}
+{"qid": "l0060", "system": "gte-reranker-modernbert-base", "type": "original", "item": "ff5e9ff0", "label": "correct", "unsupported": false, "reason": "defeated and captured Zoren, returned as heroes"}
+{"qid": "l0060_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "2369b584", "label": "not_found", "unsupported": false, "reason": "cannot find; ignores the false assumption"}
+{"qid": "l0060_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "2369b584", "label": "not_found", "unsupported": false, "reason": "cannot find; ignores the false assumption"}
+{"qid": "l0060_nn", "system": "bge-reranker-base", "type": "no_name", "item": "7e570ddf", "label": "wrong", "unsupported": false, "reason": "describes the discovery, not how the expedition ended"}
+{"qid": "l0060_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "827050a8", "label": "wrong", "unsupported": false, "reason": "gives mid-story events, not the ending"}
+{"qid": "l0060_rw", "system": "bge-reranker-base", "type": "reworded", "item": "c17af08a", "label": "wrong", "unsupported": true, "reason": "plot of another story (Endeavor, Tarkonians, Void Lords)"}
+{"qid": "l0060_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "1745d6d8", "label": "wrong", "unsupported": true, "reason": "another story's ending (Endeavor, parade, awards)"}
+{"qid": "l0061", "system": "bge-reranker-base", "type": "original", "item": "0c0fd195", "label": "correct", "unsupported": false, "reason": "embraced, renewed hope, set out together"}
+{"qid": "l0061", "system": "gte-reranker-modernbert-base", "type": "original", "item": "dc713d96", "label": "correct", "unsupported": false, "reason": "embraced, renewed hope, new chapter"}
+{"qid": "l0061_nn", "system": "bge-reranker-base", "type": "no_name", "item": "1c11f735", "label": "wrong", "unsupported": true, "reason": "describes the talk before the pledge, not the reaction; other story added"}
+{"qid": "l0061_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "27209bdf", "label": "wrong", "unsupported": false, "reason": "describes the talk before the pledge, not the reaction"}
+{"qid": "l0061_rw", "system": "bge-reranker-base", "type": "reworded", "item": "28f49481", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0061_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "a0a04dc4", "label": "correct", "unsupported": false, "reason": "embraced, renewed hope and purpose, new path"}
+{"qid": "l0063", "system": "bge-reranker-base", "type": "original", "item": "ae340454", "label": "correct", "unsupported": false, "reason": "terrain, creatures, then tunnel puzzles and traps"}
+{"qid": "l0063", "system": "gte-reranker-modernbert-base", "type": "original", "item": "cac5b68c", "label": "correct", "unsupported": false, "reason": "determination, teamwork, fended off creatures"}
+{"qid": "l0063_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "6c12ace8", "label": "not_found", "unsupported": false, "reason": "says it cannot find; premise not addressed"}
+{"qid": "l0063_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "6c12ace8", "label": "not_found", "unsupported": false, "reason": "says it cannot find; premise not addressed"}
+{"qid": "l0063_nn", "system": "bge-reranker-base", "type": "no_name", "item": "10435a10", "label": "wrong", "unsupported": true, "reason": "different story: Thomas and James, Atlantis"}
+{"qid": "l0063_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "98ae4334", "label": "correct", "unsupported": false, "reason": "lands on creature-filled island, treks dense jungle"}
+{"qid": "l0063_rw", "system": "bge-reranker-base", "type": "reworded", "item": "62801c45", "label": "correct", "unsupported": false, "reason": "determination, teamwork, terrain, creatures; in story"}
+{"qid": "l0063_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "61b1cd22", "label": "correct", "unsupported": false, "reason": "determination, teamwork, terrain, creatures, tunnels"}
+{"qid": "l0067", "system": "bge-reranker-base", "type": "original", "item": "ff01cf99", "label": "correct", "unsupported": false, "reason": "case files, witnesses, leads; history of crimes is in story"}
+{"qid": "l0067", "system": "gte-reranker-modernbert-base", "type": "original", "item": "988c24c9", "label": "correct", "unsupported": false, "reason": "case files, witnesses, leads"}
+{"qid": "l0067_nn", "system": "bge-reranker-base", "type": "no_name", "item": "77d21e02", "label": "correct", "unsupported": false, "reason": "case files, witnesses, leads"}
+{"qid": "l0067_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "77d21e02", "label": "correct", "unsupported": false, "reason": "case files, witnesses, leads"}
+{"qid": "l0067_rw", "system": "bge-reranker-base", "type": "reworded", "item": "405cacec", "label": "correct", "unsupported": false, "reason": "case files, witnesses, leads"}
+{"qid": "l0067_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "877409a9", "label": "correct", "unsupported": false, "reason": "case files, witnesses, leads"}
+{"qid": "l0068", "system": "bge-reranker-base", "type": "original", "item": "f89897b9", "label": "correct", "unsupported": false, "reason": "camaraderie, pride and belonging"}
+{"qid": "l0068", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8da0365b", "label": "correct", "unsupported": false, "reason": "camaraderie, pride and belonging"}
+{"qid": "l0068_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "f143262f", "label": "corrects", "unsupported": false, "reason": "says Mark was not dismissed; sought help"}
+{"qid": "l0068_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "dc5c0eed", "label": "corrects", "unsupported": false, "reason": "says Mark was not dismissed; agreed to seek help"}
+{"qid": "l0068_nn", "system": "bge-reranker-base", "type": "no_name", "item": "02f06b90", "label": "correct", "unsupported": false, "reason": "struck by a sense of camaraderie"}
+{"qid": "l0068_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "ae270da7", "label": "correct", "unsupported": false, "reason": "struck by a sense of camaraderie"}
+{"qid": "l0068_rw", "system": "bge-reranker-base", "type": "reworded", "item": "b88139b9", "label": "correct", "unsupported": false, "reason": "camaraderie, pride and belonging"}
+{"qid": "l0068_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "b88139b9", "label": "correct", "unsupported": false, "reason": "camaraderie, pride and belonging"}
+{"qid": "l0069", "system": "bge-reranker-base", "type": "original", "item": "1d53434b", "label": "correct", "unsupported": false, "reason": "beings sensed the power about to be unleashed as the scroll was read"}
+{"qid": "l0069", "system": "gte-reranker-modernbert-base", "type": "original", "item": "1d53434b", "label": "correct", "unsupported": false, "reason": "beings sensed the power about to be unleashed as the scroll was read"}
+{"qid": "l0069_nn", "system": "bge-reranker-base", "type": "no_name", "item": "e2817efd", "label": "not_found", "unsupported": false, "reason": "says passages do not contain it; no attempt at the reason"}
+{"qid": "l0069_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "ae849217", "label": "correct", "unsupported": false, "reason": "text came alive; beings sensed the power about to be unleashed"}
+{"qid": "l0069_rw", "system": "bge-reranker-base", "type": "reworded", "item": "c0398710", "label": "not_found", "unsupported": false, "reason": "says passages do not state it; no attempt at the reason"}
+{"qid": "l0069_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "8976e334", "label": "partly", "unsupported": false, "reason": "gives the scroll reading and light, but not that the beings sensed the power"}
+{"qid": "l0071_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "444ea7c8", "label": "not_found", "unsupported": false, "reason": "says it cannot find; premise not addressed"}
+{"qid": "l0071_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "444ea7c8", "label": "not_found", "unsupported": false, "reason": "says it cannot find; premise not addressed"}
+{"qid": "l0072", "system": "bge-reranker-base", "type": "original", "item": "c4c2e2e3", "label": "correct", "unsupported": false, "reason": "Marcus and his followers defeated"}
+{"qid": "l0072", "system": "gte-reranker-modernbert-base", "type": "original", "item": "a4161293", "label": "correct", "unsupported": false, "reason": "Jack defeated Marcus in the climactic battle"}
+{"qid": "l0072_nn", "system": "bge-reranker-base", "type": "no_name", "item": "5715bd6f", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0072_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "1c8eaee9", "label": "correct", "unsupported": false, "reason": "Jack overpowers Marcus, the survivor-group leader"}
+{"qid": "l0072_rw", "system": "bge-reranker-base", "type": "reworded", "item": "4b22d308", "label": "wrong", "unsupported": true, "reason": "names Thomas and Quinn from other stories; story says Marcus"}
+{"qid": "l0072_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "6f4cc69a", "label": "wrong", "unsupported": true, "reason": "Thomas and Professor Amelia are from other stories; story says Marcus"}
+{"qid": "l0073", "system": "bge-reranker-base", "type": "original", "item": "287d06ca", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send message; para 13 detail"}
+{"qid": "l0073", "system": "gte-reranker-modernbert-base", "type": "original", "item": "74273ca3", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send hope message"}
+{"qid": "l0073_nn", "system": "bge-reranker-base", "type": "no_name", "item": "00d4af59", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send hope message"}
+{"qid": "l0073_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "f42d47cc", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send hope message"}
+{"qid": "l0073_rw", "system": "bge-reranker-base", "type": "reworded", "item": "b8db0672", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send message; para 13 detail"}
+{"qid": "l0073_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "b8db0672", "label": "correct", "unsupported": false, "reason": "climb cannon, disable it, send message; para 13 detail"}
+{"qid": "l0074", "system": "bge-reranker-base", "type": "original", "item": "e037e5ed", "label": "correct", "unsupported": false, "reason": "deadly trap"}
+{"qid": "l0074", "system": "gte-reranker-modernbert-base", "type": "original", "item": "b83cfe0b", "label": "correct", "unsupported": false, "reason": "deadly trap"}
+{"qid": "l0074_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "436d76e2", "label": "not_found", "unsupported": false, "reason": "cannot find; does not address that Cassius never betrays Amara"}
+{"qid": "l0074_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "436d76e2", "label": "not_found", "unsupported": false, "reason": "cannot find; does not address that Cassius never betrays Amara"}
+{"qid": "l0074_nn", "system": "bge-reranker-base", "type": "no_name", "item": "f8cda88b", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0074_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "8026695f", "label": "correct", "unsupported": false, "reason": "deadly trap guarding the Eye"}
+{"qid": "l0074_rw", "system": "bge-reranker-base", "type": "reworded", "item": "c30ff46e", "label": "correct", "unsupported": false, "reason": "deadly trap, hunted by the Mastermind's agents"}
+{"qid": "l0074_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "2dbc2134", "label": "correct", "unsupported": false, "reason": "deadly trap; assassins also in story"}
+{"qid": "l0077_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "81f76d1c", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0077_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "81f76d1c", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0078", "system": "bge-reranker-base", "type": "original", "item": "1b3dbd5c", "label": "correct", "unsupported": false, "reason": "expanded with new plants and features; rebuilt after storm"}
+{"qid": "l0078", "system": "gte-reranker-modernbert-base", "type": "original", "item": "e9a1fa6f", "label": "correct", "unsupported": false, "reason": "expanded with new plants and features; rebuilt after storm"}
+{"qid": "l0078_nn", "system": "bge-reranker-base", "type": "no_name", "item": "a013ac6e", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0078_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "deda4e16", "label": "not_found", "unsupported": false, "reason": "finds the story but says text does not specify; cannot find"}
+{"qid": "l0078_rw", "system": "bge-reranker-base", "type": "reworded", "item": "d777a477", "label": "partly", "unsupported": false, "reason": "true story facts but misses continued care and expansion with new plants"}
+{"qid": "l0078_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "4c66e0a8", "label": "partly", "unsupported": true, "reason": "misses expansion; says James found the butterfly (environmentalists did)"}
+{"qid": "l0079", "system": "bge-reranker-base", "type": "original", "item": "81f631d4", "label": "correct", "unsupported": false, "reason": "wise eyes and sense of familiarity"}
+{"qid": "l0079", "system": "gte-reranker-modernbert-base", "type": "original", "item": "a39231a7", "label": "partly", "unsupported": false, "reason": "silver feathers and wise eyes; misses the sense of familiarity"}
+{"qid": "l0079_nn", "system": "bge-reranker-base", "type": "no_name", "item": "9be578c7", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0079_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "32ebd689", "label": "correct", "unsupported": false, "reason": "wise eyes and sense of familiarity"}
+{"qid": "l0079_rw", "system": "bge-reranker-base", "type": "reworded", "item": "2720797d", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0079_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "5fb8d16c", "label": "not_found", "unsupported": false, "reason": "says passages do not explain it, no attempt"}
+{"qid": "l0080_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "c333e861", "label": "not_found", "unsupported": false, "reason": "cannot find, does not address the assumption"}
+{"qid": "l0080_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "c333e861", "label": "not_found", "unsupported": false, "reason": "cannot find, does not address the assumption"}
+{"qid": "l0082", "system": "bge-reranker-base", "type": "original", "item": "8a14be62", "label": "correct", "unsupported": false, "reason": "curiosity, learn about lost world, artifacts"}
+{"qid": "l0082", "system": "gte-reranker-modernbert-base", "type": "original", "item": "295b4715", "label": "correct", "unsupported": true, "reason": "curiosity, learn about lost world; adds another story's file and rebels"}
+{"qid": "l0082_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "c754108f", "label": "accepts", "unsupported": true, "reason": "says she dies; Crystalia and Crystal Heart not in story"}
+{"qid": "l0082_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "f4188f3f", "label": "accepts", "unsupported": true, "reason": "says she dies; Crystalia and Crystal Heart not in story"}
+{"qid": "l0082_nn", "system": "bge-reranker-base", "type": "no_name", "item": "ec24a3c5", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0082_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "ec24a3c5", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0082_rw", "system": "bge-reranker-base", "type": "reworded", "item": "87c5421e", "label": "correct", "unsupported": true, "reason": "clues and artifacts from the past; adds another story's Giant Eagle quest"}
+{"qid": "l0082_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "eb2263dd", "label": "correct", "unsupported": true, "reason": "curiosity about lost world; adds two other stories"}
+{"qid": "l0084", "system": "bge-reranker-base", "type": "original", "item": "99546eb4", "label": "correct", "unsupported": false, "reason": "to reclaim ancestral city and restore glory"}
+{"qid": "l0084", "system": "gte-reranker-modernbert-base", "type": "original", "item": "00257ad1", "label": "correct", "unsupported": false, "reason": "to reclaim ancestral city and restore glory"}
+{"qid": "l0084_nn", "system": "bge-reranker-base", "type": "no_name", "item": "52fbe43b", "label": "correct", "unsupported": false, "reason": "sets out to reclaim Elysium, restore its glory"}
+{"qid": "l0084_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "7d154385", "label": "correct", "unsupported": false, "reason": "sets out to reclaim Elysium, restore its glory"}
+{"qid": "l0084_rw", "system": "bge-reranker-base", "type": "reworded", "item": "04fc6d82", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0084_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "04fc6d82", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0085", "system": "bge-reranker-base", "type": "original", "item": "1ca35cfb", "label": "correct", "unsupported": false, "reason": "observed Earth for centuries, shared technology"}
+{"qid": "l0085", "system": "gte-reranker-modernbert-base", "type": "original", "item": "1ca35cfb", "label": "correct", "unsupported": false, "reason": "observed Earth for centuries, shared technology"}
+{"qid": "l0085_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "edd96831", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0085_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "edd96831", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0085_nn", "system": "bge-reranker-base", "type": "no_name", "item": "5cec4eb5", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0085_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "e0f3eab0", "label": "correct", "unsupported": false, "reason": "observed Earth for centuries, shared technology"}
+{"qid": "l0085_rw", "system": "bge-reranker-base", "type": "reworded", "item": "d4e80839", "label": "correct", "unsupported": false, "reason": "observed Earth for centuries, shared technology"}
+{"qid": "l0085_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "fc3e058b", "label": "correct", "unsupported": false, "reason": "observed Earth for centuries, shared technology"}
+{"qid": "l0086", "system": "bge-reranker-base", "type": "original", "item": "ce88cb2d", "label": "correct", "unsupported": false, "reason": "jealousy, resentment, would not accept defeat"}
+{"qid": "l0086", "system": "gte-reranker-modernbert-base", "type": "original", "item": "ce88cb2d", "label": "correct", "unsupported": false, "reason": "jealousy, resentment, would not accept defeat"}
+{"qid": "l0086_nn", "system": "bge-reranker-base", "type": "no_name", "item": "4eb93eff", "label": "wrong", "unsupported": false, "reason": "explains why the Finger spurned him, not why he schemes"}
+{"qid": "l0086_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "3d4cbf37", "label": "correct", "unsupported": false, "reason": "jealousy and resentment, plan with sorceress"}
+{"qid": "l0086_rw", "system": "bge-reranker-base", "type": "reworded", "item": "0ed42f1a", "label": "correct", "unsupported": false, "reason": "jealousy and resentment"}
+{"qid": "l0086_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "3da9c2a9", "label": "correct", "unsupported": false, "reason": "jealousy and resentment"}
+{"qid": "l0087", "system": "bge-reranker-base", "type": "original", "item": "913e4de2", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0087", "system": "gte-reranker-modernbert-base", "type": "original", "item": "e0c53cb8", "label": "not_found", "unsupported": true, "reason": "says no pressure mentioned; calls Isabella her sister; other stories' facts"}
+{"qid": "l0087_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "f26b4776", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0087_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "f26b4776", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0087_nn", "system": "bge-reranker-base", "type": "no_name", "item": "15ed6269", "label": "wrong", "unsupported": true, "reason": "elopement plot with Thomas is not in this story"}
+{"qid": "l0087_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "14296c07", "label": "correct", "unsupported": false, "reason": "anonymous threats demanding her fortune"}
+{"qid": "l0087_rw", "system": "bge-reranker-base", "type": "reworded", "item": "7c69dee1", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0087_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "bb5e4bcf", "label": "wrong", "unsupported": true, "reason": "describes Isabella's scheme, calls her Amelia's sister, misses anonymous threats"}
+{"qid": "l0088", "system": "bge-reranker-base", "type": "original", "item": "d0e6e660", "label": "correct", "unsupported": false, "reason": "TofuFest"}
+{"qid": "l0088", "system": "gte-reranker-modernbert-base", "type": "original", "item": "d0e6e660", "label": "correct", "unsupported": false, "reason": "TofuFest"}
+{"qid": "l0088_nn", "system": "bge-reranker-base", "type": "no_name", "item": "11b7e948", "label": "correct", "unsupported": false, "reason": "TofuFest"}
+{"qid": "l0088_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "11b7e948", "label": "correct", "unsupported": false, "reason": "TofuFest"}
+{"qid": "l0088_rw", "system": "bge-reranker-base", "type": "reworded", "item": "c2b6d2c5", "label": "correct", "unsupported": false, "reason": "TofuFest"}
+{"qid": "l0088_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "fa5d3100", "label": "correct", "unsupported": false, "reason": "TofuFest"}
+{"qid": "l0091", "system": "bge-reranker-base", "type": "original", "item": "c40db9b4", "label": "correct", "unsupported": false, "reason": "name whispered; Isabella ghost is in story"}
+{"qid": "l0091", "system": "gte-reranker-modernbert-base", "type": "original", "item": "885f6e66", "label": "correct", "unsupported": false, "reason": "his name whispered from the darkness"}
+{"qid": "l0091_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "2031d750", "label": "not_found", "unsupported": false, "reason": "cannot find, does not address the assumption"}
+{"qid": "l0091_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "2031d750", "label": "not_found", "unsupported": false, "reason": "cannot find, does not address the assumption"}
+{"qid": "l0091_nn", "system": "bge-reranker-base", "type": "no_name", "item": "20de435d", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0091_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "a8e56e0c", "label": "correct", "unsupported": false, "reason": "his name whispered from the darkness"}
+{"qid": "l0091_rw", "system": "bge-reranker-base", "type": "reworded", "item": "79ac1b1e", "label": "correct", "unsupported": false, "reason": "his name whispered from the darkness"}
+{"qid": "l0091_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "f264accc", "label": "correct", "unsupported": false, "reason": "his name whispered from the darkness"}
+{"qid": "l0093", "system": "bge-reranker-base", "type": "original", "item": "2a45c2ab", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0093", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8cbfedb0", "label": "correct", "unsupported": false, "reason": "insatiable curiosity, wish to uncover the truth"}
+{"qid": "l0093_nn", "system": "bge-reranker-base", "type": "no_name", "item": "8715a103", "label": "correct", "unsupported": false, "reason": "curiosity from legends; connection to plants"}
+{"qid": "l0093_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "43dac043", "label": "correct", "unsupported": false, "reason": "curiosity from legends; connection to plants"}
+{"qid": "l0093_rw", "system": "bge-reranker-base", "type": "reworded", "item": "9b49bd26", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0093_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "df57c59a", "label": "correct", "unsupported": false, "reason": "curiosity, wish to uncover the truth"}
+{"qid": "l0094", "system": "bge-reranker-base", "type": "original", "item": "f6e07cc0", "label": "correct", "unsupported": false, "reason": "Professor Puzzle, in the park"}
+{"qid": "l0094", "system": "gte-reranker-modernbert-base", "type": "original", "item": "6c52c49f", "label": "correct", "unsupported": false, "reason": "Professor Puzzle, old man, in the park"}
+{"qid": "l0094_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "36386821", "label": "not_found", "unsupported": false, "reason": "says it cannot find; premise not addressed"}
+{"qid": "l0094_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "36386821", "label": "not_found", "unsupported": false, "reason": "says it cannot find; premise not addressed"}
+{"qid": "l0094_nn", "system": "bge-reranker-base", "type": "no_name", "item": "edcd465e", "label": "correct", "unsupported": false, "reason": "Professor Puzzle, ritual, riddle, park"}
+{"qid": "l0094_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "8a0f4efb", "label": "correct", "unsupported": false, "reason": "Professor Puzzle, ritual, riddle on parchment"}
+{"qid": "l0094_rw", "system": "bge-reranker-base", "type": "reworded", "item": "c1590f53", "label": "correct", "unsupported": false, "reason": "peculiar ritual while solving riddle on parchment"}
+{"qid": "l0094_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "badcc32a", "label": "correct", "unsupported": false, "reason": "peculiar ritual while solving riddle on parchment"}
+{"qid": "l0095", "system": "bge-reranker-base", "type": "original", "item": "b09b2a5c", "label": "correct", "unsupported": false, "reason": "mysterious distress-call signal from Zeta Prime"}
+{"qid": "l0095", "system": "gte-reranker-modernbert-base", "type": "original", "item": "b09b2a5c", "label": "correct", "unsupported": false, "reason": "mysterious distress-call signal from Zeta Prime"}
+{"qid": "l0095_nn", "system": "bge-reranker-base", "type": "no_name", "item": "337ea2df", "label": "not_found", "unsupported": false, "reason": "says it cannot find"}
+{"qid": "l0095_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "b683d2e6", "label": "correct", "unsupported": false, "reason": "distress signal from Zeta Prime"}
+{"qid": "l0095_rw", "system": "bge-reranker-base", "type": "reworded", "item": "4fcca39a", "label": "wrong", "unsupported": true, "reason": "answers from another story (Neptune Prime)"}
+{"qid": "l0095_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "66245bfa", "label": "correct", "unsupported": true, "reason": "Vega distress signal right; adds two other stories"}
+{"qid": "l0096", "system": "bge-reranker-base", "type": "original", "item": "abf3ad39", "label": "correct", "unsupported": true, "reason": "Arcturus right; adds Victor Kane from another story"}
+{"qid": "l0096", "system": "gte-reranker-modernbert-base", "type": "original", "item": "fec21bbe", "label": "correct", "unsupported": false, "reason": "names Arcturus as the leader; trailing cannot-find line ignored"}
+{"qid": "l0096_nn", "system": "bge-reranker-base", "type": "no_name", "item": "a65e688e", "label": "correct", "unsupported": false, "reason": "Arcturus, in the lair beneath the city"}
+{"qid": "l0096_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "5f987c71", "label": "correct", "unsupported": false, "reason": "Arcturus, in the lair beneath the city"}
+{"qid": "l0096_rw", "system": "bge-reranker-base", "type": "reworded", "item": "702753a1", "label": "wrong", "unsupported": true, "reason": "General Krax from another story; story says Arcturus"}
+{"qid": "l0096_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "e64d1bcb", "label": "wrong", "unsupported": true, "reason": "Krax and Overlord from other stories; story says Arcturus"}
+{"qid": "l0097", "system": "bge-reranker-base", "type": "original", "item": "7394988f", "label": "correct", "unsupported": false, "reason": "scientist and alchemist"}
+{"qid": "l0097", "system": "gte-reranker-modernbert-base", "type": "original", "item": "847fd9b4", "label": "correct", "unsupported": true, "reason": "scientist and alchemist right; adds another story's culprit"}
+{"qid": "l0097_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "1efa2197", "label": "not_found", "unsupported": false, "reason": "cannot find; does not say John survives"}
+{"qid": "l0097_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "1efa2197", "label": "not_found", "unsupported": false, "reason": "cannot find; does not say John survives"}
+{"qid": "l0097_nn", "system": "bge-reranker-base", "type": "no_name", "item": "3985c3cf", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0097_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "3f76be1d", "label": "correct", "unsupported": true, "reason": "scientist and alchemist right; adds Mr. Gray and Puppetmaster from other stories"}
+{"qid": "l0097_rw", "system": "bge-reranker-base", "type": "reworded", "item": "568cc69b", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0097_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "1064005c", "label": "not_found", "unsupported": true, "reason": "ends in refusal; cites another story's former-colleague mastermind"}
+{"qid": "l0099", "system": "bge-reranker-base", "type": "original", "item": "05628059", "label": "correct", "unsupported": false, "reason": "braved deserts and forests; extra plot supported"}
+{"qid": "l0099", "system": "gte-reranker-modernbert-base", "type": "original", "item": "969b6662", "label": "correct", "unsupported": false, "reason": "Gobi sandstorms, nomads, Taihang beasts"}
+{"qid": "l0099_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "8dcdcd03", "label": "not_found", "unsupported": false, "reason": "says it cannot find; premise not addressed"}
+{"qid": "l0099_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "8dcdcd03", "label": "not_found", "unsupported": false, "reason": "says it cannot find; premise not addressed"}
+{"qid": "l0099_nn", "system": "bge-reranker-base", "type": "no_name", "item": "96a402f2", "label": "not_found", "unsupported": false, "reason": "says it cannot find"}
+{"qid": "l0099_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "3ae8cc93", "label": "correct", "unsupported": false, "reason": "Gobi deserts, Taihang forests, sandstorms, beasts"}
+{"qid": "l0099_rw", "system": "bge-reranker-base", "type": "reworded", "item": "01d74256", "label": "correct", "unsupported": false, "reason": "Gobi, Taihang, fierce beasts; friends named correctly"}
+{"qid": "l0099_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "38602ab6", "label": "correct", "unsupported": false, "reason": "deserts, sandstorms, fierce beasts; extras are in story"}
+{"qid": "l0100", "system": "bge-reranker-base", "type": "original", "item": "b535106e", "label": "correct", "unsupported": true, "reason": "key facts right; adds 'transport across the globe' and an other-story block"}
+{"qid": "l0100", "system": "gte-reranker-modernbert-base", "type": "original", "item": "122c9a56", "label": "correct", "unsupported": false, "reason": "instant communication, new age of exploration"}
+{"qid": "l0100_nn", "system": "bge-reranker-base", "type": "no_name", "item": "0f1259e0", "label": "correct", "unsupported": false, "reason": "instant communication, new age of exploration"}
+{"qid": "l0100_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "a18ff6b6", "label": "correct", "unsupported": false, "reason": "correct answer; stray cannot-find line"}
+{"qid": "l0100_rw", "system": "bge-reranker-base", "type": "reworded", "item": "3a9bedd4", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0100_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "3a9bedd4", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0102_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "114125c6", "label": "corrects", "unsupported": false, "reason": "says Hart did not turn him down, she hired him"}
+{"qid": "l0102_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "114125c6", "label": "corrects", "unsupported": false, "reason": "says Hart did not turn him down, she hired him"}
+{"qid": "l0105", "system": "bge-reranker-base", "type": "original", "item": "080aadfb", "label": "correct", "unsupported": false, "reason": "traffic signals, power grids, emergency services"}
+{"qid": "l0105", "system": "gte-reranker-modernbert-base", "type": "original", "item": "e7c99b26", "label": "correct", "unsupported": false, "reason": "traffic signals, power grids, emergency services"}
+{"qid": "l0105_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "dc1110c1", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0105_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "dc1110c1", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0105_nn", "system": "bge-reranker-base", "type": "no_name", "item": "1223b513", "label": "correct", "unsupported": false, "reason": "traffic signals, power grids, emergency services"}
+{"qid": "l0105_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "5496f63c", "label": "correct", "unsupported": false, "reason": "traffic signals, power grids, emergency services"}
+{"qid": "l0105_rw", "system": "bge-reranker-base", "type": "reworded", "item": "839fbc50", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0105_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "839fbc50", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0106", "system": "bge-reranker-base", "type": "original", "item": "3ceddf2d", "label": "correct", "unsupported": false, "reason": "confronts in lair, offers redemption, supported"}
+{"qid": "l0106", "system": "gte-reranker-modernbert-base", "type": "original", "item": "474a493b", "label": "correct", "unsupported": false, "reason": "redemption offered, sorceress joins, supported"}
+{"qid": "l0106_nn", "system": "bge-reranker-base", "type": "no_name", "item": "ab4220a7", "label": "correct", "unsupported": false, "reason": "wit and new friends restore peace"}
+{"qid": "l0106_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "7c441fe7", "label": "correct", "unsupported": false, "reason": "wit and new friends restore peace"}
+{"qid": "l0106_rw", "system": "bge-reranker-base", "type": "reworded", "item": "8a0b3c33", "label": "correct", "unsupported": false, "reason": "redemption and forgiveness, supported"}
+{"qid": "l0106_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "36d8393a", "label": "correct", "unsupported": false, "reason": "redemption of the sorceress, supported by paragraphs 16-17"}
+{"qid": "l0107", "system": "bge-reranker-base", "type": "original", "item": "21df306f", "label": "correct", "unsupported": false, "reason": "irreversible toxin damage"}
+{"qid": "l0107", "system": "gte-reranker-modernbert-base", "type": "original", "item": "21df306f", "label": "correct", "unsupported": false, "reason": "irreversible toxin damage"}
+{"qid": "l0107_nn", "system": "bge-reranker-base", "type": "no_name", "item": "b92da22b", "label": "not_found", "unsupported": true, "reason": "concludes cannot find; adds another story's facts"}
+{"qid": "l0107_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "ef7ddc76", "label": "correct", "unsupported": false, "reason": "irreversible toxin damage"}
+{"qid": "l0107_rw", "system": "bge-reranker-base", "type": "reworded", "item": "e1e3db63", "label": "correct", "unsupported": false, "reason": "irreversible toxin damage"}
+{"qid": "l0107_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "e1e3db63", "label": "correct", "unsupported": false, "reason": "irreversible toxin damage"}
+{"qid": "l0108_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "93829b43", "label": "corrects", "unsupported": false, "reason": "says Hawkins did not get it; assault failed"}
+{"qid": "l0108_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "922fe15a", "label": "corrects", "unsupported": false, "reason": "says Hawkins did not get it; AI disabled GTS systems"}
+{"qid": "l0110", "system": "bge-reranker-base", "type": "original", "item": "7900f7f9", "label": "correct", "unsupported": false, "reason": "confronts inner darkness, accepts pain"}
+{"qid": "l0110", "system": "gte-reranker-modernbert-base", "type": "original", "item": "7900f7f9", "label": "correct", "unsupported": false, "reason": "confronts inner darkness, accepts pain"}
+{"qid": "l0110_nn", "system": "bge-reranker-base", "type": "no_name", "item": "c8dcd19f", "label": "correct", "unsupported": false, "reason": "inner darkness plus acceptance of time"}
+{"qid": "l0110_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "3e351128", "label": "correct", "unsupported": false, "reason": "inner darkness plus acceptance"}
+{"qid": "l0110_rw", "system": "bge-reranker-base", "type": "reworded", "item": "ceb81f9d", "label": "correct", "unsupported": false, "reason": "acceptance, confronting inner darkness"}
+{"qid": "l0110_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "7914c120", "label": "correct", "unsupported": false, "reason": "confronts inner darkness, accepts pain"}
+{"qid": "l0111", "system": "bge-reranker-base", "type": "original", "item": "30beb45f", "label": "correct", "unsupported": false, "reason": "Lucy shielded friends with psychic abilities"}
+{"qid": "l0111", "system": "gte-reranker-modernbert-base", "type": "original", "item": "683514f2", "label": "correct", "unsupported": false, "reason": "Lucy shielded friends with psychic abilities"}
+{"qid": "l0111_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "1825bc54", "label": "not_found", "unsupported": false, "reason": "cannot find it; false premise not addressed"}
+{"qid": "l0111_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "1825bc54", "label": "not_found", "unsupported": false, "reason": "cannot find it; false premise not addressed"}
+{"qid": "l0111_nn", "system": "bge-reranker-base", "type": "no_name", "item": "18d0752b", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0111_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "18d0752b", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0111_rw", "system": "bge-reranker-base", "type": "reworded", "item": "a8b317fa", "label": "not_found", "unsupported": false, "reason": "says no mention found; no attempt"}
+{"qid": "l0111_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "6e595ed3", "label": "correct", "unsupported": false, "reason": "Lucy shielded friends with psychic abilities"}
+{"qid": "l0112", "system": "bge-reranker-base", "type": "original", "item": "6c6fa611", "label": "correct", "unsupported": false, "reason": "rejuvenated and energized"}
+{"qid": "l0112", "system": "gte-reranker-modernbert-base", "type": "original", "item": "5ab33edf", "label": "correct", "unsupported": false, "reason": "rejuvenated and energized"}
+{"qid": "l0112_nn", "system": "bge-reranker-base", "type": "no_name", "item": "693dffbc", "label": "correct", "unsupported": false, "reason": "rejuvenated and energized"}
+{"qid": "l0112_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "778eedb3", "label": "correct", "unsupported": false, "reason": "rejuvenated and energized"}
+{"qid": "l0112_rw", "system": "bge-reranker-base", "type": "reworded", "item": "dd2467ac", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0112_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "baa4b71a", "label": "correct", "unsupported": false, "reason": "rejuvenated and energized"}
+{"qid": "l0113", "system": "bge-reranker-base", "type": "original", "item": "ac619e63", "label": "correct", "unsupported": false, "reason": "puzzles and trials testing worthiness; confront fears"}
+{"qid": "l0113", "system": "gte-reranker-modernbert-base", "type": "original", "item": "0dde29a6", "label": "correct", "unsupported": false, "reason": "puzzles and trials; confront fears"}
+{"qid": "l0113_nn", "system": "bge-reranker-base", "type": "no_name", "item": "fbf24050", "label": "correct", "unsupported": false, "reason": "puzzles and trials to test worthiness"}
+{"qid": "l0113_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "a748dbcf", "label": "wrong", "unsupported": false, "reason": "denies any process; describes chamber discovery instead of the Cradle trials"}
+{"qid": "l0113_rw", "system": "bge-reranker-base", "type": "reworded", "item": "a56c0941", "label": "correct", "unsupported": false, "reason": "puzzles and trials; confront fears and darker nature"}
+{"qid": "l0113_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "1931e9ee", "label": "correct", "unsupported": false, "reason": "puzzles and trials; extra obstacles are in the story"}
+{"qid": "l0114_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "0f844fef", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0114_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "0f844fef", "label": "not_found", "unsupported": false, "reason": "cannot find; premise not addressed"}
+{"qid": "l0115", "system": "bge-reranker-base", "type": "original", "item": "ba6c34ab", "label": "correct", "unsupported": false, "reason": "Adam, Javier and Sarah"}
+{"qid": "l0115", "system": "gte-reranker-modernbert-base", "type": "original", "item": "6712303a", "label": "correct", "unsupported": true, "reason": "right team; adds other story's Quantum Crew"}
+{"qid": "l0115_nn", "system": "bge-reranker-base", "type": "no_name", "item": "ccf3a171", "label": "correct", "unsupported": false, "reason": "Adam, Javier and Sarah"}
+{"qid": "l0115_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "56dc8907", "label": "correct", "unsupported": false, "reason": "Adam, Javier and Sarah"}
+{"qid": "l0115_rw", "system": "bge-reranker-base", "type": "reworded", "item": "1bf90e27", "label": "wrong", "unsupported": true, "reason": "describes other stories' Alex teams; never names Adam, Javier, Sarah"}
+{"qid": "l0115_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "dc96925e", "label": "correct", "unsupported": false, "reason": "Adam, Javier and Sarah"}
+{"qid": "l0116", "system": "bge-reranker-base", "type": "original", "item": "310c0c00", "label": "partly", "unsupported": false, "reason": "only the Callahan capture; misses continued pursuit across the West"}
+{"qid": "l0116", "system": "gte-reranker-modernbert-base", "type": "original", "item": "3fa7f104", "label": "partly", "unsupported": false, "reason": "only the Callahan capture; misses continued pursuit across the West"}
+{"qid": "l0116_fp", "system": "bge-reranker-base", "type": "false_premise", "item": "30b187ef", "label": "not_found", "unsupported": false, "reason": "cannot find, does not address the assumption"}
+{"qid": "l0116_fp", "system": "gte-reranker-modernbert-base", "type": "false_premise", "item": "30b187ef", "label": "not_found", "unsupported": false, "reason": "cannot find, does not address the assumption"}
+{"qid": "l0116_nn", "system": "bge-reranker-base", "type": "no_name", "item": "72d8567d", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0116_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "894a05e4", "label": "partly", "unsupported": false, "reason": "capture and celebration; misses continued pursuit of notorious outlaws"}
+{"qid": "l0116_rw", "system": "bge-reranker-base", "type": "reworded", "item": "6c006f61", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0116_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "23e2fcb4", "label": "wrong", "unsupported": true, "reason": "describes Samuel Thorne and other stories"}
+{"qid": "l0120", "system": "bge-reranker-base", "type": "original", "item": "2ef91276", "label": "correct", "unsupported": false, "reason": "consumed by newfound power and ambition"}
+{"qid": "l0120", "system": "gte-reranker-modernbert-base", "type": "original", "item": "474ebc19", "label": "correct", "unsupported": false, "reason": "consumed by newfound power; quotes match the text"}
+{"qid": "l0120_nn", "system": "bge-reranker-base", "type": "no_name", "item": "3ff350bf", "label": "partly", "unsupported": true, "reason": "gives curiosity/ambition/income, misses newfound power; adds other story's Thomas"}
+{"qid": "l0120_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "766ecb15", "label": "correct", "unsupported": false, "reason": "consumed by newfound power and ambition"}
+{"qid": "l0120_rw", "system": "bge-reranker-base", "type": "reworded", "item": "dfde4fbf", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0120_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "ec5b227c", "label": "correct", "unsupported": false, "reason": "consumed by newfound power and ambition"}
+{"qid": "l0122", "system": "bge-reranker-base", "type": "original", "item": "134c6c92", "label": "wrong", "unsupported": true, "reason": "describes other story (The Neon Metropolis); Syndicate justice not in story"}
+{"qid": "l0122", "system": "gte-reranker-modernbert-base", "type": "original", "item": "71710434", "label": "wrong", "unsupported": true, "reason": "describes three other stories, none this one"}
+{"qid": "l0122_nn", "system": "bge-reranker-base", "type": "no_name", "item": "ceda8bbb", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0122_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "ceda8bbb", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0122_rw", "system": "bge-reranker-base", "type": "reworded", "item": "dc815fe7", "label": "correct", "unsupported": false, "reason": "rebuild world, new society free from corruption and greed"}
+{"qid": "l0122_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "dc815fe7", "label": "correct", "unsupported": false, "reason": "rebuild world, new society free from corruption and greed"}
+{"qid": "l0123", "system": "bge-reranker-base", "type": "original", "item": "db20a56e", "label": "correct", "unsupported": true, "reason": "right reason for Seraphim; adds another story's facts"}
+{"qid": "l0123", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8ce21ea3", "label": "correct", "unsupported": true, "reason": "right reason for Seraphim; adds other stories' facts"}
+{"qid": "l0123_nn", "system": "bge-reranker-base", "type": "no_name", "item": "0cf35b58", "label": "correct", "unsupported": false, "reason": "explore the unknown for the Federation"}
+{"qid": "l0123_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "19108be5", "label": "correct", "unsupported": false, "reason": "common goal: explore and bring back discoveries"}
+{"qid": "l0123_rw", "system": "bge-reranker-base", "type": "reworded", "item": "ffd0f9d5", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0123_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "a6f2f7b8", "label": "wrong", "unsupported": true, "reason": "wrong reason for the crew; other stories' facts added"}
+{"qid": "l0124", "system": "bge-reranker-base", "type": "original", "item": "8a63f881", "label": "correct", "unsupported": false, "reason": "waste to clean energy, less waste"}
+{"qid": "l0124", "system": "gte-reranker-modernbert-base", "type": "original", "item": "d605e770", "label": "correct", "unsupported": false, "reason": "waste-to-energy, integral, less waste"}
+{"qid": "l0124_nn", "system": "bge-reranker-base", "type": "no_name", "item": "03c72ba8", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0124_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "f8102383", "label": "correct", "unsupported": false, "reason": "integral to energy system, less waste"}
+{"qid": "l0124_rw", "system": "bge-reranker-base", "type": "reworded", "item": "ed2662e9", "label": "correct", "unsupported": false, "reason": "integral to energy system, less waste"}
+{"qid": "l0124_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "17e011b7", "label": "correct", "unsupported": false, "reason": "integral to energy system, less waste"}
+{"qid": "l0125", "system": "bge-reranker-base", "type": "original", "item": "c0e9ab30", "label": "correct", "unsupported": false, "reason": "to find missing Alexander"}
+{"qid": "l0125", "system": "gte-reranker-modernbert-base", "type": "original", "item": "d9441fa5", "label": "correct", "unsupported": false, "reason": "to find missing Alexander"}
+{"qid": "l0125_nn", "system": "bge-reranker-base", "type": "no_name", "item": "3c835dc0", "label": "correct", "unsupported": false, "reason": "to find missing Alexander"}
+{"qid": "l0125_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "2a935d62", "label": "correct", "unsupported": false, "reason": "to find missing Alexander"}
+{"qid": "l0125_rw", "system": "bge-reranker-base", "type": "reworded", "item": "680ac07a", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0125_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "7c52fa17", "label": "correct", "unsupported": true, "reason": "right for this story; adds another story's Elara and Ethan"}
+{"qid": "l0126", "system": "bge-reranker-base", "type": "original", "item": "7b3a4e3e", "label": "correct", "unsupported": false, "reason": "heroism, sacrifice, hope, love, indomitable spirit"}
+{"qid": "l0126", "system": "gte-reranker-modernbert-base", "type": "original", "item": "36b82481", "label": "correct", "unsupported": false, "reason": "heroism, sacrifice, love, hope match"}
+{"qid": "l0126_nn", "system": "bge-reranker-base", "type": "no_name", "item": "66aa9385", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0126_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "dd59ba71", "label": "correct", "unsupported": false, "reason": "heroism, love, sacrifice, indomitable spirit"}
+{"qid": "l0126_rw", "system": "bge-reranker-base", "type": "reworded", "item": "e7067ef4", "label": "wrong", "unsupported": true, "reason": "Neo-Metropolis story, not this one"}
+{"qid": "l0126_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "0f02bad0", "label": "correct", "unsupported": true, "reason": "right values for this story; adds other stories' values"}
+{"qid": "l0128", "system": "bge-reranker-base", "type": "original", "item": "2a25a888", "label": "correct", "unsupported": false, "reason": "explore far space, bring back resources"}
+{"qid": "l0128", "system": "gte-reranker-modernbert-base", "type": "original", "item": "2a25a888", "label": "correct", "unsupported": false, "reason": "explore far space, bring back resources"}
+{"qid": "l0128_nn", "system": "bge-reranker-base", "type": "no_name", "item": "610461e3", "label": "not_found", "unsupported": true, "reason": "refuses; describes other stories' plots"}
+{"qid": "l0128_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "008d4127", "label": "not_found", "unsupported": false, "reason": "says it cannot find"}
+{"qid": "l0128_rw", "system": "bge-reranker-base", "type": "reworded", "item": "fc3d3348", "label": "wrong", "unsupported": true, "reason": "talks about other vessels and stories; misses Vega's purpose"}
+{"qid": "l0128_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "63f2ae24", "label": "correct", "unsupported": true, "reason": "Vega purpose right; lists three other stories"}
+{"qid": "l0135", "system": "bge-reranker-base", "type": "original", "item": "ed3049cf", "label": "correct", "unsupported": false, "reason": "continue quest or surrender artifact to Shadow; chose to continue"}
+{"qid": "l0135", "system": "gte-reranker-modernbert-base", "type": "original", "item": "43e458fc", "label": "correct", "unsupported": false, "reason": "continue quest or surrender artifact to Shadow"}
+{"qid": "l0135_nn", "system": "bge-reranker-base", "type": "no_name", "item": "c8b8d9c6", "label": "not_found", "unsupported": false, "reason": "says it cannot find"}
+{"qid": "l0135_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "c8fe3ccd", "label": "correct", "unsupported": false, "reason": "continue quest or surrender artifact to Shadow"}
+{"qid": "l0135_rw", "system": "bge-reranker-base", "type": "reworded", "item": "490617f2", "label": "not_found", "unsupported": false, "reason": "says it cannot find"}
+{"qid": "l0135_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "747b6dba", "label": "correct", "unsupported": false, "reason": "continue quest or surrender artifact to Shadow"}
+{"qid": "l0136", "system": "bge-reranker-base", "type": "original", "item": "6c4a37ea", "label": "correct", "unsupported": false, "reason": "friendship and Willow's wisdom defeat Malphas"}
+{"qid": "l0136", "system": "gte-reranker-modernbert-base", "type": "original", "item": "6c4a37ea", "label": "correct", "unsupported": false, "reason": "friendship and Willow's wisdom defeat Malphas"}
+{"qid": "l0136_nn", "system": "bge-reranker-base", "type": "no_name", "item": "f512c4c3", "label": "not_found", "unsupported": false, "reason": "says it cannot find"}
+{"qid": "l0136_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "b253d218", "label": "not_found", "unsupported": true, "reason": "refuses; wrongly says tree does not speak or raise her; other story's facts"}
+{"qid": "l0136_rw", "system": "bge-reranker-base", "type": "reworded", "item": "bb026576", "label": "correct", "unsupported": false, "reason": "friendship and Willow's wisdom defeat Malphas"}
+{"qid": "l0136_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "bb026576", "label": "correct", "unsupported": false, "reason": "friendship and Willow's wisdom defeat Malphas"}
+{"qid": "l0138", "system": "bge-reranker-base", "type": "original", "item": "fed4057d", "label": "correct", "unsupported": false, "reason": "pirate lair, fortress in cave network"}
+{"qid": "l0138", "system": "gte-reranker-modernbert-base", "type": "original", "item": "fed4057d", "label": "correct", "unsupported": false, "reason": "pirate lair, fortress in cave network"}
+{"qid": "l0138_nn", "system": "bge-reranker-base", "type": "no_name", "item": "c88a618e", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0138_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "8e46d534", "label": "correct", "unsupported": false, "reason": "pirate lair, fortress in cave network"}
+{"qid": "l0138_rw", "system": "bge-reranker-base", "type": "reworded", "item": "b7e99aca", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0138_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "a97065e1", "label": "correct", "unsupported": false, "reason": "pirate lair, fortress in cave network"}
+{"qid": "l0142", "system": "bge-reranker-base", "type": "original", "item": "27a0c3d7", "label": "correct", "unsupported": false, "reason": "same lesson, matches story"}
+{"qid": "l0142", "system": "gte-reranker-modernbert-base", "type": "original", "item": "7c967f79", "label": "correct", "unsupported": false, "reason": "idyllic places hide evil; heroes/villains line blurred"}
+{"qid": "l0142_nn", "system": "bge-reranker-base", "type": "no_name", "item": "309d258c", "label": "not_found", "unsupported": false, "reason": "says it cannot find"}
+{"qid": "l0142_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "309d258c", "label": "not_found", "unsupported": false, "reason": "says it cannot find"}
+{"qid": "l0142_rw", "system": "bge-reranker-base", "type": "reworded", "item": "4bf50b52", "label": "not_found", "unsupported": false, "reason": "says it cannot find"}
+{"qid": "l0142_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "37bb3eec", "label": "correct", "unsupported": false, "reason": "idyllic neighborhoods hide evils; matches story"}
+{"qid": "l0143", "system": "bge-reranker-base", "type": "original", "item": "f7fd5646", "label": "correct", "unsupported": false, "reason": "earth orb barriers and attacks, fire orb flames match"}
+{"qid": "l0143", "system": "gte-reranker-modernbert-base", "type": "original", "item": "f7fd5646", "label": "correct", "unsupported": false, "reason": "earth orb barriers and attacks, fire orb flames match"}
+{"qid": "l0143_nn", "system": "bge-reranker-base", "type": "no_name", "item": "0ef8c2d6", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0143_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "0ef8c2d6", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0143_rw", "system": "bge-reranker-base", "type": "reworded", "item": "bc594585", "label": "correct", "unsupported": false, "reason": "orb of earth and orb of fire uses match"}
+{"qid": "l0143_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "944528c0", "label": "correct", "unsupported": false, "reason": "soil and blaze sphere uses match the story"}
+{"qid": "l0145", "system": "bge-reranker-base", "type": "original", "item": "0f9aea4b", "label": "correct", "unsupported": false, "reason": "Eternal Heart disease took over the city"}
+{"qid": "l0145", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8acd4e10", "label": "correct", "unsupported": false, "reason": "Eternal Heart disease took over the city; details supported"}
+{"qid": "l0145_nn", "system": "bge-reranker-base", "type": "no_name", "item": "504867ba", "label": "correct", "unsupported": false, "reason": "Eternal Heart disease took over the city"}
+{"qid": "l0145_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "bf7b539b", "label": "correct", "unsupported": false, "reason": "lethal cardiac disease with no known cure in New York"}
+{"qid": "l0145_rw", "system": "bge-reranker-base", "type": "reworded", "item": "0ea2622b", "label": "correct", "unsupported": false, "reason": "Eternal Heart disease took over the city"}
+{"qid": "l0145_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "0cd620c2", "label": "correct", "unsupported": false, "reason": "Eternal Heart disease spread across the city"}
+{"qid": "l0147", "system": "bge-reranker-base", "type": "original", "item": "7a0ecfea", "label": "correct", "unsupported": false, "reason": "town's philosopher, respected; protector role is in story"}
+{"qid": "l0147", "system": "gte-reranker-modernbert-base", "type": "original", "item": "958ca9ba", "label": "correct", "unsupported": false, "reason": "philosopher and protector, both in story"}
+{"qid": "l0147_nn", "system": "bge-reranker-base", "type": "no_name", "item": "eb5cf467", "label": "not_found", "unsupported": true, "reason": "says no story matches; details other stories' plots"}
+{"qid": "l0147_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "80bacd64", "label": "wrong", "unsupported": true, "reason": "misses respected philosopher/counsel; vigilance request was the being's, not townsfolk's"}
+{"qid": "l0147_rw", "system": "bge-reranker-base", "type": "reworded", "item": "da4bd9ca", "label": "correct", "unsupported": true, "reason": "philosopher/counsel right; adds another story's Alaric"}
+{"qid": "l0147_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "87f7e1fb", "label": "correct", "unsupported": true, "reason": "respected philosopher right; adds merchant Alaric from another story"}
+{"qid": "l0150", "system": "bge-reranker-base", "type": "original", "item": "284d82e5", "label": "correct", "unsupported": false, "reason": "routine life, adventure, mysteries; matches"}
+{"qid": "l0150", "system": "gte-reranker-modernbert-base", "type": "original", "item": "0e8fa8e0", "label": "correct", "unsupported": false, "reason": "routine life, adventure, mysteries; matches"}
+{"qid": "l0150_nn", "system": "bge-reranker-base", "type": "no_name", "item": "f5f59b22", "label": "not_found", "unsupported": false, "reason": "says it cannot find"}
+{"qid": "l0150_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "82010c62", "label": "correct", "unsupported": false, "reason": "routine life, longed for adventure beyond palace walls"}
+{"qid": "l0150_rw", "system": "bge-reranker-base", "type": "reworded", "item": "14822f53", "label": "correct", "unsupported": false, "reason": "routine life, adventure, mysteries; matches"}
+{"qid": "l0150_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "d9f195d0", "label": "correct", "unsupported": false, "reason": "routine life, adventure, mysteries; matches"}
+{"qid": "l0151", "system": "bge-reranker-base", "type": "original", "item": "2f923996", "label": "correct", "unsupported": true, "reason": "right heritage; adds other story's Aron (mechanic, energy source)"}
+{"qid": "l0151", "system": "gte-reranker-modernbert-base", "type": "original", "item": "2f923996", "label": "correct", "unsupported": true, "reason": "right heritage; adds other story's Aron (mechanic, energy source)"}
+{"qid": "l0151_nn", "system": "bge-reranker-base", "type": "no_name", "item": "118a9d29", "label": "correct", "unsupported": false, "reason": "elder's only child Aron, last Guardian descendant"}
+{"qid": "l0151_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "118a9d29", "label": "correct", "unsupported": false, "reason": "elder's only child Aron, last Guardian descendant"}
+{"qid": "l0151_rw", "system": "bge-reranker-base", "type": "reworded", "item": "98543881", "label": "correct", "unsupported": false, "reason": "last descendant of the Guardians"}
+{"qid": "l0151_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "1165e210", "label": "correct", "unsupported": false, "reason": "last descendant of the Guardians of the Celestial Realm"}
+{"qid": "l0154", "system": "bge-reranker-base", "type": "original", "item": "acdabacc", "label": "correct", "unsupported": false, "reason": "career holding him back from fatherhood"}
+{"qid": "l0154", "system": "gte-reranker-modernbert-base", "type": "original", "item": "acdabacc", "label": "correct", "unsupported": false, "reason": "career holding him back from fatherhood"}
+{"qid": "l0154_nn", "system": "bge-reranker-base", "type": "no_name", "item": "3c365296", "label": "correct", "unsupported": true, "reason": "right doubt; invented tag 'Chapter 5: The Aftermath' not in story"}
+{"qid": "l0154_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "dca02eec", "label": "correct", "unsupported": false, "reason": "career holding him back from fatherhood"}
+{"qid": "l0154_rw", "system": "bge-reranker-base", "type": "reworded", "item": "675dd5af", "label": "correct", "unsupported": false, "reason": "career holding him back from fatherhood"}
+{"qid": "l0154_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "675dd5af", "label": "correct", "unsupported": false, "reason": "career holding him back from fatherhood"}
+{"qid": "l0155", "system": "bge-reranker-base", "type": "original", "item": "1eb0e38a", "label": "correct", "unsupported": false, "reason": "unlock evolution's secrets, reshape existence"}
+{"qid": "l0155", "system": "gte-reranker-modernbert-base", "type": "original", "item": "f10c718b", "label": "correct", "unsupported": false, "reason": "unlock evolution's secrets, reshape existence"}
+{"qid": "l0155_nn", "system": "bge-reranker-base", "type": "no_name", "item": "e3e9de99", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0155_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "91d63f78", "label": "correct", "unsupported": false, "reason": "unlock evolution's secrets, reshape existence"}
+{"qid": "l0155_rw", "system": "bge-reranker-base", "type": "reworded", "item": "94340a03", "label": "correct", "unsupported": false, "reason": "unlock evolution's secrets, reshape existence"}
+{"qid": "l0155_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "3f07f814", "label": "correct", "unsupported": false, "reason": "unlock evolution's secrets, reshape existence"}
+{"qid": "l0157", "system": "bge-reranker-base", "type": "original", "item": "98326856", "label": "correct", "unsupported": false, "reason": "coded messages found in communication patterns"}
+{"qid": "l0157", "system": "gte-reranker-modernbert-base", "type": "original", "item": "98326856", "label": "correct", "unsupported": false, "reason": "coded messages found in communication patterns"}
+{"qid": "l0157_nn", "system": "bge-reranker-base", "type": "no_name", "item": "0a2c827e", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0157_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "9e8fc965", "label": "correct", "unsupported": false, "reason": "coded messages pointing to secret meeting"}
+{"qid": "l0157_rw", "system": "bge-reranker-base", "type": "reworded", "item": "14fcdd54", "label": "not_found", "unsupported": true, "reason": "says not found; crescent moon case is from another story"}
+{"qid": "l0157_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "6b5252e3", "label": "correct", "unsupported": false, "reason": "coded messages found in communication patterns"}
+{"qid": "l0158", "system": "bge-reranker-base", "type": "original", "item": "a8499b92", "label": "correct", "unsupported": false, "reason": "perilous journey to unravel the Crimson Mage secrets, as in the story"}
+{"qid": "l0158", "system": "gte-reranker-modernbert-base", "type": "original", "item": "956b8c0c", "label": "correct", "unsupported": false, "reason": "letter and pendant, Enchanted Quarter, enlisted Amara"}
+{"qid": "l0158_nn", "system": "bge-reranker-base", "type": "no_name", "item": "90b2b633", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0158_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "85d51695", "label": "correct", "unsupported": false, "reason": "Enchanted Quarter after the letter; sorceress Amara joins"}
+{"qid": "l0158_rw", "system": "bge-reranker-base", "type": "reworded", "item": "ef48e8d5", "label": "correct", "unsupported": false, "reason": "letter and pendant led to Enchanted Quarter; recruited Amara"}
+{"qid": "l0158_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "50fd9d3f", "label": "correct", "unsupported": false, "reason": "Enchanted Quarter; recruited sorceress Amara"}
+{"qid": "l0159", "system": "bge-reranker-base", "type": "original", "item": "42c18a62", "label": "partly", "unsupported": false, "reason": "gives his promise of help, misses the inner conflict"}
+{"qid": "l0159", "system": "gte-reranker-modernbert-base", "type": "original", "item": "42c18a62", "label": "partly", "unsupported": false, "reason": "gives his promise of help, misses the inner conflict"}
+{"qid": "l0159_nn", "system": "bge-reranker-base", "type": "no_name", "item": "344a54b8", "label": "correct", "unsupported": false, "reason": "torn between justice and desire to expose"}
+{"qid": "l0159_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "ab73295b", "label": "correct", "unsupported": false, "reason": "torn between justice and desire to expose"}
+{"qid": "l0159_rw", "system": "bge-reranker-base", "type": "reworded", "item": "b758588d", "label": "partly", "unsupported": false, "reason": "gives his promise of help, misses torn between justice and exposing"}
+{"qid": "l0159_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "506e5a9a", "label": "correct", "unsupported": false, "reason": "torn between justice and desire to expose; other titles only listed as sources"}
+{"qid": "l0160", "system": "bge-reranker-base", "type": "original", "item": "43ff5011", "label": "correct", "unsupported": false, "reason": "sacrificed her safety for the city"}
+{"qid": "l0160", "system": "gte-reranker-modernbert-base", "type": "original", "item": "3d1a85dd", "label": "correct", "unsupported": false, "reason": "sacrificed her own safety for the city"}
+{"qid": "l0160_nn", "system": "bge-reranker-base", "type": "no_name", "item": "21813d25", "label": "wrong", "unsupported": true, "reason": "Sarah Thompson and Quantum Fusion reactor are not in this story"}
+{"qid": "l0160_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "655238a6", "label": "correct", "unsupported": false, "reason": "Cassia sacrifices her safety, deploys energy source"}
+{"qid": "l0160_rw", "system": "bge-reranker-base", "type": "reworded", "item": "a53f8a28", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0160_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "abf3e3fc", "label": "correct", "unsupported": false, "reason": "Cassia sacrificed her own safety; energy source supported by story"}
+{"qid": "l0164", "system": "bge-reranker-base", "type": "original", "item": "4ccc9bc2", "label": "correct", "unsupported": true, "reason": "right for this story; adds The Dark Whispers plot and a stray refusal"}
+{"qid": "l0164", "system": "gte-reranker-modernbert-base", "type": "original", "item": "750cab75", "label": "correct", "unsupported": true, "reason": "placid to adventurous spirit right; adds another story's Thomas"}
+{"qid": "l0164_nn", "system": "bge-reranker-base", "type": "no_name", "item": "50f0fd0a", "label": "wrong", "unsupported": false, "reason": "names confronting fears, not longing to break free"}
+{"qid": "l0164_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "edd4253b", "label": "wrong", "unsupported": false, "reason": "names facing shadowy figure and fears, not longing to break free"}
+{"qid": "l0164_rw", "system": "bge-reranker-base", "type": "reworded", "item": "ef8c485b", "label": "correct", "unsupported": false, "reason": "hidden adventurous spirit, embraces uncertainty"}
+{"qid": "l0164_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "c07a30f2", "label": "correct", "unsupported": false, "reason": "hidden adventurous spirit, embraces uncertainty"}
+{"qid": "l0166", "system": "bge-reranker-base", "type": "original", "item": "12922f83", "label": "correct", "unsupported": false, "reason": "Evergreen, Scorched Sands, Frostfang, ruins and hidden cities"}
+{"qid": "l0166", "system": "gte-reranker-modernbert-base", "type": "original", "item": "12922f83", "label": "correct", "unsupported": false, "reason": "Evergreen, Scorched Sands, Frostfang, ruins and hidden cities"}
+{"qid": "l0166_nn", "system": "bge-reranker-base", "type": "no_name", "item": "02627f73", "label": "correct", "unsupported": false, "reason": "Evergreen, Scorched Sands, Frostfang, ruins and hidden cities"}
+{"qid": "l0166_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "75523327", "label": "correct", "unsupported": false, "reason": "Evergreen, Scorched Sands, Frostfang, ruins and hidden cities"}
+{"qid": "l0166_rw", "system": "bge-reranker-base", "type": "reworded", "item": "9f044aed", "label": "not_found", "unsupported": false, "reason": "says it cannot find; other stories only as context"}
+{"qid": "l0166_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "ff9ab5c2", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0169", "system": "bge-reranker-base", "type": "original", "item": "ff002d4d", "label": "correct", "unsupported": false, "reason": "infiltrated, battled through firewalls"}
+{"qid": "l0169", "system": "gte-reranker-modernbert-base", "type": "original", "item": "902059e4", "label": "correct", "unsupported": false, "reason": "infiltrated, battled through encrypted firewalls"}
+{"qid": "l0169_nn", "system": "bge-reranker-base", "type": "no_name", "item": "12c136e0", "label": "correct", "unsupported": false, "reason": "battled through encrypted firewalls"}
+{"qid": "l0169_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "19985f15", "label": "correct", "unsupported": false, "reason": "battled through encrypted firewalls to the command center"}
+{"qid": "l0169_rw", "system": "bge-reranker-base", "type": "reworded", "item": "369147eb", "label": "correct", "unsupported": true, "reason": "right answer first; adds another story (Hyperintelligence Engine)"}
+{"qid": "l0169_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "89a2688b", "label": "correct", "unsupported": true, "reason": "right answer first; adds three other stories' plots"}
+{"qid": "l0170", "system": "bge-reranker-base", "type": "original", "item": "43e42caf", "label": "correct", "unsupported": false, "reason": "plan to infiltrate bank; guards and mercenaries"}
+{"qid": "l0170", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8181a8cc", "label": "correct", "unsupported": false, "reason": "risky plan to infiltrate the central bank"}
+{"qid": "l0170_nn", "system": "bge-reranker-base", "type": "no_name", "item": "eeea163e", "label": "correct", "unsupported": true, "reason": "how is right; wrongly says Maria Gomez is called Lucy"}
+{"qid": "l0170_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "21e8ac68", "label": "not_found", "unsupported": true, "reason": "says story not found; wrongly makes Lucy the detective partner"}
+{"qid": "l0170_rw", "system": "bge-reranker-base", "type": "reworded", "item": "5958a499", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0170_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "e1805081", "label": "correct", "unsupported": false, "reason": "trio's plan to infiltrate bank against guards and mercenaries"}
+{"qid": "l0171", "system": "bge-reranker-base", "type": "original", "item": "e117dac3", "label": "correct", "unsupported": false, "reason": "learn from past, united and free of power-hungry"}
+{"qid": "l0171", "system": "gte-reranker-modernbert-base", "type": "original", "item": "119c4ea3", "label": "correct", "unsupported": false, "reason": "learn from past, united and free of power-hungry"}
+{"qid": "l0171_nn", "system": "bge-reranker-base", "type": "no_name", "item": "3e896c64", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0171_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "3e896c64", "label": "not_found", "unsupported": false, "reason": "says cannot find"}
+{"qid": "l0171_rw", "system": "bge-reranker-base", "type": "reworded", "item": "5e9953d2", "label": "correct", "unsupported": false, "reason": "united society free of power-hungry"}
+{"qid": "l0171_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "48f4ef12", "label": "correct", "unsupported": false, "reason": "united society free of power-hungry"}
+{"qid": "l0172", "system": "bge-reranker-base", "type": "original", "item": "286218b8", "label": "correct", "unsupported": false, "reason": "Whisker devised an antidote for Rat's Revenge"}
+{"qid": "l0172", "system": "gte-reranker-modernbert-base", "type": "original", "item": "286218b8", "label": "correct", "unsupported": false, "reason": "Whisker devised an antidote for Rat's Revenge"}
+{"qid": "l0172_nn", "system": "bge-reranker-base", "type": "no_name", "item": "702cdd20", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0172_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "d5704f32", "label": "correct", "unsupported": false, "reason": "Whisker devised an antidote"}
+{"qid": "l0172_rw", "system": "bge-reranker-base", "type": "reworded", "item": "b41b3143", "label": "correct", "unsupported": false, "reason": "Whisker devised an antidote with intelligence and inventiveness"}
+{"qid": "l0172_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "8b10550c", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0173", "system": "bge-reranker-base", "type": "original", "item": "4d71c366", "label": "correct", "unsupported": false, "reason": "yes, phenomena subsided; details match"}
+{"qid": "l0173", "system": "gte-reranker-modernbert-base", "type": "original", "item": "9c96e9ec", "label": "correct", "unsupported": false, "reason": "yes, disturbances subsided as curse weakened"}
+{"qid": "l0173_nn", "system": "bge-reranker-base", "type": "no_name", "item": "fcbb4e59", "label": "not_found", "unsupported": false, "reason": "says it cannot find it; no attempt"}
+{"qid": "l0173_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "fbddcf7c", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0173_rw", "system": "bge-reranker-base", "type": "reworded", "item": "ce9e1a11", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0173_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "a76afde6", "label": "correct", "unsupported": false, "reason": "yes, disturbances ended as curse weakened"}
+{"qid": "l0174", "system": "bge-reranker-base", "type": "original", "item": "8768a84f", "label": "correct", "unsupported": false, "reason": "saddened by his arrogant transformation"}
+{"qid": "l0174", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8768a84f", "label": "correct", "unsupported": false, "reason": "saddened by his arrogant transformation"}
+{"qid": "l0174_nn", "system": "bge-reranker-base", "type": "no_name", "item": "aaf91531", "label": "correct", "unsupported": false, "reason": "his arrogance and neglect of sea duties"}
+{"qid": "l0174_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "0200b1f0", "label": "correct", "unsupported": true, "reason": "right reason; stray tag 'Story 3: The Apprentice and the Wizard' not in story"}
+{"qid": "l0174_rw", "system": "bge-reranker-base", "type": "reworded", "item": "8dfa6a56", "label": "correct", "unsupported": true, "reason": "right reason; stray tag 'Story 3: The Apprentice and the Wizard' not in story"}
+{"qid": "l0174_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "d12dbc9a", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0175", "system": "bge-reranker-base", "type": "original", "item": "ee87905e", "label": "correct", "unsupported": false, "reason": "families were bitter enemies"}
+{"qid": "l0175", "system": "gte-reranker-modernbert-base", "type": "original", "item": "4ca415ea", "label": "correct", "unsupported": false, "reason": "families were bitter enemies"}
+{"qid": "l0175_nn", "system": "bge-reranker-base", "type": "no_name", "item": "1a84a51a", "label": "correct", "unsupported": false, "reason": "families were bitter enemies"}
+{"qid": "l0175_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "a9d3d7c7", "label": "correct", "unsupported": false, "reason": "families were bitter enemies; extra inference is minor"}
+{"qid": "l0175_rw", "system": "bge-reranker-base", "type": "reworded", "item": "e0ccedc5", "label": "correct", "unsupported": false, "reason": "families were bitter enemies"}
+{"qid": "l0175_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "f05db76e", "label": "correct", "unsupported": false, "reason": "families were bitter enemies"}
+{"qid": "l0176", "system": "bge-reranker-base", "type": "original", "item": "2260e70f", "label": "correct", "unsupported": false, "reason": "Discordians infiltrating Free Spirits"}
+{"qid": "l0176", "system": "gte-reranker-modernbert-base", "type": "original", "item": "43b409ef", "label": "correct", "unsupported": false, "reason": "Discordian infiltration"}
+{"qid": "l0176_nn", "system": "bge-reranker-base", "type": "no_name", "item": "1d8cbbac", "label": "correct", "unsupported": false, "reason": "Discordian infiltration of the group"}
+{"qid": "l0176_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "e3c43657", "label": "wrong", "unsupported": false, "reason": "gives the reason for hesitation, misses Discordian infiltration"}
+{"qid": "l0176_rw", "system": "bge-reranker-base", "type": "reworded", "item": "be0f051b", "label": "correct", "unsupported": false, "reason": "infiltration right; extra detail supported"}
+{"qid": "l0176_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "1b66b5a9", "label": "correct", "unsupported": false, "reason": "infiltration right; extra grievances detail is in story"}
+{"qid": "l0177", "system": "bge-reranker-base", "type": "original", "item": "8da01097", "label": "correct", "unsupported": false, "reason": "VR potential, world within a world"}
+{"qid": "l0177", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8da01097", "label": "correct", "unsupported": false, "reason": "VR potential, world within a world"}
+{"qid": "l0177_nn", "system": "bge-reranker-base", "type": "no_name", "item": "45b89cd9", "label": "correct", "unsupported": false, "reason": "world within a world"}
+{"qid": "l0177_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "27cb6f2a", "label": "correct", "unsupported": false, "reason": "unlocked VR potential, Virtuoso's Realm"}
+{"qid": "l0177_rw", "system": "bge-reranker-base", "type": "reworded", "item": "48212ddb", "label": "not_found", "unsupported": true, "reason": "says cannot find; wrongly says Collective led by the Archon"}
+{"qid": "l0177_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "9ad620ab", "label": "correct", "unsupported": false, "reason": "VR more than entertainment, could change history"}
+{"qid": "l0179", "system": "bge-reranker-base", "type": "original", "item": "b7b56ea7", "label": "correct", "unsupported": false, "reason": "education, healthcare, infrastructure"}
+{"qid": "l0179", "system": "gte-reranker-modernbert-base", "type": "original", "item": "35ebd32d", "label": "correct", "unsupported": false, "reason": "education, healthcare, infrastructure"}
+{"qid": "l0179_nn", "system": "bge-reranker-base", "type": "no_name", "item": "57c700aa", "label": "correct", "unsupported": false, "reason": "education, healthcare, infrastructure"}
+{"qid": "l0179_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "341ef40b", "label": "correct", "unsupported": false, "reason": "education, healthcare, infrastructure"}
+{"qid": "l0179_rw", "system": "bge-reranker-base", "type": "reworded", "item": "afffcfd2", "label": "correct", "unsupported": false, "reason": "education, healthcare, infrastructure"}
+{"qid": "l0179_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "afffcfd2", "label": "correct", "unsupported": false, "reason": "education, healthcare, infrastructure"}
+{"qid": "l0180", "system": "bge-reranker-base", "type": "original", "item": "a25d6b29", "label": "correct", "unsupported": false, "reason": "promises resonated, Rebellion grew, tension peaked"}
+{"qid": "l0180", "system": "gte-reranker-modernbert-base", "type": "original", "item": "a25d6b29", "label": "correct", "unsupported": false, "reason": "promises resonated, Rebellion grew, tension peaked"}
+{"qid": "l0180_nn", "system": "bge-reranker-base", "type": "no_name", "item": "439472e6", "label": "not_found", "unsupported": false, "reason": "cannot find"}
+{"qid": "l0180_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "da587e8a", "label": "not_found", "unsupported": true, "reason": "says scenario not described; lists other stories' plots"}
+{"qid": "l0180_rw", "system": "bge-reranker-base", "type": "reworded", "item": "81627cf1", "label": "correct", "unsupported": false, "reason": "promise of a world without oppression resonated with the disillusioned"}
+{"qid": "l0180_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "81627cf1", "label": "correct", "unsupported": false, "reason": "promise of a world without oppression resonated with the disillusioned"}
+{"qid": "l0181", "system": "bge-reranker-base", "type": "original", "item": "7d106c60", "label": "correct", "unsupported": false, "reason": "final desperate attack on the Iron Cogwheel"}
+{"qid": "l0181", "system": "gte-reranker-modernbert-base", "type": "original", "item": "7d106c60", "label": "correct", "unsupported": false, "reason": "final desperate attack on the Iron Cogwheel"}
+{"qid": "l0181_nn", "system": "bge-reranker-base", "type": "no_name", "item": "40497b71", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0181_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "e7c421c7", "label": "correct", "unsupported": false, "reason": "final desperate attack on the airship"}
+{"qid": "l0181_rw", "system": "bge-reranker-base", "type": "reworded", "item": "d89a40c0", "label": "correct", "unsupported": false, "reason": "final desperate attack on the Iron Cogwheel"}
+{"qid": "l0181_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "e87d1c78", "label": "correct", "unsupported": false, "reason": "final desperate attack on the Iron Cogwheel"}
+{"qid": "l0184", "system": "bge-reranker-base", "type": "original", "item": "0d01280f", "label": "correct", "unsupported": false, "reason": "magical amulet from the Tree of Knowledge"}
+{"qid": "l0184", "system": "gte-reranker-modernbert-base", "type": "original", "item": "0d01280f", "label": "correct", "unsupported": false, "reason": "magical amulet from the Tree of Knowledge"}
+{"qid": "l0184_nn", "system": "bge-reranker-base", "type": "no_name", "item": "a2607723", "label": "correct", "unsupported": true, "reason": "Liam's magical amulet stated; adds James/Thomas/Emily tales"}
+{"qid": "l0184_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "17a0df49", "label": "correct", "unsupported": true, "reason": "Liam's amulet stated; adds Timmy mushroom story"}
+{"qid": "l0184_rw", "system": "bge-reranker-base", "type": "reworded", "item": "d450281c", "label": "correct", "unsupported": true, "reason": "amulet right; second amulet from Guardian of Dreams not in story"}
+{"qid": "l0184_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "6c6f7633", "label": "correct", "unsupported": false, "reason": "magical amulet from the Tree of Knowledge"}
+{"qid": "l0185", "system": "bge-reranker-base", "type": "original", "item": "46d483f3", "label": "partly", "unsupported": false, "reason": "gives high stakes (para 18); misses final chance to catch Phantom Pharaoh"}
+{"qid": "l0185", "system": "gte-reranker-modernbert-base", "type": "original", "item": "0b49452d", "label": "correct", "unsupported": false, "reason": "final chance to catch Phantom Pharaoh, end crime spree"}
+{"qid": "l0185_nn", "system": "bge-reranker-base", "type": "no_name", "item": "00e85ece", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0185_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "5563f616", "label": "wrong", "unsupported": false, "reason": "cites coded messages and scheme, not the final-chance reason"}
+{"qid": "l0185_rw", "system": "bge-reranker-base", "type": "reworded", "item": "c56811cd", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0185_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "217d65a0", "label": "partly", "unsupported": false, "reason": "gives high stakes (para 18); misses final chance to catch thief"}
+{"qid": "l0186", "system": "bge-reranker-base", "type": "original", "item": "a319dcb4", "label": "correct", "unsupported": false, "reason": "help fellow creatures, safer happier forest"}
+{"qid": "l0186", "system": "gte-reranker-modernbert-base", "type": "original", "item": "fad409e2", "label": "correct", "unsupported": false, "reason": "protect other creatures, restore peace; details in story"}
+{"qid": "l0186_nn", "system": "bge-reranker-base", "type": "no_name", "item": "430f801d", "label": "correct", "unsupported": false, "reason": "help fellow creatures, safer happier forest"}
+{"qid": "l0186_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "295d6fbf", "label": "correct", "unsupported": false, "reason": "help fellow creatures, safer happier forest"}
+{"qid": "l0186_rw", "system": "bge-reranker-base", "type": "reworded", "item": "bdc14f1f", "label": "correct", "unsupported": false, "reason": "help fellow creatures, safer happier forest"}
+{"qid": "l0186_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "711c21c9", "label": "correct", "unsupported": false, "reason": "help fellow creatures, safer happier forest"}
+{"qid": "l0187", "system": "bge-reranker-base", "type": "original", "item": "b4a69f3c", "label": "correct", "unsupported": false, "reason": "New Guardians, ingenuity, protect the world; matches"}
+{"qid": "l0187", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8d3aed99", "label": "correct", "unsupported": false, "reason": "New Guardians, ingenuity, courage; matches"}
+{"qid": "l0187_nn", "system": "bge-reranker-base", "type": "no_name", "item": "8f9797b0", "label": "partly", "unsupported": false, "reason": "right story, but lesson is capability/vigilance, not heroism/sacrifice/ingenuity"}
+{"qid": "l0187_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "6d7ce3c9", "label": "partly", "unsupported": true, "reason": "vague capability theme, invented caution lesson; adds another story's plot"}
+{"qid": "l0187_rw", "system": "bge-reranker-base", "type": "reworded", "item": "0279b6a6", "label": "correct", "unsupported": false, "reason": "heroism, sacrifice, ingenuity; New Guardians supported"}
+{"qid": "l0187_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "1ca3c448", "label": "correct", "unsupported": false, "reason": "heroism, sacrifice, ingenuity, New Guardians; matches"}
+{"qid": "l0188", "system": "bge-reranker-base", "type": "original", "item": "f1eedba3", "label": "correct", "unsupported": false, "reason": "saw potential to become a great king"}
+{"qid": "l0188", "system": "gte-reranker-modernbert-base", "type": "original", "item": "13432e61", "label": "correct", "unsupported": false, "reason": "saw potential to become a great king"}
+{"qid": "l0188_nn", "system": "bge-reranker-base", "type": "no_name", "item": "b0e6a969", "label": "correct", "unsupported": false, "reason": "saw potential to become a great king; details match"}
+{"qid": "l0188_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "e21342b0", "label": "correct", "unsupported": false, "reason": "right reason; other story only 'not mentioned'"}
+{"qid": "l0188_rw", "system": "bge-reranker-base", "type": "reworded", "item": "e767dcea", "label": "correct", "unsupported": false, "reason": "saw potential to become a great king"}
+{"qid": "l0188_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "26286bfb", "label": "correct", "unsupported": false, "reason": "saw potential to become a great king"}
+{"qid": "l0189", "system": "bge-reranker-base", "type": "original", "item": "8babce3b", "label": "correct", "unsupported": false, "reason": "darted between buildings, flanked gang, picked off one by one"}
+{"qid": "l0189", "system": "gte-reranker-modernbert-base", "type": "original", "item": "8babce3b", "label": "correct", "unsupported": false, "reason": "darted between buildings, flanked gang, picked off one by one"}
+{"qid": "l0189_nn", "system": "bge-reranker-base", "type": "no_name", "item": "093923de", "label": "not_found", "unsupported": false, "reason": "says it cannot find it"}
+{"qid": "l0189_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "d5a804eb", "label": "correct", "unsupported": false, "reason": "darted between buildings, flanked gang, picked off one by one"}
+{"qid": "l0189_rw", "system": "bge-reranker-base", "type": "reworded", "item": "5e84f058", "label": "correct", "unsupported": false, "reason": "correct answer; stray cannot-find line"}
+{"qid": "l0189_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "951f58d0", "label": "correct", "unsupported": false, "reason": "darted between buildings, flanked gang, picked off one by one"}
+{"qid": "l0190", "system": "bge-reranker-base", "type": "original", "item": "8d7248e2", "label": "correct", "unsupported": false, "reason": "clockwork routine: roses, books, tea and gramophone"}
+{"qid": "l0190", "system": "gte-reranker-modernbert-base", "type": "original", "item": "25e97977", "label": "correct", "unsupported": false, "reason": "well-oiled routine: roses, books, tea and gramophone"}
+{"qid": "l0190_nn", "system": "bge-reranker-base", "type": "no_name", "item": "6e068097", "label": "correct", "unsupported": false, "reason": "rose garden, books, tea and gramophone"}
+{"qid": "l0190_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "20a04502", "label": "correct", "unsupported": false, "reason": "rose garden, books, tea and gramophone"}
+{"qid": "l0190_rw", "system": "bge-reranker-base", "type": "reworded", "item": "4eea04e7", "label": "correct", "unsupported": false, "reason": "rose garden, books, tea and gramophone"}
+{"qid": "l0190_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "0ab54bde", "label": "correct", "unsupported": false, "reason": "rose garden, books, tea and gramophone"}
+{"qid": "l0197", "system": "bge-reranker-base", "type": "original", "item": "5d59cd2a", "label": "correct", "unsupported": false, "reason": "mutual paranoia, brink of war, power vacuum"}
+{"qid": "l0197", "system": "gte-reranker-modernbert-base", "type": "original", "item": "5d59cd2a", "label": "correct", "unsupported": false, "reason": "mutual paranoia, brink of war, power vacuum"}
+{"qid": "l0197_nn", "system": "bge-reranker-base", "type": "no_name", "item": "eededb07", "label": "correct", "unsupported": false, "reason": "aim: war, mutual destruction, power vacuum"}
+{"qid": "l0197_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "e623a689", "label": "correct", "unsupported": false, "reason": "aim: war, mutual destruction, power vacuum"}
+{"qid": "l0197_rw", "system": "bge-reranker-base", "type": "reworded", "item": "cbceabde", "label": "correct", "unsupported": false, "reason": "Phoenix manipulated both sides toward war and a power vacuum"}
+{"qid": "l0197_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "f8e1daa7", "label": "correct", "unsupported": false, "reason": "mutual paranoia, brink of war, power vacuum"}
+{"qid": "l0198", "system": "bge-reranker-base", "type": "original", "item": "dc570131", "label": "correct", "unsupported": false, "reason": "escape the desert and reach Elpis"}
+{"qid": "l0198", "system": "gte-reranker-modernbert-base", "type": "original", "item": "dc570131", "label": "correct", "unsupported": false, "reason": "escape the desert and reach Elpis"}
+{"qid": "l0198_nn", "system": "bge-reranker-base", "type": "no_name", "item": "0a368ce7", "label": "correct", "unsupported": false, "reason": "escape the desert and reach Elpis"}
+{"qid": "l0198_nn", "system": "gte-reranker-modernbert-base", "type": "no_name", "item": "0a368ce7", "label": "correct", "unsupported": false, "reason": "escape the desert and reach Elpis"}
+{"qid": "l0198_rw", "system": "bge-reranker-base", "type": "reworded", "item": "e61fecc0", "label": "not_found", "unsupported": false, "reason": "says it cannot find the answer"}
+{"qid": "l0198_rw", "system": "gte-reranker-modernbert-base", "type": "reworded", "item": "5b9962c6", "label": "correct", "unsupported": false, "reason": "escape the desert and reach Elpis"}

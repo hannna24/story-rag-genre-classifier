@@ -1,0 +1,102 @@
+[
+  {
+    "item": "l0132",
+    "reworded": "When Thomas arrives at the core of the labyrinth and finds a vault of valuables, who steps out of the gloom as the schemer responsible for its existence and the locals' suffering?",
+    "reworded_name": "Thomas",
+    "no_name": "After a boy overcomes a would-be pocket-watch thief and a witch inside a forest labyrinth, who steps out of the gloom in the vault of valuables as the schemer responsible for the locals' suffering?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0133",
+    "reworded": "Why does Alistair lead such a low-profile existence rather than showing off his paranormal talents to the locals?",
+    "reworded_name": "Alistair",
+    "no_name": "Why does the elderly widower who tends a garden and later helps a distraught woman find her missing brother conceal his uncanny talents and shun attention in his sleepy hometown?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0135",
+    "reworded": "What agonizing dilemma confronts Alex and his friend, who must pick between chasing life's purpose and giving the relic to their dark pursuer so everything goes back to normal?",
+    "reworded_name": "Alex",
+    "no_name": "When reality starts falling apart in the dreamlike city, what hard decision do the tech entrepreneur and his artist friend face about the ancient amulet and the black-clad man who pursued them?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0136",
+    "reworded": "How do Lira and her exiled knight ally prevail over the furious wizard's onslaught and take back the coveted talisman?",
+    "reworded_name": "Lira",
+    "no_name": "How does an orphan girl raised by a talking tree, together with an exiled knight, beat the wizard who scorched her guardian when he attacks them in the old ruins?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0138",
+    "reworded": "After the buccaneers overwhelmed Tom along with his shipmates, where did they haul their prisoners?",
+    "reworded_name": "Tom",
+    "no_name": "After a young mariner and his shipmates beat a rival skipper to a hoard of gold, where do the ruthless buccaneers who tailed them haul their prisoners?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0140",
+    "reworded": "While Sarah was absorbed in the diaries late in the evening, what abrupt event cut her off and set the stage for her disastrous blunder?",
+    "reworded_name": "Sarah",
+    "no_name": "What abrupt event cuts short a former schoolteacher turned ghost hunter as she reads a long-dead noblewoman's diaries in a mansion said to house vengeful spirits, setting the scene for her disastrous blunder?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": "original_question asks why she made the fatal error, which the gold paragraph does not explain (the reason is in the next paragraph: she performs a forbidden ritual). The gold paragraph's main fact is that a sudden violent storm interrupts her night of reading the journals and that she makes her fatal error during it, so both questions ask what interrupted her reading and set the scene for the error."
+  },
+  {
+    "item": "l0141",
+    "reworded": "How did the eco-activists led by Emma find out that a one-time ally had been forced to turn on them?",
+    "reworded_name": "Emma",
+    "no_name": "How did a band of eco-activists protecting a valley town from a heartless corporation learn that one of their old comrades had been forced to turn on them?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0142",
+    "reworded": "In the end, what lesson do the townspeople take from the disturbing ordeal of the family next door that Michael helped bring to light?",
+    "reworded_name": "Michael",
+    "no_name": "In the end, what lesson does a picture-perfect suburban community take away after a teenage football star and his younger sister expose the abuse of the children from the odd family next door?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0143",
+    "reworded": "How does Aldric use the soil sphere and the blaze sphere to protect the forest from the wicked wizard's henchmen?",
+    "reworded_name": "Aldric",
+    "no_name": "How does a humble villager, chosen by a white-barked talking tree and joined by a woodland spirit who took mortal form, use the soil and blaze spheres against the wicked wizard's henchmen?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0144",
+    "reworded": "Once Louis had beaten a mob kingpin and the gang was locked up, how did the whole metropolis feel?",
+    "reworded_name": "Louis",
+    "no_name": "After a trumpet-playing sleuth and his bandmates topple a mob kingpin in a brawl with their instruments and the thugs are jailed, how does the whole populace feel?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  }
+]

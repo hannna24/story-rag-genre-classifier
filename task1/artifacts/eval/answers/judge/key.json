@@ -1,0 +1,5072 @@
+{
+ "a3b1799d": {
+  "qid": "l0000_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 11542
+ },
+ "1c80317f": {
+  "qid": "l0001",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 808229
+ },
+ "06671ad1": {
+  "qid": "l0001",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 808229
+ },
+ "bdd640fb": {
+  "qid": "l0001_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 808229
+ },
+ "46685257": {
+  "qid": "l0001_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 808229
+ },
+ "3eb13b90": {
+  "qid": "l0001_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 808229
+ },
+ "392456de": {
+  "qid": "l0003",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 266179
+ },
+ "23b8c1e9": {
+  "qid": "l0003",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 266179
+ },
+ "bc8960a9": {
+  "qid": "l0003_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 266179
+ },
+ "1a3d1fa7": {
+  "qid": "l0003_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 266179
+ },
+ "ad3c2d6d": {
+  "qid": "l0003_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 266179
+ },
+ "bd9c66b3": {
+  "qid": "l0003_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 266179
+ },
+ "e465e150": {
+  "qid": "l0003_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 266179
+ },
+ "8b9d2434": {
+  "qid": "l0004",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 26776
+ },
+ "16419f82": {
+  "qid": "l0004",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 26776
+ },
+ "972a8469": {
+  "qid": "l0004_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 26776
+ },
+ "6c031199": {
+  "qid": "l0004_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 26776
+ },
+ "0822e8f3": {
+  "qid": "l0004_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 26776
+ },
+ "07a0ca6e": {
+  "qid": "l0005",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 418200
+ },
+ "17fc695a": {
+  "qid": "l0005_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 418200
+ },
+ "37f8a88b": {
+  "qid": "l0005_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 418200
+ },
+ "3b8faa18": {
+  "qid": "l0005_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 418200
+ },
+ "815ef6d1": {
+  "qid": "l0006",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 764757
+ },
+ "9a1de644": {
+  "qid": "l0006",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 764757
+ },
+ "06cb0fb3": {
+  "qid": "l0006_fp",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 764757
+ },
+ "8fadc1a6": {
+  "qid": "l0006_fp",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "false_premise",
+  "story_id": 764757
+ },
+ "32e70629": {
+  "qid": "l0006_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 764757
+ },
+ "b74d0fb1": {
+  "qid": "l0006_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 764757
+ },
+ "a65ed389": {
+  "qid": "l0006_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 764757
+ },
+ "b38a088c": {
+  "qid": "l0008_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 526249
+ },
+ "8b8148f6": {
+  "qid": "l0011_fp",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "false_premise",
+  "story_id": 205290
+ },
+ "6b65a6a4": {
+  "qid": "l0011_fp",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 205290
+ },
+ "386ecbe0": {
+  "qid": "l0013",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 178241
+ },
+ "72ff5d2a": {
+  "qid": "l0013",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 178241
+ },
+ "96da1dac": {
+  "qid": "l0013_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 178241
+ },
+ "47378190": {
+  "qid": "l0013_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 178241
+ },
+ "cf36d58b": {
+  "qid": "l0013_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 178241
+ },
+ "de8a774b": {
+  "qid": "l0013_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 178241
+ },
+ "01a9e71f": {
+  "qid": "l0013_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 178241
+ },
+ "c241330b": {
+  "qid": "l0015",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 56702
+ },
+ "ce4a2bbd": {
+  "qid": "l0015",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 56702
+ },
+ "28df6ec4": {
+  "qid": "l0015_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 56702
+ },
+ "b2b9437a": {
+  "qid": "l0015_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 56702
+ },
+ "6c307511": {
+  "qid": "l0015_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 56702
+ },
+ "571aa876": {
+  "qid": "l0015_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 56702
+ },
+ "47229389": {
+  "qid": "l0016_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 756882
+ },
+ "27cd8130": {
+  "qid": "l0017",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 540587
+ },
+ "371ecd7b": {
+  "qid": "l0017",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 540587
+ },
+ "f50bea63": {
+  "qid": "l0017_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 540587
+ },
+ "c37459ee": {
+  "qid": "l0017_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 540587
+ },
+ "562b0f79": {
+  "qid": "l0017_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 540587
+ },
+ "1a2a73ed": {
+  "qid": "l0018_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 308589
+ },
+ "17be3111": {
+  "qid": "l0021",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 808416
+ },
+ "6142ea7d": {
+  "qid": "l0021",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 808416
+ },
+ "18c26797": {
+  "qid": "l0021_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 808416
+ },
+ "5be6128e": {
+  "qid": "l0021_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 808416
+ },
+ "d8f56413": {
+  "qid": "l0021_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 808416
+ },
+ "580d7b71": {
+  "qid": "l0021_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 808416
+ },
+ "9a8dca03": {
+  "qid": "l0023",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 331172
+ },
+ "43b7a3a6": {
+  "qid": "l0023_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 331172
+ },
+ "ce9ff57f": {
+  "qid": "l0023_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 331172
+ },
+ "0b1f9163": {
+  "qid": "l0023_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 331172
+ },
+ "bacfb3d0": {
+  "qid": "l0023_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 331172
+ },
+ "759cde66": {
+  "qid": "l0025",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 866893
+ },
+ "89463e85": {
+  "qid": "l0025",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 866893
+ },
+ "1ff49b78": {
+  "qid": "l0025_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 866893
+ },
+ "f91e1d4c": {
+  "qid": "l0025_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 866893
+ },
+ "ec1b8ca1": {
+  "qid": "l0025_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 866893
+ },
+ "60e7a113": {
+  "qid": "l0025_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 866893
+ },
+ "142c3fe8": {
+  "qid": "l0026_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 776721
+ },
+ "8d5288f1": {
+  "qid": "l0029",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 168401
+ },
+ "4b0dbb41": {
+  "qid": "l0029_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 168401
+ },
+ "d453dd32": {
+  "qid": "l0029_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 168401
+ },
+ "a0ee89ae": {
+  "qid": "l0029_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 168401
+ },
+ "9e574f7a": {
+  "qid": "l0029_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 168401
+ },
+ "e2acf72f": {
+  "qid": "l0029_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 168401
+ },
+ "dc98d2c1": {
+  "qid": "l0031",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 567390
+ },
+ "5c941cf0": {
+  "qid": "l0031",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 567390
+ },
+ "93cd59bf": {
+  "qid": "l0031_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 567390
+ },
+ "3139d32c": {
+  "qid": "l0031_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 567390
+ },
+ "b45ed1f0": {
+  "qid": "l0031_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 567390
+ },
+ "11ce5dd2": {
+  "qid": "l0031_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 567390
+ },
+ "0bbb2599": {
+  "qid": "l0032",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 54842
+ },
+ "a9488d99": {
+  "qid": "l0032_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 54842
+ },
+ "3a578a8e": {
+  "qid": "l0032_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 54842
+ },
+ "c5e7ce8a": {
+  "qid": "l0032_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 54842
+ },
+ "4a15544d": {
+  "qid": "l0032_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 54842
+ },
+ "fc377a4c": {
+  "qid": "l0033",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 503437
+ },
+ "146d3f31": {
+  "qid": "l0033",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 503437
+ },
+ "daf61a26": {
+  "qid": "l0033_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 503437
+ },
+ "3b982ef8": {
+  "qid": "l0033_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 503437
+ },
+ "ddd1dfb2": {
+  "qid": "l0033_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 503437
+ },
+ "19db3ad0": {
+  "qid": "l0033_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 503437
+ },
+ "614ff3d7": {
+  "qid": "l0034",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 119061
+ },
+ "47294739": {
+  "qid": "l0034",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 119061
+ },
+ "7412b293": {
+  "qid": "l0034_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 119061
+ },
+ "a2bc372f": {
+  "qid": "l0034_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 119061
+ },
+ "d58842de": {
+  "qid": "l0034_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 119061
+ },
+ "5d65a441": {
+  "qid": "l0034_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 119061
+ },
+ "29a3b2e9": {
+  "qid": "l0036_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 428172
+ },
+ "5ec42e08": {
+  "qid": "l0037",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 698518
+ },
+ "5af30553": {
+  "qid": "l0037",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 698518
+ },
+ "35a240ae": {
+  "qid": "l0037_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 698518
+ },
+ "ab9099a4": {
+  "qid": "l0037_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 698518
+ },
+ "4458a885": {
+  "qid": "l0037_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 698518
+ },
+ "b3aa7efe": {
+  "qid": "l0038",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 717785
+ },
+ "efc89849": {
+  "qid": "l0038",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 717785
+ },
+ "aefcfad8": {
+  "qid": "l0038_fp",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 717785
+ },
+ "a5e5a5ab": {
+  "qid": "l0038_fp",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "false_premise",
+  "story_id": 717785
+ },
+ "12476f57": {
+  "qid": "l0038_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 717785
+ },
+ "9bf00273": {
+  "qid": "l0038_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 717785
+ },
+ "a28defe3": {
+  "qid": "l0038_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 717785
+ },
+ "2bcfbe01": {
+  "qid": "l0038_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 717785
+ },
+ "88bd6407": {
+  "qid": "l0039",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 59650
+ },
+ "baa80dd4": {
+  "qid": "l0039",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 59650
+ },
+ "3eabedcb": {
+  "qid": "l0039_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 59650
+ },
+ "29d4beef": {
+  "qid": "l0039_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 59650
+ },
+ "7656af72": {
+  "qid": "l0039_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 59650
+ },
+ "6123fdf7": {
+  "qid": "l0039_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 59650
+ },
+ "451b4cf3": {
+  "qid": "l0040",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 678582
+ },
+ "fd5166e6": {
+  "qid": "l0040",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 678582
+ },
+ "ece66fa2": {
+  "qid": "l0040_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 678582
+ },
+ "a3d70628": {
+  "qid": "l0040_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 678582
+ },
+ "b02b61c4": {
+  "qid": "l0040_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 678582
+ },
+ "8e944239": {
+  "qid": "l0040_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 678582
+ },
+ "3838b326": {
+  "qid": "l0042",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 468507
+ },
+ "af42e12f": {
+  "qid": "l0042_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 468507
+ },
+ "5304317f": {
+  "qid": "l0042_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 468507
+ },
+ "d7c524a5": {
+  "qid": "l0042_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 468507
+ },
+ "c4b032cc": {
+  "qid": "l0042_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 468507
+ },
+ "c6a7ee39": {
+  "qid": "l0042_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 468507
+ },
+ "0e51f30d": {
+  "qid": "l0044_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 281292
+ },
+ "3aa2e4f9": {
+  "qid": "l0048",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 335314
+ },
+ "d261a7ab": {
+  "qid": "l0048",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 335314
+ },
+ "0837b8a3": {
+  "qid": "l0048_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 335314
+ },
+ "ce177b4e": {
+  "qid": "l0048_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 335314
+ },
+ "50c187fc": {
+  "qid": "l0048_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 335314
+ },
+ "66b2bc5b": {
+  "qid": "l0048_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 335314
+ },
+ "448aaa9e": {
+  "qid": "l0048_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 335314
+ },
+ "10f1bc81": {
+  "qid": "l0049",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 44446
+ },
+ "3602f8ac": {
+  "qid": "l0049",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 44446
+ },
+ "e9c349e0": {
+  "qid": "l0049_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 44446
+ },
+ "f16287e4": {
+  "qid": "l0049_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 44446
+ },
+ "9132b63e": {
+  "qid": "l0049_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 44446
+ },
+ "e059a0ee": {
+  "qid": "l0050_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 86912
+ },
+ "b7c93acf": {
+  "qid": "l0051",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 560800
+ },
+ "508ebad7": {
+  "qid": "l0051",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 560800
+ },
+ "366eb16f": {
+  "qid": "l0051_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 560800
+ },
+ "a7cad415": {
+  "qid": "l0051_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 560800
+ },
+ "7fcd9eb1": {
+  "qid": "l0051_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 560800
+ },
+ "654821d0": {
+  "qid": "l0051_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 560800
+ },
+ "e27a984d": {
+  "qid": "l0054_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 619094
+ },
+ "ea1fca65": {
+  "qid": "l0056",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 879548
+ },
+ "a491f0b2": {
+  "qid": "l0056",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 879548
+ },
+ "757750a9": {
+  "qid": "l0056_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 879548
+ },
+ "24933b83": {
+  "qid": "l0056_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 879548
+ },
+ "43cf2fde": {
+  "qid": "l0056_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 879548
+ },
+ "23bed01d": {
+  "qid": "l0056_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 879548
+ },
+ "3f22faf8": {
+  "qid": "l0056_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 879548
+ },
+ "beb79919": {
+  "qid": "l0057",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 664632
+ },
+ "8fb5d27b": {
+  "qid": "l0057",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 664632
+ },
+ "89fa6a68": {
+  "qid": "l0057_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 664632
+ },
+ "434308bc": {
+  "qid": "l0057_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 664632
+ },
+ "bf3c4c06": {
+  "qid": "l0057_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 664632
+ },
+ "95a76d79": {
+  "qid": "l0057_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 664632
+ },
+ "6dadd6c7": {
+  "qid": "l0058",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 92139
+ },
+ "e5d7b875": {
+  "qid": "l0058",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 92139
+ },
+ "956269f0": {
+  "qid": "l0058_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 92139
+ },
+ "663f1c97": {
+  "qid": "l0058_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 92139
+ },
+ "5cabcc97": {
+  "qid": "l0058_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 92139
+ },
+ "382567b8": {
+  "qid": "l0058_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 92139
+ },
+ "ff50bde4": {
+  "qid": "l0060",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 788500
+ },
+ "ff5e9ff0": {
+  "qid": "l0060",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 788500
+ },
+ "2369b584": {
+  "qid": "l0060_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 788500
+ },
+ "827050a8": {
+  "qid": "l0060_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 788500
+ },
+ "7e570ddf": {
+  "qid": "l0060_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 788500
+ },
+ "1745d6d8": {
+  "qid": "l0060_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 788500
+ },
+ "c17af08a": {
+  "qid": "l0060_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 788500
+ },
+ "0c0fd195": {
+  "qid": "l0061",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 795811
+ },
+ "dc713d96": {
+  "qid": "l0061",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 795811
+ },
+ "1c11f735": {
+  "qid": "l0061_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 795811
+ },
+ "27209bdf": {
+  "qid": "l0061_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 795811
+ },
+ "a0a04dc4": {
+  "qid": "l0061_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 795811
+ },
+ "28f49481": {
+  "qid": "l0061_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 795811
+ },
+ "cac5b68c": {
+  "qid": "l0063",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 244736
+ },
+ "ae340454": {
+  "qid": "l0063",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 244736
+ },
+ "6c12ace8": {
+  "qid": "l0063_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 244736
+ },
+ "98ae4334": {
+  "qid": "l0063_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 244736
+ },
+ "10435a10": {
+  "qid": "l0063_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 244736
+ },
+ "62801c45": {
+  "qid": "l0063_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 244736
+ },
+ "61b1cd22": {
+  "qid": "l0063_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 244736
+ },
+ "988c24c9": {
+  "qid": "l0067",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 128027
+ },
+ "ff01cf99": {
+  "qid": "l0067",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 128027
+ },
+ "77d21e02": {
+  "qid": "l0067_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 128027
+ },
+ "877409a9": {
+  "qid": "l0067_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 128027
+ },
+ "405cacec": {
+  "qid": "l0067_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 128027
+ },
+ "f89897b9": {
+  "qid": "l0068",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 937351
+ },
+ "8da0365b": {
+  "qid": "l0068",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 937351
+ },
+ "dc5c0eed": {
+  "qid": "l0068_fp",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 937351
+ },
+ "f143262f": {
+  "qid": "l0068_fp",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "false_premise",
+  "story_id": 937351
+ },
+ "02f06b90": {
+  "qid": "l0068_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 937351
+ },
+ "ae270da7": {
+  "qid": "l0068_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 937351
+ },
+ "b88139b9": {
+  "qid": "l0068_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 937351
+ },
+ "1d53434b": {
+  "qid": "l0069",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 83346
+ },
+ "ae849217": {
+  "qid": "l0069_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 83346
+ },
+ "e2817efd": {
+  "qid": "l0069_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 83346
+ },
+ "8976e334": {
+  "qid": "l0069_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 83346
+ },
+ "c0398710": {
+  "qid": "l0069_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 83346
+ },
+ "444ea7c8": {
+  "qid": "l0071_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 205790
+ },
+ "c4c2e2e3": {
+  "qid": "l0072",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 884823
+ },
+ "a4161293": {
+  "qid": "l0072",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 884823
+ },
+ "5715bd6f": {
+  "qid": "l0072_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 884823
+ },
+ "1c8eaee9": {
+  "qid": "l0072_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 884823
+ },
+ "4b22d308": {
+  "qid": "l0072_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 884823
+ },
+ "6f4cc69a": {
+  "qid": "l0072_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 884823
+ },
+ "287d06ca": {
+  "qid": "l0073",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 288458
+ },
+ "74273ca3": {
+  "qid": "l0073",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 288458
+ },
+ "00d4af59": {
+  "qid": "l0073_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 288458
+ },
+ "f42d47cc": {
+  "qid": "l0073_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 288458
+ },
+ "b8db0672": {
+  "qid": "l0073_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 288458
+ },
+ "e037e5ed": {
+  "qid": "l0074",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 694667
+ },
+ "b83cfe0b": {
+  "qid": "l0074",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 694667
+ },
+ "436d76e2": {
+  "qid": "l0074_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 694667
+ },
+ "f8cda88b": {
+  "qid": "l0074_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 694667
+ },
+ "8026695f": {
+  "qid": "l0074_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 694667
+ },
+ "c30ff46e": {
+  "qid": "l0074_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 694667
+ },
+ "2dbc2134": {
+  "qid": "l0074_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 694667
+ },
+ "81f76d1c": {
+  "qid": "l0077_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 287146
+ },
+ "e9a1fa6f": {
+  "qid": "l0078",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 922469
+ },
+ "1b3dbd5c": {
+  "qid": "l0078",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 922469
+ },
+ "deda4e16": {
+  "qid": "l0078_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 922469
+ },
+ "a013ac6e": {
+  "qid": "l0078_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 922469
+ },
+ "4c66e0a8": {
+  "qid": "l0078_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 922469
+ },
+ "d777a477": {
+  "qid": "l0078_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 922469
+ },
+ "a39231a7": {
+  "qid": "l0079",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 143087
+ },
+ "81f631d4": {
+  "qid": "l0079",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 143087
+ },
+ "9be578c7": {
+  "qid": "l0079_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 143087
+ },
+ "32ebd689": {
+  "qid": "l0079_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 143087
+ },
+ "2720797d": {
+  "qid": "l0079_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 143087
+ },
+ "5fb8d16c": {
+  "qid": "l0079_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 143087
+ },
+ "c333e861": {
+  "qid": "l0080_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 103830
+ },
+ "295b4715": {
+  "qid": "l0082",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 624543
+ },
+ "8a14be62": {
+  "qid": "l0082",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 624543
+ },
+ "f4188f3f": {
+  "qid": "l0082_fp",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 624543
+ },
+ "c754108f": {
+  "qid": "l0082_fp",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "false_premise",
+  "story_id": 624543
+ },
+ "ec24a3c5": {
+  "qid": "l0082_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 624543
+ },
+ "87c5421e": {
+  "qid": "l0082_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 624543
+ },
+ "eb2263dd": {
+  "qid": "l0082_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 624543
+ },
+ "00257ad1": {
+  "qid": "l0084",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 426983
+ },
+ "99546eb4": {
+  "qid": "l0084",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 426983
+ },
+ "52fbe43b": {
+  "qid": "l0084_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 426983
+ },
+ "7d154385": {
+  "qid": "l0084_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 426983
+ },
+ "04fc6d82": {
+  "qid": "l0084_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 426983
+ },
+ "1ca35cfb": {
+  "qid": "l0085",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 742423
+ },
+ "edd96831": {
+  "qid": "l0085_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 742423
+ },
+ "5cec4eb5": {
+  "qid": "l0085_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 742423
+ },
+ "e0f3eab0": {
+  "qid": "l0085_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 742423
+ },
+ "fc3e058b": {
+  "qid": "l0085_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 742423
+ },
+ "d4e80839": {
+  "qid": "l0085_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 742423
+ },
+ "ce88cb2d": {
+  "qid": "l0086",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 597794
+ },
+ "4eb93eff": {
+  "qid": "l0086_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 597794
+ },
+ "3d4cbf37": {
+  "qid": "l0086_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 597794
+ },
+ "0ed42f1a": {
+  "qid": "l0086_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 597794
+ },
+ "3da9c2a9": {
+  "qid": "l0086_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 597794
+ },
+ "e0c53cb8": {
+  "qid": "l0087",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 734213
+ },
+ "913e4de2": {
+  "qid": "l0087",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 734213
+ },
+ "f26b4776": {
+  "qid": "l0087_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 734213
+ },
+ "14296c07": {
+  "qid": "l0087_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 734213
+ },
+ "15ed6269": {
+  "qid": "l0087_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 734213
+ },
+ "bb5e4bcf": {
+  "qid": "l0087_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 734213
+ },
+ "7c69dee1": {
+  "qid": "l0087_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 734213
+ },
+ "d0e6e660": {
+  "qid": "l0088",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 16661
+ },
+ "11b7e948": {
+  "qid": "l0088_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 16661
+ },
+ "fa5d3100": {
+  "qid": "l0088_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 16661
+ },
+ "c2b6d2c5": {
+  "qid": "l0088_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 16661
+ },
+ "885f6e66": {
+  "qid": "l0091",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 108984
+ },
+ "c40db9b4": {
+  "qid": "l0091",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 108984
+ },
+ "2031d750": {
+  "qid": "l0091_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 108984
+ },
+ "20de435d": {
+  "qid": "l0091_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 108984
+ },
+ "a8e56e0c": {
+  "qid": "l0091_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 108984
+ },
+ "79ac1b1e": {
+  "qid": "l0091_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 108984
+ },
+ "f264accc": {
+  "qid": "l0091_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 108984
+ },
+ "8cbfedb0": {
+  "qid": "l0093",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 828690
+ },
+ "2a45c2ab": {
+  "qid": "l0093",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 828690
+ },
+ "43dac043": {
+  "qid": "l0093_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 828690
+ },
+ "8715a103": {
+  "qid": "l0093_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 828690
+ },
+ "df57c59a": {
+  "qid": "l0093_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 828690
+ },
+ "9b49bd26": {
+  "qid": "l0093_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 828690
+ },
+ "6c52c49f": {
+  "qid": "l0094",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 206892
+ },
+ "f6e07cc0": {
+  "qid": "l0094",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 206892
+ },
+ "36386821": {
+  "qid": "l0094_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 206892
+ },
+ "edcd465e": {
+  "qid": "l0094_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 206892
+ },
+ "8a0f4efb": {
+  "qid": "l0094_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 206892
+ },
+ "c1590f53": {
+  "qid": "l0094_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 206892
+ },
+ "badcc32a": {
+  "qid": "l0094_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 206892
+ },
+ "b09b2a5c": {
+  "qid": "l0095",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 248645
+ },
+ "337ea2df": {
+  "qid": "l0095_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 248645
+ },
+ "b683d2e6": {
+  "qid": "l0095_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 248645
+ },
+ "4fcca39a": {
+  "qid": "l0095_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 248645
+ },
+ "66245bfa": {
+  "qid": "l0095_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 248645
+ },
+ "fec21bbe": {
+  "qid": "l0096",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 928579
+ },
+ "abf3ad39": {
+  "qid": "l0096",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 928579
+ },
+ "a65e688e": {
+  "qid": "l0096_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 928579
+ },
+ "5f987c71": {
+  "qid": "l0096_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 928579
+ },
+ "702753a1": {
+  "qid": "l0096_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 928579
+ },
+ "e64d1bcb": {
+  "qid": "l0096_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 928579
+ },
+ "847fd9b4": {
+  "qid": "l0097",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 620150
+ },
+ "7394988f": {
+  "qid": "l0097",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 620150
+ },
+ "1efa2197": {
+  "qid": "l0097_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 620150
+ },
+ "3f76be1d": {
+  "qid": "l0097_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 620150
+ },
+ "3985c3cf": {
+  "qid": "l0097_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 620150
+ },
+ "1064005c": {
+  "qid": "l0097_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 620150
+ },
+ "568cc69b": {
+  "qid": "l0097_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 620150
+ },
+ "05628059": {
+  "qid": "l0099",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 241613
+ },
+ "969b6662": {
+  "qid": "l0099",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 241613
+ },
+ "8dcdcd03": {
+  "qid": "l0099_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 241613
+ },
+ "3ae8cc93": {
+  "qid": "l0099_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 241613
+ },
+ "96a402f2": {
+  "qid": "l0099_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 241613
+ },
+ "38602ab6": {
+  "qid": "l0099_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 241613
+ },
+ "01d74256": {
+  "qid": "l0099_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 241613
+ },
+ "122c9a56": {
+  "qid": "l0100",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 277541
+ },
+ "b535106e": {
+  "qid": "l0100",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 277541
+ },
+ "a18ff6b6": {
+  "qid": "l0100_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 277541
+ },
+ "0f1259e0": {
+  "qid": "l0100_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 277541
+ },
+ "3a9bedd4": {
+  "qid": "l0100_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 277541
+ },
+ "114125c6": {
+  "qid": "l0102_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 785082
+ },
+ "e7c99b26": {
+  "qid": "l0105",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 71620
+ },
+ "080aadfb": {
+  "qid": "l0105",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 71620
+ },
+ "dc1110c1": {
+  "qid": "l0105_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 71620
+ },
+ "5496f63c": {
+  "qid": "l0105_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 71620
+ },
+ "1223b513": {
+  "qid": "l0105_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 71620
+ },
+ "839fbc50": {
+  "qid": "l0105_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 71620
+ },
+ "3ceddf2d": {
+  "qid": "l0106",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 587007
+ },
+ "474a493b": {
+  "qid": "l0106",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 587007
+ },
+ "ab4220a7": {
+  "qid": "l0106_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 587007
+ },
+ "7c441fe7": {
+  "qid": "l0106_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 587007
+ },
+ "36d8393a": {
+  "qid": "l0106_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 587007
+ },
+ "8a0b3c33": {
+  "qid": "l0106_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 587007
+ },
+ "21df306f": {
+  "qid": "l0107",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 779277
+ },
+ "b92da22b": {
+  "qid": "l0107_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 779277
+ },
+ "ef7ddc76": {
+  "qid": "l0107_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 779277
+ },
+ "e1e3db63": {
+  "qid": "l0107_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 779277
+ },
+ "922fe15a": {
+  "qid": "l0108_fp",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 234960
+ },
+ "93829b43": {
+  "qid": "l0108_fp",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "false_premise",
+  "story_id": 234960
+ },
+ "7900f7f9": {
+  "qid": "l0110",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 533459
+ },
+ "3e351128": {
+  "qid": "l0110_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 533459
+ },
+ "c8dcd19f": {
+  "qid": "l0110_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 533459
+ },
+ "7914c120": {
+  "qid": "l0110_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 533459
+ },
+ "ceb81f9d": {
+  "qid": "l0110_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 533459
+ },
+ "683514f2": {
+  "qid": "l0111",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 897742
+ },
+ "30beb45f": {
+  "qid": "l0111",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 897742
+ },
+ "1825bc54": {
+  "qid": "l0111_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 897742
+ },
+ "18d0752b": {
+  "qid": "l0111_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 897742
+ },
+ "a8b317fa": {
+  "qid": "l0111_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 897742
+ },
+ "6e595ed3": {
+  "qid": "l0111_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 897742
+ },
+ "5ab33edf": {
+  "qid": "l0112",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 157222
+ },
+ "6c6fa611": {
+  "qid": "l0112",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 157222
+ },
+ "693dffbc": {
+  "qid": "l0112_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 157222
+ },
+ "778eedb3": {
+  "qid": "l0112_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 157222
+ },
+ "dd2467ac": {
+  "qid": "l0112_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 157222
+ },
+ "baa4b71a": {
+  "qid": "l0112_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 157222
+ },
+ "0dde29a6": {
+  "qid": "l0113",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 33617
+ },
+ "ac619e63": {
+  "qid": "l0113",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 33617
+ },
+ "a748dbcf": {
+  "qid": "l0113_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 33617
+ },
+ "fbf24050": {
+  "qid": "l0113_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 33617
+ },
+ "a56c0941": {
+  "qid": "l0113_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 33617
+ },
+ "1931e9ee": {
+  "qid": "l0113_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 33617
+ },
+ "0f844fef": {
+  "qid": "l0114_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 494042
+ },
+ "6712303a": {
+  "qid": "l0115",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 743319
+ },
+ "ba6c34ab": {
+  "qid": "l0115",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 743319
+ },
+ "56dc8907": {
+  "qid": "l0115_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 743319
+ },
+ "ccf3a171": {
+  "qid": "l0115_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 743319
+ },
+ "dc96925e": {
+  "qid": "l0115_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 743319
+ },
+ "1bf90e27": {
+  "qid": "l0115_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 743319
+ },
+ "3fa7f104": {
+  "qid": "l0116",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 113867
+ },
+ "310c0c00": {
+  "qid": "l0116",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 113867
+ },
+ "30b187ef": {
+  "qid": "l0116_fp",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "false_premise",
+  "story_id": 113867
+ },
+ "894a05e4": {
+  "qid": "l0116_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 113867
+ },
+ "72d8567d": {
+  "qid": "l0116_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 113867
+ },
+ "23e2fcb4": {
+  "qid": "l0116_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 113867
+ },
+ "6c006f61": {
+  "qid": "l0116_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 113867
+ },
+ "2ef91276": {
+  "qid": "l0120",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 715624
+ },
+ "474ebc19": {
+  "qid": "l0120",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 715624
+ },
+ "766ecb15": {
+  "qid": "l0120_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 715624
+ },
+ "3ff350bf": {
+  "qid": "l0120_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 715624
+ },
+ "dfde4fbf": {
+  "qid": "l0120_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 715624
+ },
+ "ec5b227c": {
+  "qid": "l0120_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 715624
+ },
+ "134c6c92": {
+  "qid": "l0122",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 377725
+ },
+ "71710434": {
+  "qid": "l0122",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 377725
+ },
+ "ceda8bbb": {
+  "qid": "l0122_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 377725
+ },
+ "dc815fe7": {
+  "qid": "l0122_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 377725
+ },
+ "db20a56e": {
+  "qid": "l0123",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 795811
+ },
+ "8ce21ea3": {
+  "qid": "l0123",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 795811
+ },
+ "19108be5": {
+  "qid": "l0123_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 795811
+ },
+ "0cf35b58": {
+  "qid": "l0123_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 795811
+ },
+ "a6f2f7b8": {
+  "qid": "l0123_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 795811
+ },
+ "ffd0f9d5": {
+  "qid": "l0123_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 795811
+ },
+ "8a63f881": {
+  "qid": "l0124",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 496954
+ },
+ "d605e770": {
+  "qid": "l0124",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 496954
+ },
+ "03c72ba8": {
+  "qid": "l0124_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 496954
+ },
+ "f8102383": {
+  "qid": "l0124_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 496954
+ },
+ "17e011b7": {
+  "qid": "l0124_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 496954
+ },
+ "ed2662e9": {
+  "qid": "l0124_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 496954
+ },
+ "c0e9ab30": {
+  "qid": "l0125",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 541891
+ },
+ "d9441fa5": {
+  "qid": "l0125",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 541891
+ },
+ "3c835dc0": {
+  "qid": "l0125_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 541891
+ },
+ "2a935d62": {
+  "qid": "l0125_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 541891
+ },
+ "680ac07a": {
+  "qid": "l0125_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 541891
+ },
+ "7c52fa17": {
+  "qid": "l0125_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 541891
+ },
+ "7b3a4e3e": {
+  "qid": "l0126",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 996094
+ },
+ "36b82481": {
+  "qid": "l0126",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 996094
+ },
+ "dd59ba71": {
+  "qid": "l0126_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 996094
+ },
+ "66aa9385": {
+  "qid": "l0126_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 996094
+ },
+ "e7067ef4": {
+  "qid": "l0126_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 996094
+ },
+ "0f02bad0": {
+  "qid": "l0126_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 996094
+ },
+ "2a25a888": {
+  "qid": "l0128",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 248645
+ },
+ "610461e3": {
+  "qid": "l0128_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 248645
+ },
+ "008d4127": {
+  "qid": "l0128_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 248645
+ },
+ "fc3d3348": {
+  "qid": "l0128_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 248645
+ },
+ "63f2ae24": {
+  "qid": "l0128_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 248645
+ },
+ "43e458fc": {
+  "qid": "l0135",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 258279
+ },
+ "ed3049cf": {
+  "qid": "l0135",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 258279
+ },
+ "c8b8d9c6": {
+  "qid": "l0135_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 258279
+ },
+ "c8fe3ccd": {
+  "qid": "l0135_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 258279
+ },
+ "747b6dba": {
+  "qid": "l0135_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 258279
+ },
+ "490617f2": {
+  "qid": "l0135_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 258279
+ },
+ "6c4a37ea": {
+  "qid": "l0136",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 242904
+ },
+ "b253d218": {
+  "qid": "l0136_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 242904
+ },
+ "f512c4c3": {
+  "qid": "l0136_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 242904
+ },
+ "bb026576": {
+  "qid": "l0136_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 242904
+ },
+ "fed4057d": {
+  "qid": "l0138",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 888318
+ },
+ "c88a618e": {
+  "qid": "l0138_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 888318
+ },
+ "8e46d534": {
+  "qid": "l0138_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 888318
+ },
+ "a97065e1": {
+  "qid": "l0138_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 888318
+ },
+ "b7e99aca": {
+  "qid": "l0138_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 888318
+ },
+ "7c967f79": {
+  "qid": "l0142",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 203912
+ },
+ "27a0c3d7": {
+  "qid": "l0142",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 203912
+ },
+ "309d258c": {
+  "qid": "l0142_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 203912
+ },
+ "4bf50b52": {
+  "qid": "l0142_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 203912
+ },
+ "37bb3eec": {
+  "qid": "l0142_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 203912
+ },
+ "f7fd5646": {
+  "qid": "l0143",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 887419
+ },
+ "0ef8c2d6": {
+  "qid": "l0143_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 887419
+ },
+ "944528c0": {
+  "qid": "l0143_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 887419
+ },
+ "bc594585": {
+  "qid": "l0143_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 887419
+ },
+ "8acd4e10": {
+  "qid": "l0145",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 165514
+ },
+ "0f9aea4b": {
+  "qid": "l0145",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 165514
+ },
+ "bf7b539b": {
+  "qid": "l0145_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 165514
+ },
+ "504867ba": {
+  "qid": "l0145_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 165514
+ },
+ "0ea2622b": {
+  "qid": "l0145_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 165514
+ },
+ "0cd620c2": {
+  "qid": "l0145_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 165514
+ },
+ "958ca9ba": {
+  "qid": "l0147",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 192020
+ },
+ "7a0ecfea": {
+  "qid": "l0147",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 192020
+ },
+ "80bacd64": {
+  "qid": "l0147_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 192020
+ },
+ "eb5cf467": {
+  "qid": "l0147_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 192020
+ },
+ "da4bd9ca": {
+  "qid": "l0147_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 192020
+ },
+ "87f7e1fb": {
+  "qid": "l0147_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 192020
+ },
+ "284d82e5": {
+  "qid": "l0150",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 204942
+ },
+ "0e8fa8e0": {
+  "qid": "l0150",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 204942
+ },
+ "f5f59b22": {
+  "qid": "l0150_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 204942
+ },
+ "82010c62": {
+  "qid": "l0150_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 204942
+ },
+ "14822f53": {
+  "qid": "l0150_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 204942
+ },
+ "d9f195d0": {
+  "qid": "l0150_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 204942
+ },
+ "2f923996": {
+  "qid": "l0151",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 706943
+ },
+ "118a9d29": {
+  "qid": "l0151_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 706943
+ },
+ "98543881": {
+  "qid": "l0151_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 706943
+ },
+ "1165e210": {
+  "qid": "l0151_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 706943
+ },
+ "acdabacc": {
+  "qid": "l0154",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 540592
+ },
+ "dca02eec": {
+  "qid": "l0154_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 540592
+ },
+ "3c365296": {
+  "qid": "l0154_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 540592
+ },
+ "675dd5af": {
+  "qid": "l0154_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 540592
+ },
+ "1eb0e38a": {
+  "qid": "l0155",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 468521
+ },
+ "f10c718b": {
+  "qid": "l0155",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 468521
+ },
+ "e3e9de99": {
+  "qid": "l0155_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 468521
+ },
+ "91d63f78": {
+  "qid": "l0155_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 468521
+ },
+ "3f07f814": {
+  "qid": "l0155_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 468521
+ },
+ "94340a03": {
+  "qid": "l0155_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 468521
+ },
+ "98326856": {
+  "qid": "l0157",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 600705
+ },
+ "0a2c827e": {
+  "qid": "l0157_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 600705
+ },
+ "9e8fc965": {
+  "qid": "l0157_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 600705
+ },
+ "14fcdd54": {
+  "qid": "l0157_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 600705
+ },
+ "6b5252e3": {
+  "qid": "l0157_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 600705
+ },
+ "a8499b92": {
+  "qid": "l0158",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 14444
+ },
+ "956b8c0c": {
+  "qid": "l0158",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 14444
+ },
+ "90b2b633": {
+  "qid": "l0158_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 14444
+ },
+ "85d51695": {
+  "qid": "l0158_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 14444
+ },
+ "50fd9d3f": {
+  "qid": "l0158_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 14444
+ },
+ "ef48e8d5": {
+  "qid": "l0158_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 14444
+ },
+ "42c18a62": {
+  "qid": "l0159",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 573812
+ },
+ "344a54b8": {
+  "qid": "l0159_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 573812
+ },
+ "ab73295b": {
+  "qid": "l0159_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 573812
+ },
+ "b758588d": {
+  "qid": "l0159_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 573812
+ },
+ "506e5a9a": {
+  "qid": "l0159_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 573812
+ },
+ "3d1a85dd": {
+  "qid": "l0160",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 717785
+ },
+ "43ff5011": {
+  "qid": "l0160",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 717785
+ },
+ "655238a6": {
+  "qid": "l0160_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 717785
+ },
+ "21813d25": {
+  "qid": "l0160_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 717785
+ },
+ "abf3e3fc": {
+  "qid": "l0160_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 717785
+ },
+ "a53f8a28": {
+  "qid": "l0160_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 717785
+ },
+ "4ccc9bc2": {
+  "qid": "l0164",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 636210
+ },
+ "750cab75": {
+  "qid": "l0164",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 636210
+ },
+ "50f0fd0a": {
+  "qid": "l0164_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 636210
+ },
+ "edd4253b": {
+  "qid": "l0164_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 636210
+ },
+ "c07a30f2": {
+  "qid": "l0164_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 636210
+ },
+ "ef8c485b": {
+  "qid": "l0164_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 636210
+ },
+ "12922f83": {
+  "qid": "l0166",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 967209
+ },
+ "02627f73": {
+  "qid": "l0166_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 967209
+ },
+ "75523327": {
+  "qid": "l0166_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 967209
+ },
+ "9f044aed": {
+  "qid": "l0166_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 967209
+ },
+ "ff9ab5c2": {
+  "qid": "l0166_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 967209
+ },
+ "902059e4": {
+  "qid": "l0169",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 71620
+ },
+ "ff002d4d": {
+  "qid": "l0169",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 71620
+ },
+ "19985f15": {
+  "qid": "l0169_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 71620
+ },
+ "12c136e0": {
+  "qid": "l0169_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 71620
+ },
+ "89a2688b": {
+  "qid": "l0169_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 71620
+ },
+ "369147eb": {
+  "qid": "l0169_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 71620
+ },
+ "8181a8cc": {
+  "qid": "l0170",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 959774
+ },
+ "43e42caf": {
+  "qid": "l0170",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 959774
+ },
+ "21e8ac68": {
+  "qid": "l0170_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 959774
+ },
+ "eeea163e": {
+  "qid": "l0170_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 959774
+ },
+ "5958a499": {
+  "qid": "l0170_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 959774
+ },
+ "e1805081": {
+  "qid": "l0170_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 959774
+ },
+ "119c4ea3": {
+  "qid": "l0171",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 687997
+ },
+ "e117dac3": {
+  "qid": "l0171",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 687997
+ },
+ "3e896c64": {
+  "qid": "l0171_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 687997
+ },
+ "5e9953d2": {
+  "qid": "l0171_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 687997
+ },
+ "48f4ef12": {
+  "qid": "l0171_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 687997
+ },
+ "286218b8": {
+  "qid": "l0172",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 101023
+ },
+ "702cdd20": {
+  "qid": "l0172_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 101023
+ },
+ "d5704f32": {
+  "qid": "l0172_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 101023
+ },
+ "8b10550c": {
+  "qid": "l0172_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 101023
+ },
+ "b41b3143": {
+  "qid": "l0172_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 101023
+ },
+ "4d71c366": {
+  "qid": "l0173",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 776721
+ },
+ "9c96e9ec": {
+  "qid": "l0173",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 776721
+ },
+ "fbddcf7c": {
+  "qid": "l0173_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 776721
+ },
+ "fcbb4e59": {
+  "qid": "l0173_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 776721
+ },
+ "ce9e1a11": {
+  "qid": "l0173_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 776721
+ },
+ "a76afde6": {
+  "qid": "l0173_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 776721
+ },
+ "8768a84f": {
+  "qid": "l0174",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 487585
+ },
+ "0200b1f0": {
+  "qid": "l0174_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 487585
+ },
+ "aaf91531": {
+  "qid": "l0174_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 487585
+ },
+ "d12dbc9a": {
+  "qid": "l0174_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 487585
+ },
+ "8dfa6a56": {
+  "qid": "l0174_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 487585
+ },
+ "4ca415ea": {
+  "qid": "l0175",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 53855
+ },
+ "ee87905e": {
+  "qid": "l0175",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 53855
+ },
+ "a9d3d7c7": {
+  "qid": "l0175_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 53855
+ },
+ "1a84a51a": {
+  "qid": "l0175_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 53855
+ },
+ "f05db76e": {
+  "qid": "l0175_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 53855
+ },
+ "e0ccedc5": {
+  "qid": "l0175_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 53855
+ },
+ "2260e70f": {
+  "qid": "l0176",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 259256
+ },
+ "43b409ef": {
+  "qid": "l0176",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 259256
+ },
+ "1d8cbbac": {
+  "qid": "l0176_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 259256
+ },
+ "e3c43657": {
+  "qid": "l0176_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 259256
+ },
+ "1b66b5a9": {
+  "qid": "l0176_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 259256
+ },
+ "be0f051b": {
+  "qid": "l0176_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 259256
+ },
+ "8da01097": {
+  "qid": "l0177",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 761668
+ },
+ "27cb6f2a": {
+  "qid": "l0177_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 761668
+ },
+ "45b89cd9": {
+  "qid": "l0177_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 761668
+ },
+ "48212ddb": {
+  "qid": "l0177_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 761668
+ },
+ "9ad620ab": {
+  "qid": "l0177_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 761668
+ },
+ "35ebd32d": {
+  "qid": "l0179",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 561898
+ },
+ "b7b56ea7": {
+  "qid": "l0179",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 561898
+ },
+ "57c700aa": {
+  "qid": "l0179_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 561898
+ },
+ "341ef40b": {
+  "qid": "l0179_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 561898
+ },
+ "afffcfd2": {
+  "qid": "l0179_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 561898
+ },
+ "a25d6b29": {
+  "qid": "l0180",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 778330
+ },
+ "da587e8a": {
+  "qid": "l0180_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 778330
+ },
+ "439472e6": {
+  "qid": "l0180_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 778330
+ },
+ "81627cf1": {
+  "qid": "l0180_rw",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 778330
+ },
+ "7d106c60": {
+  "qid": "l0181",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 375518
+ },
+ "40497b71": {
+  "qid": "l0181_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 375518
+ },
+ "e7c421c7": {
+  "qid": "l0181_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 375518
+ },
+ "e87d1c78": {
+  "qid": "l0181_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 375518
+ },
+ "d89a40c0": {
+  "qid": "l0181_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 375518
+ },
+ "0d01280f": {
+  "qid": "l0184",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 721709
+ },
+ "17a0df49": {
+  "qid": "l0184_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 721709
+ },
+ "a2607723": {
+  "qid": "l0184_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 721709
+ },
+ "6c6f7633": {
+  "qid": "l0184_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 721709
+ },
+ "d450281c": {
+  "qid": "l0184_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 721709
+ },
+ "46d483f3": {
+  "qid": "l0185",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 308378
+ },
+ "0b49452d": {
+  "qid": "l0185",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 308378
+ },
+ "00e85ece": {
+  "qid": "l0185_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 308378
+ },
+ "5563f616": {
+  "qid": "l0185_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 308378
+ },
+ "c56811cd": {
+  "qid": "l0185_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 308378
+ },
+ "217d65a0": {
+  "qid": "l0185_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 308378
+ },
+ "a319dcb4": {
+  "qid": "l0186",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 327205
+ },
+ "fad409e2": {
+  "qid": "l0186",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 327205
+ },
+ "430f801d": {
+  "qid": "l0186_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 327205
+ },
+ "295d6fbf": {
+  "qid": "l0186_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 327205
+ },
+ "bdc14f1f": {
+  "qid": "l0186_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 327205
+ },
+ "711c21c9": {
+  "qid": "l0186_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 327205
+ },
+ "8d3aed99": {
+  "qid": "l0187",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 201154
+ },
+ "b4a69f3c": {
+  "qid": "l0187",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 201154
+ },
+ "6d7ce3c9": {
+  "qid": "l0187_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 201154
+ },
+ "8f9797b0": {
+  "qid": "l0187_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 201154
+ },
+ "0279b6a6": {
+  "qid": "l0187_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 201154
+ },
+ "1ca3c448": {
+  "qid": "l0187_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 201154
+ },
+ "13432e61": {
+  "qid": "l0188",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 809206
+ },
+ "f1eedba3": {
+  "qid": "l0188",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 809206
+ },
+ "e21342b0": {
+  "qid": "l0188_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 809206
+ },
+ "b0e6a969": {
+  "qid": "l0188_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 809206
+ },
+ "e767dcea": {
+  "qid": "l0188_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 809206
+ },
+ "26286bfb": {
+  "qid": "l0188_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 809206
+ },
+ "8babce3b": {
+  "qid": "l0189",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 367786
+ },
+ "093923de": {
+  "qid": "l0189_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 367786
+ },
+ "d5a804eb": {
+  "qid": "l0189_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 367786
+ },
+ "5e84f058": {
+  "qid": "l0189_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 367786
+ },
+ "951f58d0": {
+  "qid": "l0189_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 367786
+ },
+ "8d7248e2": {
+  "qid": "l0190",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "original",
+  "story_id": 862766
+ },
+ "25e97977": {
+  "qid": "l0190",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 862766
+ },
+ "6e068097": {
+  "qid": "l0190_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 862766
+ },
+ "20a04502": {
+  "qid": "l0190_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 862766
+ },
+ "0ab54bde": {
+  "qid": "l0190_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 862766
+ },
+ "4eea04e7": {
+  "qid": "l0190_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 862766
+ },
+ "5d59cd2a": {
+  "qid": "l0197",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 977256
+ },
+ "e623a689": {
+  "qid": "l0197_nn",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 977256
+ },
+ "eededb07": {
+  "qid": "l0197_nn",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "no_name",
+  "story_id": 977256
+ },
+ "cbceabde": {
+  "qid": "l0197_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 977256
+ },
+ "f8e1daa7": {
+  "qid": "l0197_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 977256
+ },
+ "dc570131": {
+  "qid": "l0198",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "original",
+  "story_id": 150651
+ },
+ "0a368ce7": {
+  "qid": "l0198_nn",
+  "systems": [
+   "bge-reranker-base",
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "no_name",
+  "story_id": 150651
+ },
+ "e61fecc0": {
+  "qid": "l0198_rw",
+  "systems": [
+   "bge-reranker-base"
+  ],
+  "type": "reworded",
+  "story_id": 150651
+ },
+ "5b9962c6": {
+  "qid": "l0198_rw",
+  "systems": [
+   "gte-reranker-modernbert-base"
+  ],
+  "type": "reworded",
+  "story_id": 150651
+ }
+}

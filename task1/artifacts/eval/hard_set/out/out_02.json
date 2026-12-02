@@ -1,0 +1,102 @@
+[
+ {
+  "item": "l0023",
+  "reworded": "In what way did Dr. Zephyr, along with the squad, achieve the earliest big success against the alien conquerors?",
+  "reworded_name": "Dr. Zephyr",
+  "no_name": "In the space epic where a pilot commands a squad that includes a scientist, a marksman and an alien telepath, how did they score their opening triumph against the conquering species?",
+  "false_premise": "How did Aria survive the explosion that wiped out the enemy homeworld and later rejoin her comrades?",
+  "false_premise_name": "Aria",
+  "why_false": "Aria sacrifices herself to detonate the Xyloxian Omega, destroying the weapon and the Xyloxian homeworld, so she does not survive and is not among the surviving team members who are hailed as heroes.",
+  "note": ""
+ },
+ {
+  "item": "l0025",
+  "reworded": "How did the feud between the households grow uglier once Lucy and the other youngsters felt driven to eclipse each other?",
+  "reworded_name": "Lucy",
+  "no_name": "In the suburban story about an architect's family and a business owner's family living opposite each other, how did the grown-ups' grudge get uglier once their skilled kids were dragged into the contest?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0026",
+  "reworded": "What made the eerie goings-on around the deserted hamlet die down while Arthur was on the case?",
+  "reworded_name": "Arthur",
+  "no_name": "In the occult sleuth's third case, located in a secluded mountain hamlet whose inhabitants vanished overnight decades earlier, what brought the eerie goings-on to an end?",
+  "false_premise": "Why did Arthur accept the generous payment offered by the woman who inherited the mansion, once he had rid it of its ghosts?",
+  "false_premise_name": "Arthur",
+  "why_false": "Arthur refuses the money Elizabeth offers him, saying his true reward is the satisfaction of helping the spirits find peace and letting the family live in harmony again.",
+  "note": "The gold paragraph is repeated word for word in paragraphs 39 to 57 (the story loops and then breaks off mid-sentence in paragraph 58), so any of those paragraphs answers the questions equally."
+ },
+ {
+  "item": "l0027",
+  "reworded": "Why did Emily become so convinced she was called to a vital mission while among the ghostly souls in the other realm?",
+  "reworded_name": "Emily",
+  "no_name": "Why did the red-haired visitor, who bought an antique volume from a curio dealer and was pulled into a ghost-filled realm late one night, come to believe she was meant for a higher calling?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": "The gold paragraph (23) is repeated word for word as paragraph 27 (the story loops), so paragraph 27 answers the questions equally."
+ },
+ {
+  "item": "l0028",
+  "reworded": "For what reason did Jack and the others consider resistance unavoidable as hostile troops advanced on their hideout?",
+  "reworded_name": "Jack",
+  "no_name": "Why did the leader and companions of a band of jokers living in a derelict cinema feel compelled to resist the soldiers of a former general advancing on them?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0029",
+  "reworded": "What task awaits Lila and her sweetheart if they want to reclaim their autonomy while still shielding the royal domain from upcoming perils?",
+  "reworded_name": "Lila",
+  "no_name": "After a village herbalist turned royal potion-maker and her warrior sweetheart beat a wicked sorcerer, what challenge remains if they want to be independent again while still guarding the monarchy?",
+  "false_premise": "Why did Ethan die of his battle wounds despite the herbalist's potions?",
+  "false_premise_name": "Ethan",
+  "why_false": "Ethan is gravely wounded but survives: Lila's spell leaves their lives magically linked, and both are alive at the end.",
+  "note": ""
+ },
+ {
+  "item": "l0031",
+  "reworded": "Who was the wicked wizard that Lily faced in her debut fight, as he schemed to exploit her pendant for sinister ends?",
+  "reworded_name": "Lily",
+  "no_name": "Who was the wicked wizard that the young heroine, who got a jeweled pendant from her artist mother at age eight, faced in her debut fight?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0032",
+  "reworded": "What spurs the researchers employed by Mr. Grigoriev to hurry toward finishing their competing invention?",
+  "reworded_name": "Mr. Grigoriev",
+  "no_name": "As a gifted scientist's group toils covertly in a laboratory beneath the city's metro tunnels, what motivates the rival energy tycoon's engineers as they hurry to build their own copy of her breakthrough?",
+  "false_premise": "Why did Dr. Alvarez accept the energy tycoon's funding and tie her research exclusively to his firm?",
+  "false_premise_name": "Dr. Alvarez",
+  "why_false": "Dr. Alvarez declines Mr. Grigoriev's offer to fund her work in exchange for exclusivity, because she believes her research should be accessible to all.",
+  "note": ""
+ },
+ {
+  "item": "l0033",
+  "reworded": "Which secretive syndicate did Victor and his partner learn was scheming to seize the startup's artificial intelligence?",
+  "reworded_name": "Victor",
+  "no_name": "After the cyber-defense expert at a young artificial-intelligence company teamed up with a mysterious former operative to track down an informant, which clandestine group did they learn wanted to seize the firm's creation?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0034",
+  "reworded": "What did Jonas notice about the outlaw's skills during their shootout that told him he was up against a serious threat?",
+  "reworded_name": "Jonas",
+  "no_name": "In a cavern lit by glowing crystals on an unmapped planet, what did the lone space gunslinger notice in the notorious outlaw leader's combat style that showed him he was facing a deadly foe?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ }
+]

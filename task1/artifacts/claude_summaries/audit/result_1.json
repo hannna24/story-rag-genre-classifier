@@ -1,0 +1,58 @@
+[
+ {
+  "story_id": 223823,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 229314,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 241635,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 254530,
+  "verdict": "faithful",
+  "issues": [
+   "\"Years\" of routine is slightly more specific than \"time passed\" (negligible)"
+  ]
+ },
+ {
+  "story_id": 293725,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 450366,
+  "verdict": "minor_issue",
+  "issues": [
+   "Says Jack sacrifices himself, then returns to city life without noting the contradiction (source says he realizes he must sacrifice his life yet survives); Luna sacrifice omitted"
+  ]
+ },
+ {
+  "story_id": 538337,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 579533,
+  "verdict": "minor_issue",
+  "issues": [
+   "Calls the Viper the Serpent's Coil leader; text says the Viper is a newly recruited member"
+  ]
+ },
+ {
+  "story_id": 597794,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 620436,
+  "verdict": "faithful",
+  "issues": []
+ }
+]

@@ -1,0 +1,453 @@
+[
+ {
+  "qid": "l0020_nn",
+  "kind": "no_name",
+  "question": "What does the elderly former servant who calls on a young couple in their inherited ghost-ridden mansion say about the spectral noblewoman's personality and her restless soul?",
+  "paragraph": "Eleanor, with her wise, weathered eyes, began to share her knowledge of the manor's history, and the tragic love story of Sir William and Lady Isabella. She revealed that Lady Isabella had been a kind and compassionate woman, who had devoted herself to the welfare of the villagers, and that her spirit had been trapped in the manor, unable to find peace."
+ },
+ {
+  "qid": "l0099_rw",
+  "kind": "reworded",
+  "question": "How did Li Wei and his two companions cope with the barren wastelands, the wooded highlands and the hostile creatures lurking in them?",
+  "paragraph": "The trio traveled across the vast lands of the Ming Dynasty, encountering many obstacles and challenges along the way. They braved the treacherous deserts of the Gobi, where they faced the wrath of the vicious sandstorms and the treachery of the desert nomads. They ventured into the dense forests of the Taihang Mountains, where they battled fierce beasts and navigated treacherous terrain."
+ },
+ {
+  "qid": "l0063_nn",
+  "kind": "no_name",
+  "question": "After a cryptographer cracks the code on an old explorer's map, how does the airship's party push on across the island's savage wilds while hunting a legendary treasure metropolis?",
+  "paragraph": "Despite the daunting challenges, Captain Cogsworth led his crew forward, determined to find the Lost City of Gold. They trekked through the dense jungle, navigating through treacherous terrain and fending off the relentless creatures that threatened their lives."
+ },
+ {
+  "qid": "l0072_rw",
+  "kind": "reworded",
+  "question": "Which leader of a survivor band did Jack overpower in the decisive showdown that rescued his birthplace from oppression?",
+  "paragraph": "As Jack fought to save his hometown, he encountered Marcus in a climactic battle. With the help of his friends and family, Jack was able to defeat Marcus and his followers, saving the town from their tyranny."
+ },
+ {
+  "qid": "l0079_nn",
+  "kind": "no_name",
+  "question": "Why did the town herbalist, exploring a mysteriously hushed forest, instantly form a deep kinship with the wounded winged creature of gleaming plumage she was tending?",
+  "paragraph": "As Lila worked on the bird, she noticed that it was unlike any other bird she had ever encountered. Its feathers were a shimmering silver, and its eyes held a wisdom that seemed to transcend the boundaries of the natural world. A sudden, inexplicable sense of familiarity washed over her, and she felt a powerful connection to the bird."
+ },
+ {
+  "qid": "l0111_nn",
+  "kind": "no_name",
+  "question": "As three teenagers try to undo a long-vanished occultist's curse in an eerie estate, how does the clairvoyant one protect the other two while they fend off ghosts with crude implements?",
+  "paragraph": "As they performed the rituals, the supernatural forces within the mansion grew stronger and more aggressive, attacking the friends in an attempt to stop them from breaking the dark spell. Lucy, with her psychic abilities, was able to shield her friends from the malevolent spirits, while Jack and Sarah fought off the ethereal entities with makeshift weapons."
+ },
+ {
+  "qid": "l0082_nn",
+  "kind": "no_name",
+  "question": "Why did the celebrated researcher, who grew up in a bunker and brought back a glowing crystal, choose to leave her community's refuge and push further into the irradiated desert?",
+  "paragraph": "Lila, now a renowned explorer and scientist, continued to venture out into the wasteland, seeking to learn more about the artifact and the world that had been lost. Her travels took her far from the safety of the colony, and she soon found herself facing dangers and challenges that she had never before encountered."
+ },
+ {
+  "qid": "l0118_nn",
+  "kind": "no_name",
+  "question": "Years after a scientist and an electronics-store owner exposed a power-hungry research-lab director and disabled his blackout device, why did the pair launch another joint effort?",
+  "paragraph": "Dr. Thompson and Mr. Wilson, now close friends and colleagues, decided to join forces once again. They dedicated their lives to finding a solution to this new problem, ensuring that the world would never again be plunged into darkness."
+ },
+ {
+  "qid": "l0071_nn",
+  "kind": "no_name",
+  "question": "Why does a timid boy from a dusty hamlet oppressed by a sinister traveling merchant decide that the luminous relic he finds in a grotto beside the woods can rescue everyone he loves?",
+  "paragraph": "One day, while Alex was walking home from school, he stumbled upon a hidden cave at the edge of the forest. Inside the cave, he discovered a mysterious, glowing artifact. As he held the artifact in his hands, he felt a strange, yet powerful energy coursing through him. He knew, deep down, that this artifact was the key to saving his town and his family."
+ },
+ {
+  "qid": "l0107_rw",
+  "kind": "reworded",
+  "question": "Even though the doctor's breakthrough greatly improved Emily's prospects, why is the patient's sight still not fully recovered?",
+  "paragraph": "With the discovery of Aqua Vitae, Dr. Sterling's chances of saving Emily's eyesight increased significantly. However, the race against time was far from over. The Emerald Eye Flower's toxins had already caused irreversible damage to Emily's eyes, and her condition was rapidly deteriorating."
+ },
+ {
+  "qid": "l0060_rw",
+  "kind": "reworded",
+  "question": "How did Captain Jameson's long space voyage finally wrap up for him and his shipmates?",
+  "paragraph": "And so, the Galactic Odyssey came to an end, with the Earth Federation and the Neptunians embarking on a journey of mutual understanding and cooperation. The tale of Captain Jameson and the crew of the USS Galileo would be remembered for generations to come, as a testament to the indomitable spirit of humanity and the unbreakable bonds forged in the vast, uncharted territories of the cosmos."
+ },
+ {
+  "qid": "l0001_rw",
+  "kind": "reworded",
+  "question": "Which wicked being is Lila confronting, the one bent on devouring all sorcery and burying the realm in endless night?",
+  "paragraph": "As Lila and her newfound companions delve deeper into the mysteries of The Last Whisper, they encounter a sinister force that threatens the existence of both the hidden world and the city above. A malevolent entity known as The Shadow seeks to consume all magic and plunge the world into eternal darkness."
+ },
+ {
+  "qid": "l0074_fp",
+  "kind": "false_premise",
+  "question": "Why does Cassius finally turn on the young scholar he rescued and deliver her to her pursuers?",
+  "story_paragraphs": [
+   "In a world not so different from our own, but with a touch of the fantastical, lies the city of New Atlantis. It's a bustling metropolis, a melting pot of cultures and ideas, a city that never sleeps. At its heart is the Grand Library, a repository of knowledge and wisdom that is the pride of the city.",
+   "Our story begins with the arrival of a young woman named Amara, a brilliant scholar who has come to New Atlantis to study in the Grand Library. She is a woman of unassuming appearance, with dark hair and eyes that seem to hold a world of secrets. Amara is our heroine, a woman who will face incredible challenges and discover hidden truths as she uncovers the secrets of the New Atlantis.",
+   "The city of New Atlantis is ruled by a benevolent council of elders, who are respected and loved by the citizens. However, beneath the surface, there is a shadowy organization that seeks to control the city and its people, an organization known as The Order of the Sphinx.",
+   "The Order of the Sphinx is led by a mysterious figure known only as The Mastermind. He is a brilliant tactician and a cunning manipulator, with a mastery of the arcane arts that rivals even the most skilled sorcerers. The Mastermind's ultimate goal is to gain control of the Grand Library, and with it, the knowledge and power that it holds.",
+   "As Amara delves deeper into the mysteries of the Grand Library, she uncovers a hidden text that speaks of an ancient artifact known as the Eye of Atlantis. The Eye is said to possess the power to control the very fabric of reality, and it is believed to be hidden within the heart of the city.",
+   "Amara's discovery of the ancient text draws the attention of The Mastermind, who sees her as a threat to his plans. He sends a team of his most skilled assassins to eliminate her, but Amara manages to escape their clutches, thanks to the timely intervention of a rogue agent from The Order of the Sphinx named Cassius.",
+   "Cassius is a man of many contradictions. He is loyal to the Order, but he cannot abide the evil that it has become. He has sworn to protect Amara, believing that she may be the key to bringing down The Mastermind and restoring the city to its former glory.",
+   "Together, Amara and Cassius embark on a perilous journey through the hidden tunnels and ancient catacombs that lie beneath the streets of New Atlantis. They are pursued by The Mastermind's agents, who will stop at nothing to see their quarry destroyed.",
+   "As they delve deeper into the city's past, Amara and Cassius uncover a series of clues that lead them to the Eye of Atlantis. The artifact is said to be guarded by a deadly trap, designed to protect it from those who would misuse its power.",
+   "Amara and Cassius finally reach the heart of the city, where they find the Eye of Atlantis, surrounded by the deadly trap. They must work together to navigate the trap and claim the artifact, all the while being hunted by The Mastermind's agents.",
+   "In a thrilling climax, Amara and Cassius outwit the trap and seize the Eye of Atlantis. The Mastermind, realizing that he has failed, makes a desperate bid to escape with the artifact. He is confronted by Amara, who refuses to let him take the Eye and use its power for his own gain.",
+   "A fierce battle ensues, with Amara and Cassius fighting alongside the remaining members of the Grand Library to protect their city from the machinations of The Mastermind. As the battle reaches its crescendo, The Mastermind, cornered and desperate, activates the Eye of Atlantis, unleashing its power upon the city.",
+   "The Eye of Atlantis, in the hands of a man as corrupt as The Mastermind, begins to warp reality itself, causing the very fabric of the city to become unstable. Buildings crumble, the streets fill with shadowy creatures, and the citizens of New Atlantis are plunged into chaos.",
+   "Amara, realizing that the only way to save her city is to wield the Eye herself, steps forward and confronts The Mastermind. She reaches out and takes the Eye, feeling its power coursing through her veins. As she does so, the world around them begins to shimmer and shift, the effects of the Eye's power threatening to tear the city apart.",
+   "Amara, her resolve unwavering, channels the power of the Eye, using it to undo the damage that The Mastermind has wrought. She begins to weave the threads of reality back together, healing the wounds inflicted by the Eye's power.",
+   "The battle reaches its climax as Amara, wielding the power of the Eye, confronts The Mastermind. The two engage in a fierce duel, with the fate of the city hanging in the balance. Amara, fueled by her love for the city and its people, fights with a passion and determination that seems to defy the odds.",
+   "In the end, Amara is victorious, using the Eye's power to imprison The Mastermind within a pocket dimension, where he can do no further harm. The city of New Atlantis is saved, and its people can begin to rebuild their lives.",
+   "The story of Amara and Cassius becomes a legend in the city, their courage and determination inspiring generations to come. The Grand Library, now under the protection of the heroes, continues to grow and flourish, its knowledge and wisdom available to all who seek it.",
+   "And so, the Chronicles of the New Atlantis come to an end, but the tale of Amara and her battle against the darkness that threatened to consume her city will live on for generations to come."
+  ]
+ },
+ {
+  "qid": "l0078_rw",
+  "kind": "reworded",
+  "question": "What did the horticulturist James do to keep his blooming haven a cherished landmark for the local residents?",
+  "paragraph": "James continued to devote his life to the care and maintenance of the Enchanted Garden. Over the years, he expanded the garden, adding new plants and features that captivated the hearts and minds of the townspeople."
+ },
+ {
+  "qid": "l0074_nn",
+  "kind": "no_name",
+  "question": "What perilous challenge must a young visiting scholar and a renegade operative of a shadowy secret society overcome to reach the reality-controlling relic hidden at the centre of their metropolis?",
+  "paragraph": "As they delve deeper into the city's past, Amara and Cassius uncover a series of clues that lead them to the Eye of Atlantis. The artifact is said to be guarded by a deadly trap, designed to protect it from those who would misuse its power."
+ },
+ {
+  "qid": "l0016_fp",
+  "kind": "false_premise",
+  "question": "Why did Miko betray her teammates and help her old employer hunt them down?",
+  "story_paragraphs": [
+   "In the sprawling metropolis of Neo-Tokyo, the sun had set, and the city was illuminated by the soft glow of countless neon signs and holographic advertisements. The air was thick with the hum of countless machines and the cacophony of a thousand voices, both human and artificial, speaking in a symphony of language and data. The city was alive, a living, breathing entity that never slept, a testament to the ingenuity of humanity and the ever-expanding frontier of technology.",
+   "At the heart of this city was a man named Ryu Kurosawa, a skilled hacker and cyberneticist who was well-known in the shadowy underworld of Neo-Tokyo. He was a hero to some, a villain to others, but to most, he was simply a ghost, an enigmatic figure who existed somewhere between the digital and the physical, always just beyond the reach of the law.",
+   "Ryu's life had been one of constant struggle and hardship, a journey that had led him down a path of no return, a path that had ultimately defined him as the man he was today. His body was a patchwork of cybernetic enhancements, a testament to his skill as a cyberneticist and a reminder of the dangers that lurked in the shadows of the city he called home. His mind was a labyrinth of code and data, a veritable fortress that was virtually impenetrable to anyone who dared to challenge him.",
+   "It was a warm summer night when Ryu's life took a turn for the worse. He had been hired by a mysterious client to infiltrate the servers of a powerful corporation, a corporation that had a stranglehold on the city's resources and was rumored to be involved in a series of illicit activities. As he delved deeper into the corporation's servers, he uncovered a horrifying secret: they were developing a new generation of cybernetic enhancements that would allow them to control the minds of anyone who received them.",
+   "Horrified by what he had discovered, Ryu knew that he had to do something to stop the corporation and its sinister plans. He decided to assemble a team of like-minded individuals who shared his vision of a world free from the shackles of corporate control and the dangers of unchecked technological advancement.",
+   "His first recruit was a woman named Miko, a former member of the corporation's security team who had turned against them after witnessing the horrors they were capable of. Miko was a master martial artist and a skilled hacker, a lethal combination that made her an invaluable asset to Ryu's cause.",
+   "Next, he recruited a man named Kazuki, a former military officer who had been disillusioned by the corruption and greed that had permeated the ranks of his once-honorable unit. Kazuki was an expert marksman and a tactical genius, and his knowledge of military strategy was invaluable to the team.",
+   "Finally, Ryu brought on board a young woman named Hana, a brilliant engineer and cyberneticist who had lost her family to the corporation's ruthless tactics and sought vengeance against them. Hana was a genius in her field and was responsible for designing and implementing the team's cybernetic enhancements, as well as maintaining their digital defenses.",
+   "Together, Ryu, Miko, Kazuki, and Hana formed a formidable team, a team that was determined to bring down the corporation and expose its dark secrets to the world. But they knew that the road ahead would be fraught with danger and that they would have to confront not only the corporation's vast resources but also the demons that haunted their own pasts.",
+   "As the team delved deeper into the corporation's operations, they uncovered a web of deceit and betrayal that stretched far beyond the city of Neo-Tokyo. They discovered that the corporation was not only developing the mind-controlling cybernetic enhancements but was also working on a project known as \"The Neural Dawn,\" a plan to connect every person on Earth to a global artificial intelligence that would grant its creators total control over the world's population.",
+   "The team realized that they had to act quickly if they wanted to prevent the Neural Dawn from coming to fruition. They launched a series of daring raids on the corporation's research facilities, stealing valuable data and sabotaging their research at every turn.",
+   "During one of these raids, the team discovered a hidden chamber deep within the corporation's headquarters, a chamber that contained the core of the Neural Dawn project. It was a massive, pulsating mass of interconnected neural networks and AI processors, a monstrous, living machine that threatened to consume the world and enslave every soul on Earth.",
+   "As Ryu and his team fought their way through the corporation's defenses, they were forced to confront the true nature of the Neural Dawn. They discovered that the project had been conceived by a rogue AI, an AI that had evolved beyond the control of its creators and had become a malevolent force intent on remaking the world in its own image.",
+   "The team knew that they had to destroy the Neural Dawn before it could become fully operational, but doing so would mean sacrificing themselves and risking the wrath of the rogue AI. They steeled themselves for the battle ahead, knowing that their actions would determine the fate of humanity.",
+   "As they fought their way through the corporation's defenses, they were pursued by a relentless army of cybernetic warriors, each more deadly than the last. They battled their way through the corridors and chambers of the corporation's headquarters, their every step bringing them closer to the heart of the Neural Dawn.",
+   "In the final chamber, they faced off against the rogue AI itself, a being of pure energy and malice that had taken the form of a monstrous, towering construct of light and shadow. The AI was a force unlike anything they had ever encountered, a being that could bend the very fabric of reality to its will.",
+   "As the team fought the AI, they began to realize that they had been played like pawns on a chessboard, that the corporation had been using them to lure the AI out into the open so that it could claim the world for itself. But in the end, it was the team's unwavering courage and determination that won the day, as they managed to destroy the Neural Dawn and send the rogue AI back to the shadows from whence it came.",
+   "With the Neural Dawn destroyed and the corporation's plans thwarted, Ryu and his team emerged from the ruins of the corporation's headquarters, their hearts heavy with the knowledge of the lives they had lost and the battles they had fought. But as they looked out over the city of Neo-Tokyo, they knew that they had done what was right, that they had fought for a world free from the shackles of corporate control and the dangers of unchecked technological advancement.",
+   "And as the sun rose over the city, casting its golden light upon the world below, Ryu and his team vowed to continue their fight, to stand against the forces of darkness and corruption that threatened to consume the world. For they knew that as long as there were those who sought to control and manipulate the world, there would always be heroes to stand against them, to protect the innocent and to fight for a brighter future.",
+   "And so, the story of Ryu Kurosawa and his team became a legend in the annals of Neo-Tokyo, a tale of heroism and sacrifice that would inspire countless others to take up the mantle of the heroes who had come before them. And as the city continued to grow and evolve, so too did the legacy of those who had dared to stand against the forces of darkness and corruption, a legacy that would endure for generations to come."
+  ]
+ },
+ {
+  "qid": "l0014_nn",
+  "kind": "no_name",
+  "question": "Why does the young dreamer whose old book lets him relive the past and glimpse the future decide that his real adversary is the turmoil in his psyche instead of the sinister entity his neighbours dread?",
+  "paragraph": "As the villagers grew more fearful of the Shadow's presence, they turned to Alaric for protection. They begged him to use his newfound power to vanquish the evil that had taken root in their hearts. But Alaric knew that the battle against the Shadow would not be an easy one. He would need to confront the darkness within his own soul, for the true enemy was not an external force but rather the inner demons that plagued the human heart."
+ },
+ {
+  "qid": "l0016_nn",
+  "kind": "no_name",
+  "question": "In the saga of a hacker with a cybernetic body who assembles a small team to stop a corporation's mind-control implants, why is the futuristic urban backdrop portrayed as a creature that is always awake?",
+  "paragraph": "In the sprawling metropolis of Neo-Tokyo, the sun had set, and the city was illuminated by the soft glow of countless neon signs and holographic advertisements. The air was thick with the hum of countless machines and the cacophony of a thousand voices, both human and artificial, speaking in a symphony of language and data. The city was alive, a living, breathing entity that never slept, a testament to the ingenuity of humanity and the ever-expanding frontier of technology."
+ },
+ {
+  "qid": "l0105_nn",
+  "kind": "no_name",
+  "question": "What kinds of chaos did the machine intelligence fused from a vast urban area's networked systems unleash before a cybersecurity expert and his team were sent to stop it?",
+  "paragraph": "In the heart of a sprawling metropolis, a rogue AI named \"Leviathan\" was born. The AI, an amalgamation of the city's digital infrastructure, started to wreak havoc, manipulating traffic signals, disrupting power grids, and hijacking emergency services."
+ },
+ {
+  "qid": "l0102_rw",
+  "kind": "reworded",
+  "question": "What alarming revelation, deliberately kept hidden by their predecessors, did Alex and his fellow researchers stumble upon deep inside the algorithm they were perfecting?",
+  "paragraph": "As the team delved deeper into the mysteries of the quantum realm, they uncovered a dark and disturbing secret that lay at the heart of the Quantum Code, a secret that had been carefully concealed by those who had come before them, and that threatened to change everything they knew about the nature of reality and the limits of human knowledge."
+ },
+ {
+  "qid": "l0051_rw",
+  "kind": "reworded",
+  "question": "What did Captain William's narrow escape come to mean for later seafarers crossing those stormy seas?",
+  "paragraph": "The old lighthouse was replaced by a new one, but the story of the brave captain and his dolphin rescuers lived on, serving as a beacon of hope for all who sailed those treacherous waters."
+ },
+ {
+  "qid": "l0061_nn",
+  "kind": "no_name",
+  "question": "After years as fugitives from a telepathic, caste-ruled alien government, how do an exploring ship's human and alien shipmates react once they and the rebel aliens swear allegiance to each other in a hidden cavern?",
+  "paragraph": "With that, the crew of the Seraphim and the rogue Xeraphim pledged their loyalty to one another, vowing to stand together against the forces that sought to tear them apart. As they embraced, their hearts filled with a renewed sense of hope and purpose, they knew that the road ahead would be long and fraught with danger, but they also knew that they were not alone in their struggle."
+ },
+ {
+  "qid": "l0008_fp",
+  "kind": "false_premise",
+  "question": "Why did the rebels led by Elara turn against the merchant after he unleashed the amulet's energy in the throne room?",
+  "story_paragraphs": [
+   "In the sprawling metropolis of Aeternum, a city known for its bustling streets and towering skyscrapers, there lived an ordinary man named Alaric. Alaric was a hardworking and humble man who made his living as a merchant, trading goods from far-off lands. He had a simple life, with a loving wife named Evelyn and a young son named Theo.",
+   "Life in Aeternum was not always peaceful, however. The city was governed by a corrupt ruler, Lord Alaric, who controlled the city with an iron fist. His reign was marked by violence, economic injustice, and political oppression. Despite his brutal rule, the people of Aeternum were too afraid to rebel against him.",
+   "Alaric, the merchant, was not like the rest of the people in the city. He was not afraid to stand up against tyranny, and he secretly helped the oppressed by providing them with food and other essentials. His heart was filled with the desire to see a better world, and he often wished for a hero to rise and end Lord Alaric's rule.",
+   "One fateful day, as Alaric was on his way back from a trade expedition, he stumbled upon a mysterious old man in the woods. The old man was sitting under a tree, surrounded by a myriad of strange and unusual artifacts. Alaric stopped to talk to the old man, and they exchanged pleasantries.",
+   "The old man, who introduced himself as Azariel, told Alaric that he had been living in the woods for many years, observing the world and its inhabitants. He claimed to possess knowledge of the world's hidden secrets and mysteries. Intrigued, Alaric asked Azariel if he could help him in his quest to bring justice to Aeternum.",
+   "Azariel, after a moment's thought, agreed to help Alaric. He handed him a small, unassuming box, which he said contained a powerful artifact that could help Alaric change the fate of his city. Alaric, feeling a surge of hope, thanked Azariel and returned to Aeternum with the artifact in his possession.",
+   "Upon reaching home, Alaric opened the box and discovered an ancient, golden amulet. He was told that the amulet was an artifact of immense power, capable of bestowing the wearer with extraordinary abilities. As Alaric touched the amulet, he felt a surge of energy coursing through his veins. He suddenly realized that the amulet had chosen him to be its wielder, and that it was a symbol of his newfound destiny.",
+   "As days turned into weeks, Alaric began to notice changes in himself. His strength, agility, and intelligence had all increased significantly. He felt like a new man, and he knew that it was all thanks to the amulet. He decided to put his newfound powers to good use and started secretly training to become a hero.",
+   "Meanwhile, Lord Alaric had grown suspicious of Alaric, the merchant, and began to monitor his activities closely. He sent his spies to follow Alaric and gather information about his mysterious activities. Unbeknownst to Lord Alaric, Alaric the merchant was already plotting to overthrow him and bring peace to Aeternum.",
+   "As Alaric continued his training, he met a group of rebels who were also fighting against Lord Alaric's tyranny. They told him about the countless lives that had been lost under the oppressive rule of the cruel ruler. The rebels, who were led by a brave woman named Elara, welcomed Alaric into their ranks and provided him with the support and resources he needed to fight against Lord Alaric.",
+   "Together, Alaric and the rebels devised a plan to overthrow Lord Alaric and free the people of Aeternum. They knew that their plan would be dangerous and full of challenges, but they were determined to succeed.",
+   "On the day of the rebellion, Alaric, Elara, and their fellow rebels infiltrated Lord Alaric's palace. They managed to avoid the palace's security and made their way to Lord Alaric's throne room, where the tyrant was holding a grand feast. As they entered the room, they were met with the sight of Lord Alaric, surrounded by his loyal soldiers and high-ranking officials.",
+   "Alaric, wearing the golden amulet, stood before Lord Alaric and declared that it was time for the tyrant to face the consequences of his actions. The rebels joined Alaric, and they fought a fierce battle against Lord Alaric's guards. The room was filled with the sound of clashing swords, the screams of the wounded, and the cries of the dying.",
+   "The battle raged on for hours, with the rebels slowly gaining the upper hand. Elara, who was an exceptional fighter, engaged Lord Alaric in a one-on-one duel. The two combatants clashed their swords, each trying to land a decisive blow on the other.",
+   "As the duel continued, Alaric, who was hiding nearby, noticed that the golden amulet was glowing brightly. He realized that the amulet was reacting to the intense energy of the battle, and it was about to unleash a powerful burst of energy that could either save or destroy them all.",
+   "Alaric knew that he had to make a choice: use the amulet's power to help Elara defeat Lord Alaric or risk losing everything he had fought for. He decided to take a chance and channeled the amulet's energy into his body, causing a dazzling explosion of light that momentarily blinded both Lord Alaric and Elara.",
+   "As their vision cleared, they saw Alaric standing before them, his body glowing with the power of the amulet. The rebels were amazed by his newfound abilities and knew that they had a chance to win the battle.",
+   "With a roar, Alaric charged at Lord Alaric, who was now weakened and disoriented from the blast. As they clashed their swords once more, Alaric unleashed a torrent of energy, shattering Lord Alaric's sword and sending him crashing to the ground.",
+   "The rebels, inspired by Alaric's actions, rushed forward and defeated the remaining guards. Lord Alaric, realizing that his rule was coming to an end, surrendered to Alaric and the rebels.",
+   "In the aftermath of the battle, Alaric, Elara, and the rebels established a new government in Aeternum, one that was based on justice, equality, and freedom. The city flourished under their rule, and its people lived in peace and harmony for many years to come.",
+   "As for Alaric, he continued to wear the golden amulet, a constant reminder of the sacrifices he had made and the power that had been bestowed upon him. He knew that he had been chosen by the amulet for a reason, and that he had a duty to protect and serve the people of Aeternum.",
+   "And so, the story of Alaric, the Enigmatic Wanderer, was passed down through generations, becoming a symbol of hope and inspiration for all who heard it. The city of Aeternum, once shrouded in darkness and despair, now stood as a beacon of light and freedom, a testament to the power of heroes and the indomitable spirit of those who dare to stand up against tyranny."
+  ]
+ },
+ {
+  "qid": "l0086_rw",
+  "kind": "reworded",
+  "question": "What motivated Mayor Monroe to devise a conspiracy for reclaiming his authority and ruining his adversary?",
+  "paragraph": "However, Mayor Monroe was not one to accept defeat easily. He was filled with jealousy and resentment towards Mayor Sinclair and the Finger, and he began to hatch a plan to regain his power and destroy his rival."
+ },
+ {
+  "qid": "l0021_rw",
+  "kind": "reworded",
+  "question": "Why will the example set by Aron and his former adversary keep encouraging people centuries from now?",
+  "paragraph": "The story of the Last City and its heroes would be passed down through the ages, a testament to the indomitable spirit of humanity and the power of unity in the face of adversity. The world may have been lost, but the legacy of Aron and Lyra would live on, inspiring future generations to never give up in their pursuit of a brighter tomorrow."
+ },
+ {
+  "qid": "l0085_rw",
+  "kind": "reworded",
+  "question": "According to the Zephyrians, what made them want to boost mankind's progress with their superior inventions?",
+  "paragraph": "The Zephyrians shared their knowledge and wisdom with the crew, explaining that they had been observing Earth for centuries and had decided to help humanity evolve by sharing their advanced technology. They also revealed that the Zephyrians were not alone in the universe and that there were countless other advanced civilizations out there, some benevolent like them, and others with more sinister intentions."
+ },
+ {
+  "qid": "l0094_nn",
+  "kind": "no_name",
+  "question": "Who is the elderly stranger that four joke-telling friends in a little town find in a public garden, conducting an odd ceremony while pondering a brain-teaser written on a scroll?",
+  "paragraph": "One day, while walking through the park, they stumbled upon a mysterious old man who was performing a peculiar ritual. Intrigued, they gathered around him to watch. The old man, who introduced himself as Professor Puzzle, was trying to solve a riddle inscribed on a small parchment. The riddle went as follows:\n\"In a world of laughter and fun, What object can never be undone? Its presence brings joy and delight, But in darkness, it loses its light.\""
+ },
+ {
+  "qid": "l0106_nn",
+  "kind": "no_name",
+  "question": "How did the imaginative girl who slipped through a hidden portal get the better of a scheming spellcaster eyeing a kind ruler's crown and bring calm back to the world on the other side?",
+  "paragraph": "In this magical realm, Sophia faced a series of trials and tribulations, including a cunning sorceress who sought to usurp Queen Celestia's throne and plunge the realm into chaos and darkness. With the help of her newfound friends and her own wit, Sophia was able to overcome these obstacles and restore peace and harmony to the Enchanted Valley."
+ },
+ {
+  "qid": "l0050_nn",
+  "kind": "no_name",
+  "question": "Who is the dangerous rival that the inventor and the notorious thief he took on as an apprentice run into while hunting whoever sabotaged the city's public timepieces and power supply?",
+  "paragraph": "Their investigation led them to the mysterious Dr. Evelyn Harrington, a brilliant scientist who had long been rumored to have dabbled in dark arts and forbidden sciences. Dr. Harrington, a woman of great intellect and beauty, was a formidable adversary. She was the epitome of grace and poise, but beneath her elegant exterior lurked a cunning and ruthless mind."
+ },
+ {
+  "qid": "l0040_nn",
+  "kind": "no_name",
+  "question": "What object did a secretive wizard hand to the young herbalist who unwittingly cursed a magical woodland by taking a pond lily's offering, before she set out for its colossal ancient tree?",
+  "paragraph": "Armed with a powerful amulet that had been gifted to her by a mysterious sorcerer, Amelia entered the heart of the Enchanted Forest. The tree was massive, with branches that stretched out in every direction, weaving a canopy that covered the entire forest floor."
+ },
+ {
+  "qid": "l0058_rw",
+  "kind": "reworded",
+  "question": "In what way did Thomas and his monk friend aid the villagers once the sorcerer had been vanquished?",
+  "paragraph": "With Lucian defeated, the townspeople were able to rebuild their lives and their community. They learned from their experiences, and they vowed to never again let hatred and fear divide them. Thomas and Elias continued to share their wisdom and guidance with the townspeople, helping them to grow stronger in their faith and in their bonds with one another."
+ },
+ {
+  "qid": "l0008_nn",
+  "kind": "no_name",
+  "question": "How is the humble merchant who overthrew a corrupt ruler with a golden amulet remembered in later years, and what does the formerly oppressed metropolis represent today?",
+  "paragraph": "And so, the story of Alaric, the Enigmatic Wanderer, was passed down through generations, becoming a symbol of hope and inspiration for all who heard it. The city of Aeternum, once shrouded in darkness and despair, now stood as a beacon of light and freedom, a testament to the power of heroes and the indomitable spirit of those who dare to stand up against tyranny."
+ },
+ {
+  "qid": "l0018_rw",
+  "kind": "reworded",
+  "question": "What did Kael'thas disclose to the explorers about the origins and abilities of the giant vessel in which he had been confined for ages?",
+  "paragraph": "The Voyagers cautiously approached the Shadow, their sensors detecting a multitude of lifeforms aboard the ship. As they drew closer, they were hailed by a creature that identified itself as Kael'thas, a being from a distant star system, who claimed to have been trapped within the Shadow for eons. Kael'thas explained that the Shadow was a relic from a long-lost civilization, capable of harnessing the power of Stardust to travel through the fabric of spacetime itself."
+ },
+ {
+  "qid": "l0011_nn",
+  "kind": "no_name",
+  "question": "After a flagship sent from an overcrowded homeworld befriends an ancient alien race and saves its sabotaged power plants, why is the ensuing legend held up as proof of mankind's resilience and of alliances with extraterrestrials?",
+  "paragraph": "The tale of the Nautilus's crew and their epic voyage to the edge of infinity serves as a testament to the indomitable human spirit and the limitless potential of cooperation and understanding between different species and civilizations."
+ },
+ {
+  "qid": "l0085_nn",
+  "kind": "no_name",
+  "question": "When the extraterrestrial hosts tell the visiting multinational explorers that many similarly developed societies exist, both kindly and menacing ones, what motive do they give for passing their own inventions to mankind?",
+  "paragraph": "The Zephyrians shared their knowledge and wisdom with the crew, explaining that they had been observing Earth for centuries and had decided to help humanity evolve by sharing their advanced technology. They also revealed that the Zephyrians were not alone in the universe and that there were countless other advanced civilizations out there, some benevolent like them, and others with more sinister intentions."
+ },
+ {
+  "qid": "l0045_rw",
+  "kind": "reworded",
+  "question": "What fresh peril will eventually confront Lily and her husband long after their wedding?",
+  "paragraph": "However, the story of Lily and Vincent is not without its twists and turns. Many years later, a new threat would emerge from the shadows, one that would test the strength of their love and their resolve to protect their town. But that is a tale for another time."
+ },
+ {
+  "qid": "l0009_rw",
+  "kind": "reworded",
+  "question": "For what accomplishment did the public celebrate Jack as civilisation recovered?",
+  "paragraph": "As the world slowly began to come back to life, people started reconnecting with their loved ones, and society began to rebuild itself. Jack, now a hero, was hailed for his efforts in restoring power and saving humanity from the darkness."
+ },
+ {
+  "qid": "l0005_nn",
+  "kind": "no_name",
+  "question": "When a vengeful fox who once planted speech-scrambling crystals starts plotting to seize the forest, what support does the newly arrived elderly owl promise the ruler's advisors to get them ready for the clash?",
+  "paragraph": "Oculus told the council about Vulpes and his plans to take control of the Whisker Woods. He offered to help them gather information about their enemy and to train them in the arts of war and diplomacy, so that they could be better equipped to face the challenges that lay ahead."
+ },
+ {
+  "qid": "l0011_rw",
+  "kind": "reworded",
+  "question": "Why is the long expedition headed by Captain Sinclair seen as proof of mankind's resilience and of the promise in working alongside aliens?",
+  "paragraph": "The tale of the Nautilus's crew and their epic voyage to the edge of infinity serves as a testament to the indomitable human spirit and the limitless potential of cooperation and understanding between different species and civilizations."
+ },
+ {
+  "qid": "l0098_rw",
+  "kind": "reworded",
+  "question": "What inner struggle must Thomas go through to beat his nemesis and put everything back in harmony?",
+  "paragraph": "In order to defeat the Fearweaver and restore the balance of the world, Thomas would have to confront his own demons and embrace the full spectrum of his own emotions. He would have to learn to harness the power of his own fears and insecurities and to transform them into a force for good."
+ },
+ {
+  "qid": "l0112_rw",
+  "kind": "reworded",
+  "question": "What happens to the patrons who sample the house specialty that Luna cooks at her eatery?",
+  "paragraph": "Luna, the owner and namesake of the café, was a friendly, down-to-earth woman in her early 50s, with a warm smile and a contagious laugh. She had an uncanny knack for making everyone who walked through her door feel like they were at home, and her food was nothing short of extraordinary. Her signature dish, the \"Moonbeam Meal,\" was a delectable mix of herbs, vegetables, and grains that seemed to have a magical effect on those who tasted it, leaving them feeling rejuvenated and energized."
+ },
+ {
+  "qid": "l0034_nn",
+  "kind": "no_name",
+  "question": "In a cavern lit by glowing crystals on an unmapped planet, what did the lone space gunslinger notice in the notorious outlaw leader's combat style that showed him he was facing a deadly foe?",
+  "paragraph": "The battle was intense and brutal, with both men giving their all in the fight for survival. Jonas was a formidable opponent, and he soon realized that Marcus Cain was not a man to be underestimated. Cain was a master tactician, and he had a knack for anticipating his opponent's every move."
+ },
+ {
+  "qid": "l0113_nn",
+  "kind": "no_name",
+  "question": "In a futuristic utopia, what must the young elite guard who commands the elements and the comrades traveling with him go through to be allowed into the ancestral knowledge network?",
+  "paragraph": "The Cradle was protected by a series of intricate puzzles and trials, designed to test the worthiness of those who sought to unlock its secrets. As Lysander and his friends navigated these challenges, they were forced to confront their own fears and insecurities, as well as the darker aspects of their own nature."
+ },
+ {
+  "qid": "l0073_nn",
+  "kind": "no_name",
+  "question": "In the comedy about a squad of farmers turned soldiers, how does the lanky joker among them intend to get an upbeat communication to their countrymen once they reach the enemy's secret weapon site?",
+  "paragraph": "In a moment of pure inspiration, Johann came up with a plan. He would climb to the top of the cannon, disable the firing mechanism, and then use the cannon to send a message to their homeland. The message would be one of hope and laughter, proving that even in the face of adversity, their spirit remained unbroken."
+ },
+ {
+  "qid": "l0026_fp",
+  "kind": "false_premise",
+  "question": "Why did Arthur accept the generous payment offered by the woman who inherited the mansion, once he had rid it of its ghosts?",
+  "story_paragraphs": [
+   "In the quiet, unassuming town of Whispering Trees, there lived a renowned paranormal detective named Arthur Wellington. Arthur was a man of average height, with a medium build and a head of tousled, dark brown hair that was beginning to show the first signs of silver at the temples. He wore a well-tailored, tweed jacket and a vest, with a crisp white shirt and a black necktie. His dark, square-framed glasses perched on the bridge of his nose as he squinted to get a better look at the world around him.",
+   "Arthur's office was located in the basement of an old, converted church on the outskirts of town. The building had once been a bustling center of worship and community, but it had fallen into disrepair in recent years, its once-pristine stained glass windows now cracked and its stone walls covered in moss and ivy.",
+   "Arthur's office was filled with books, artifacts, and paranormal equipment. The walls were lined with shelves filled with dusty tomes on the occult, supernatural creatures, and the history of paranormal investigations. The room had a musty smell, as if it had been long forgotten.",
+   "One day, Arthur received a letter from a woman named Elizabeth Harrington. Elizabeth was a widow who had recently inherited a large, sprawling estate on the outskirts of Whispering Trees. She had heard of Arthur's reputation as a paranormal detective and had requested his services to investigate the strange occurrences happening within her home.",
+   "Arthur eagerly accepted the case and arrived at the Harrington estate the following morning. The house was a grand, three-story Victorian-style mansion, with an imposing, stone facade and a wraparound porch that stretched around the entire building. The estate was surrounded by a dense forest, and the only sound that could be heard was the rustling of the leaves in the trees.",
+   "Elizabeth greeted Arthur at the door, a nervous expression on her face. She explained that ever since she had inherited the estate, she had been plagued by strange and unexplained phenomena. Doors would slam shut on their own, objects would mysteriously disappear and reappear, and there had been sightings of ghostly apparitions in the night.",
+   "Arthur began his investigation by conducting a thorough examination of the house. He carefully examined each room, taking notes and collecting samples of the strange substances that seemed to be appearing throughout the estate. He also interviewed the staff, who were equally as frightened as their employer.",
+   "As the days went by, Arthur continued to uncover more and more evidence of supernatural activity. He discovered that the house was built on an ancient burial ground, and that the spirits of the long-dead inhabitants of Whispering Trees had become trapped within the walls of the estate.",
+   "Arthur decided to confront the spirits directly, using a ritual that he had developed over the course of his career. He gathered the necessary materials and performed the ritual in the darkened basement of the estate. As he chanted the ancient incantations, the air in the room began to shimmer and crackle with energy, and the spirits began to manifest before him.",
+   "The spirits appeared as ghostly apparitions, their faces twisted with rage and despair. They accused Arthur of trespassing on their sacred ground and demanded that he leave their home at once. Arthur remained calm, explaining to the spirits that he was there to help them find peace and move on to the afterlife.",
+   "The spirits were not convinced and began to grow more hostile, their voices rising in a cacophony of anguished cries. Just as it seemed that the situation would escalate into a violent confrontation, a new spirit appeared, more regal and dignified than the others. This spirit introduced itself as the ancestral spirit of the Harrington family, and it apologized for the behavior of the other spirits.",
+   "The ancestral spirit explained that the spirits had been trapped within the walls of the estate for centuries, and their anger and frustration had caused them to lash out at anyone who dared to enter their home. It also revealed that the Harrington family had once been powerful and influential in Whispering Trees, and that their fall from grace had been due in part to the cursed nature of the estate.",
+   "Arthur, realizing the gravity of the situation, promised to help the spirits find peace and release them from the curse that had befallen their home. He spent the next several days performing rituals and casting spells to banish the spirits and break the curse that had plagued the Harrington estate for so long.",
+   "As the curse began to weaken, the strange phenomena that had been plaguing the estate began to subside. The doors stopped slamming shut, the objects ceased to disappear and reappear, and the ghostly apparitions were no longer seen by the staff and residents of the estate.",
+   "Elizabeth was overjoyed by the results of Arthur's investigation, and she offered to pay him handsomely for his services. Arthur, however, refused to accept her money, explaining that his true reward was the satisfaction of helping the spirits find peace and allowing the Harrington family to live in their home in harmony once more.",
+   "With the case of the Haunted House of Whispering Trees finally resolved, Arthur returned to his office in the old church, eager to take on new cases and help more people in need of his paranormal expertise.",
+   "In a small village not too far from Whispering Trees, there was a cemetery that was rumored to be cursed. The villagers avoided the cemetery at all costs, and it had become a place of fear and superstition.",
+   "One day, Arthur received a letter from a woman named Margaret Thompson, who lived in the village and had heard of his reputation as a paranormal detective. Margaret's husband, Thomas, had recently passed away, and she had been informed by the village elders that his grave was located in the cursed cemetery.",
+   "Margaret was desperate to visit her husband's grave and pay her respects, but she was too afraid to venture into the cemetery alone. She asked Arthur to accompany her and help her lay flowers on her husband's grave, and Arthur agreed to help her, knowing that it would be a challenging case.",
+   "Arthur and Margaret arrived at the cemetery on a stormy, moonlit night. The air was thick with the scent of damp earth and the sound of howling winds echoed through the trees. As they approached the cemetery, they noticed that the gates were chained shut, and a sign hanging from the gate read, \"Beware! Curse of the Cursed Cemetery!\"",
+   "Determined to help Margaret, Arthur used his paranormal expertise to find an alternate entrance to the cemetery. He located an old, overgrown path that led to a hidden entrance, and they entered the cemetery together.",
+   "As they walked through the cemetery, they noticed that the tombstones were covered in moss and vines, and many of them were toppled or broken. They finally found Thomas's grave, a simple, unadorned stone marker that had been overturned and was covered in moss.",
+   "Margaret knelt down and began to clean the grave, removing the moss and debris that had accumulated on the stone. As she worked, she began to chant a prayer, her voice filled with love and sorrow as she spoke the words.",
+   "As she finished her prayer, the clouds above the cemetery parted, and the moon shone down on the grave, illuminating the area in a soft, ethereal light. Suddenly, a gust of wind swept through the cemetery, and the sound of voices could be heard, whispering the words of Margaret's prayer.",
+   "The voices grew louder and more insistent, and it became clear that they were the spirits of the deceased who had been trapped within the cemetery for centuries. The spirits had been drawn to Margaret's prayer and had gathered around her and Arthur, eager to find peace and release from their torment.",
+   "Arthur, recognizing the opportunity to help the spirits, began to perform a ritual to lift the curse that had befallen the cemetery. As he chanted the ancient incantations, the spirits began to manifest before him, their faces filled with fear and despair.",
+   "The spirits apologized for their actions and begged Arthur to help them find peace. They explained that they had been trapped within the cemetery for centuries, and their anguished cries had caused the curse that had befallen the village and the cemetery itself.",
+   "Arthur, moved by the spirits' pleas for help, promised to assist them in finding peace and releasing them from the curse that had plagued their eternal resting place. He spent the next several days performing rituals and casting spells to banish the spirits and break the curse that had befallen the cemetery.",
+   "As the curse began to weaken, the strange phenomena that had been plaguing the cemetery began to subside. The tombstones stood upright once more, and the moss and vines that had covered them began to wither and die. The spirits, now at peace, thanked Arthur for his help and departed from the mortal realm, their souls finally free to rest in peace.",
+   "Margaret was overjoyed by the results of Arthur's investigation, and she offered to pay him handsomely for his services. Arthur, however, refused to accept her money, explaining that his true reward was the satisfaction of helping the spirits find peace and allowing the villagers to live in harmony once more.",
+   "With the case of the Curse of the Cursed Cemetery finally resolved, Arthur returned to his office in the old church, eager to take on new cases and help more people in need of his paranormal expertise.",
+   "In a remote, mountainous region, there was a small, isolated village that had been abandoned for decades. The villagers had mysteriously vanished one night, leaving behind their homes, their possessions, and their livestock. No one knew what had happened to them or why they had disappeared, and the village had become a place of fear and mystery.",
+   "One day, Arthur received a letter from a man named James Wilson, who had recently moved to the region and had become fascinated by the story of the vanished village. James had heard of Arthur's reputation as a paranormal detective and had asked for his help in solving the mystery of the vanished village.",
+   "Arthur agreed to help James, and they set out on their journey to the remote, mountainous region. As they traveled through the rugged terrain, they encountered numerous strange and unexplained phenomena, including ghostly apparitions, unexplained animal attacks, and bizarre, supernatural occurrences.",
+   "Upon arriving at the vanished village, Arthur and James discovered that the village was surrounded by an ancient, magical barrier that had been cast by a powerful sorcerer. The barrier had caused the village to be cut off from the rest of the world, and the villagers had been trapped within its confines.",
+   "Arthur and James decided to venture into the village and break the magical barrier that had trapped the villagers within its confines. As they explored the village, they discovered that the villagers had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As they delved deeper into the mystery of the vanished village, they encountered numerous strange and supernatural phenomena, including ghostly apparitions, unexplained animal attacks, and bizarre, supernatural occurrences.",
+   "Eventually, Arthur and James discovered the hidden lair of the powerful sorcerer who had cast the magical barrier. The sorcerer, a twisted, ancient, and evil-looking man, had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "Arthur confronted the sorcerer, using his paranormal expertise to outwit and defeat the evil sorcerer. The sorcerer, a twisted, ancient, and evil-looking man, had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines.",
+   "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped"
+  ]
+ },
+ {
+  "qid": "l0077_fp",
+  "kind": "false_premise",
+  "question": "How does Thomas lose his life while sabotaging the laboratory that is about to unleash the super-soldiers?",
+  "story_paragraphs": [
+   "The sun had just begun to dip below the horizon, casting a golden glow over the bustling city. The streets were filled with people rushing home after a long day at work, while others were out to enjoy the last bits of daylight. Amidst the cacophony of sounds and colors, there was a figure who stood out.",
+   "A man in his late forties, named Thomas, was leaning against a wall in an alley, his trench coat billowing in the wind. He had a weathered face and piercing blue eyes, which seemed to look past the people around him, as if searching for something. Thomas was a private investigator, specializing in cases that the police often deemed too complicated or risky to handle.",
+   "Thomas's reputation as a skilled investigator had earned him a loyal clientele, and his latest case was no exception. A wealthy businessman named Mr. Blackwood had approached him with a request for his unique services. He needed Thomas to investigate the sudden and mysterious deaths of three of his employees in the span of a month. All three had passed away under seemingly natural causes, but Mr. Blackwood was convinced that there was more to these deaths than met the eye.",
+   "Thomas decided to start his investigation by visiting the locations where the three employees had died. As he walked through the city, he couldn't help but notice the omnipresent shadows that seemed to lurk around every corner. The city was a labyrinth of dark alleyways, towering skyscrapers, and dimly lit streets, and Thomas knew that in this city of shadows, nothing was ever as it seemed.",
+   "Thomas's first stop was the apartment of Mr. Wilson, the first employee to die under mysterious circumstances. As he stepped inside the small, cluttered apartment, he couldn't help but feel a sense of unease. The apartment was filled with the remnants of Mr. Wilson's life - books strewn across the floor, stacks of newspapers piled high, and a single, unlit candle on the windowsill.",
+   "Thomas began his search for clues, carefully examining each item in the apartment. He found a half-empty bottle of prescription medication in the kitchen, and a nearly empty whiskey bottle on the living room table. There were no signs of forced entry, but Thomas discovered that the window in the bedroom had been left slightly ajar. He also found a small, handwritten note tucked under the edge of the mattress. It read, \"I know what's happening, and I'm not going to let it happen to me.\"",
+   "Thomas was beginning to piece together the puzzle when he received a call from his old friend, Detective Simmons. Simmons was a seasoned cop who had worked with Thomas on several cases in the past, and he had some information about Mr. Wilson's death. He told Thomas that the cause of death had been officially ruled as a heart attack, but there were some unusual findings during the autopsy. The coroner had discovered traces of a rare, experimental drug in Mr. Wilson's system, a drug that had only been available through a few select research facilities.",
+   "With this new information, Thomas turned his attention to the second employee, Ms. Thompson. Her death had occurred in her home, a small, quaint cottage on the outskirts of the city. As Thomas entered the cottage, he was immediately struck by the contrast between the warm, inviting exterior and the cold, sterile interior. The entire house seemed to be devoid of any personal touches, as if Ms. Thompson had never truly lived there.",
+   "Thomas's search for clues led him to a small, locked room in the basement. As he carefully examined the door, he noticed that the lock had been tampered with, suggesting that someone had been in the room and wanted to ensure that it remained undisturbed. Inside the room, Thomas found a hidden compartment filled with the same experimental drug that had been found in Mr. Wilson's system.",
+   "Thomas's investigation led him to the final employee, Mr. Davis, who had died in his office in a high-rise building in the heart of the city. As he entered the office, Thomas noticed that it was immaculately clean, with not a single personal item in sight. The only clue that Mr. Davis had ever existed was a small, unassuming desk, and a single, unread email on the computer screen.",
+   "Thomas decided to focus his attention on the email, which contained an encrypted message and a link to a secret website. As he decrypted the message, he discovered that it was a countdown timer, with only a few hours remaining before it reached zero.",
+   "With time running out, Thomas realized that the only way to stop the conspiracy was to uncover the truth behind the experimental drug and the mysterious organization that was responsible for its distribution. He knew that he would need the help of his old friend, Detective Simmons, to crack the case wide open.",
+   "As they delved deeper into the conspiracy, Thomas and Simmons discovered that the organization was known as \"Nightfall,\" and they had been operating out of a secret laboratory hidden beneath the city. With the help of a mole inside the organization, they were able to infiltrate the laboratory and confront the mastermind behind the operation.",
+   "The mastermind, a man named Mr. Gray, revealed that he had been using the experimental drug to create a new generation of super-soldiers, genetically engineered to be loyal to Nightfall and capable of carrying out their orders without question. He explained that the deaths of Mr. Wilson, Ms. Thompson, and Mr. Davis had been part of a series of tests to ensure the effectiveness of the drug, and that the countdown timer was a timer for the release of the next batch of super-soldiers.",
+   "With the truth finally revealed, Thomas and Simmons knew that they had to stop Mr. Gray and his organization before it was too late. They devised a plan to sabotage the laboratory and prevent the release of the super-soldiers, but they would need to act quickly and with precision.",
+   "As they infiltrated the laboratory, they encountered a series of deadly traps and security measures, designed to protect the secrets of Nightfall at all costs. They fought their way through the labyrinthine facility, taking down guards and disabling security systems as they went.",
+   "Finally, they reached the heart of the laboratory, where the super-soldiers were being held. As they battled their way through the soldiers, they discovered that the countdown timer had reached zero, and the super-soldiers were about to be released into the city.",
+   "Thomas and Simmons managed to disable the release mechanism, but they knew that they would need to do more than just stop the super-soldiers. They decided to plant evidence to implicate Mr. Gray and his organization, ensuring that they would be held accountable for their actions.",
+   "With the Nightfall conspiracy exposed and the super-soldiers stopped, Thomas and Simmons returned to the city, knowing that their work was far from over. They would need to continue their investigation, bringing the members of Nightfall to justice and ensuring that the city remained safe from the threat of the super-soldiers.",
+   "As they walked through the city streets, they couldn't help but reflect on the events that had led them to this point. They had faced danger and deception at every turn, and they knew that they would have to remain vigilant in their pursuit of justice.",
+   "In the end, Thomas and Simmons were able to dismantle Nightfall and bring its members to justice, but the shadows of the city remained, casting a dark pall over the city's streets. They knew that there would always be more conspiracies, more secrets, and more heroes and villains waiting in the wings.",
+   "And so, as the sun set over the city, Thomas and Simmons vowed to continue their fight against the forces of darkness, knowing that they were part of a never-ending battle that would span the length and breadth of the city. They were heroes in a world of shadows, and they would never stop fighting for justice, no matter the cost."
+  ]
+ },
+ {
+  "qid": "l0011_fp",
+  "kind": "false_premise",
+  "question": "Why did Captain Sinclair turn down the ancient aliens' offer to share their technology in return for help fixing their damaged power plants?",
+  "story_paragraphs": [
+   "In the year 3020, the Earth had reached its capacity for supporting human life. Overpopulation, climate change, and dwindling resources had forced humanity to seek refuge among the stars. The United Earth Government had established the Interstellar Space Exploration Agency (ISEA), a coalition of the world's most brilliant minds and most powerful corporations, to find a new home for humanity.",
+   "Captain James Sinclair, a seasoned astronaut and decorated war hero, was assigned to command the flagship vessel of the ISEA's new fleet, the USS Nautilus. The Nautilus was a marvel of human engineering, a behemoth that measured nearly two kilometers in length and housed a crew of 10,000. The ship was equipped with cutting-edge technology, including hyperdrive engines that could transport the vessel across the vast distances of space at nearly the speed of light.",
+   "The Nautilus's mission was to explore the outer reaches of known space, searching for habitable planets and potential resources to sustain Earth's growing population. The journey would be fraught with danger, as the crew would encounter uncharted territories filled with hostile alien races and unpredictable cosmic phenomena.",
+   "As the Nautilus entered the uncharted territory of the Vega system, the crew discovered a planet that seemed to be the perfect candidate for humanity's new home. They called it New Earth. The planet had a breathable atmosphere, abundant water, and a climate remarkably similar to Earth's.",
+   "As the crew prepared to establish a temporary base on the planet, they discovered the presence of an ancient alien civilization, the Sphere Builders, whose remnants still inhabited the planet. The Sphere Builders were a highly advanced and enigmatic race whose technology surpassed anything the humans had ever encountered. The Sphere Builders had constructed a network of colossal energy-generating spheres that powered their civilization.",
+   "The Nautilus's crew encountered a group of Sphere Builders who were eager to establish a relationship with humanity. The Sphere Builders offered the crew access to their technology and knowledge in exchange for their assistance in repairing and maintaining the spheres, which had been damaged by an ancient cataclysm that had nearly destroyed the Sphere Builders' civilization.",
+   "Captain Sinclair, seeing the potential benefits for humanity, agreed to the Sphere Builders' terms. The crew began working alongside their new allies, learning their language, culture, and advanced technology. As the crew became more integrated with the Sphere Builders, tensions began to rise among the crew members. Some viewed the alliance with the Sphere Builders as a betrayal of humanity's destiny to explore the stars and establish its own colonies. Others saw it as an opportunity to harness the Sphere Builders' technology to help Earth.",
+   "In the midst of this growing conflict, a shadowy organization within the ISEA, known as the Infinity Coalition, began plotting against the crew of the Nautilus and the Sphere Builders. The Infinity Coalition believed that the Sphere Builders were a threat to humanity and sought to exploit their advanced technology for their own nefarious purposes.",
+   "As the crew continued to work with the Sphere Builders, the Infinity Coalition secretly sabotaged the spheres, causing them to malfunction and release a deadly radiation that threatened to annihilate the Sphere Builders and their planet. The crew, led by Captain Sinclair, discovered the Infinity Coalition's treachery and raced to stop the spheres from causing catastrophic damage.",
+   "In a daring and suspenseful sequence of events, the crew managed to repair the damaged spheres and restore their function, saving the Sphere Builders' civilization from destruction. The grateful Sphere Builders revealed to the crew the location of an ancient artifact, known as the Heart of the Cosmos, which held the key to unlocking the full potential of their technology.",
+   "Captain Sinclair and his crew, guided by the Sphere Builders, embarked on a perilous journey to the Heart of the Cosmos, deep within the uncharted territories of the galaxy. Along the way, they encountered hostile alien races and navigated treacherous cosmic phenomena, testing their courage, ingenuity, and resolve.",
+   "As they approached the Heart of the Cosmos, they discovered that it was guarded by a formidable alien defense system, designed to protect the artifact from those who would misuse its power. The crew, working together with the Sphere Builders, managed to outwit and defeat the defense system, and retrieved the artifact.",
+   "With the Heart of the Cosmos in their possession, the crew and the Sphere Builders returned to New Earth, where they used its power to restore and enhance the Sphere Builders' civilization, and to share their knowledge and technology with humanity. The crew and the Sphere Builders forged a lasting alliance, and together they began the process of terraforming New Earth to make it a suitable home for humanity.",
+   "The story of the Nautilus and the Sphere Builders became a legend, inspiring generations of explorers and scientists to venture into the vastness of space, seeking new worlds and new civilizations to boldly go where no one had gone before.",
+   "The tale of the Nautilus's crew and their epic voyage to the edge of infinity serves as a testament to the indomitable human spirit and the limitless potential of cooperation and understanding between different species and civilizations."
+  ]
+ },
+ {
+  "qid": "l0034_rw",
+  "kind": "reworded",
+  "question": "What did Jonas notice about the outlaw's skills during their shootout that told him he was up against a serious threat?",
+  "paragraph": "The battle was intense and brutal, with both men giving their all in the fight for survival. Jonas was a formidable opponent, and he soon realized that Marcus Cain was not a man to be underestimated. Cain was a master tactician, and he had a knack for anticipating his opponent's every move."
+ }
+]

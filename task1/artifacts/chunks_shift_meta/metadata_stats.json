@@ -1,0 +1,174 @@
+{
+  "chunks": 7037,
+  "stories": 999,
+  "positions": {
+    "beginning": 898,
+    "middle": 5138,
+    "end": 898,
+    "appendix": 2,
+    "whole": 101
+  },
+  "story_types": {
+    "full_story": 6937,
+    "flash_fiction": 100
+  },
+  "chunks_with_dialogue": 961,
+  "chunks_ending_mid_sentence": [
+    "617135_20",
+    "203912_06",
+    "659262_02",
+    "254530_18",
+    "800612_20",
+    "776721_18",
+    "216737_05",
+    "173546_00",
+    "973956_21",
+    "977256_08"
+  ],
+  "chunks_with_overlap": 4958,
+  "overlap_chars": {
+    "n": 4958,
+    "mean": 166.6,
+    "min": 18,
+    "p5": 103,
+    "p25": 136,
+    "median": 164,
+    "p75": 198,
+    "p95": 233,
+    "p99": 252,
+    "max": 292
+  },
+  "n_words": {
+    "n": 7037,
+    "mean": 158.9,
+    "min": 51,
+    "p5": 108,
+    "p25": 139,
+    "median": 160,
+    "p75": 181,
+    "p95": 203,
+    "p99": 213,
+    "max": 248
+  },
+  "n_sentences": {
+    "n": 7037,
+    "mean": 7.3,
+    "min": 1,
+    "p5": 4,
+    "p25": 6,
+    "median": 7,
+    "p75": 9,
+    "p95": 11,
+    "p99": 13,
+    "max": 19
+  },
+  "entities_per_chunk": {
+    "n": 7037,
+    "mean": 3.9,
+    "min": 0,
+    "p5": 1,
+    "p25": 2,
+    "median": 4,
+    "p75": 5,
+    "p95": 8,
+    "p99": 10,
+    "max": 19
+  },
+  "entities_per_story": {
+    "n": 999,
+    "mean": 9.5,
+    "min": 0,
+    "p5": 2,
+    "p25": 6,
+    "median": 9,
+    "p75": 12,
+    "p95": 19,
+    "p99": 25,
+    "max": 31
+  },
+  "chunks_with_entities": 6948,
+  "chunks_with_first_mentions": 3586,
+  "names_in_most_stories": [
+    [
+      "Sarah",
+      138
+    ],
+    [
+      "Thomas",
+      117
+    ],
+    [
+      "Emily",
+      116
+    ],
+    [
+      "Earth",
+      115
+    ],
+    [
+      "Jack",
+      112
+    ],
+    [
+      "Alex",
+      82
+    ],
+    [
+      "Willowbrook",
+      63
+    ],
+    [
+      "New York",
+      62
+    ],
+    [
+      "Lily",
+      58
+    ],
+    [
+      "Victor",
+      49
+    ],
+    [
+      "Elara",
+      47
+    ],
+    [
+      "Amelia",
+      46
+    ],
+    [
+      "Luna",
+      41
+    ],
+    [
+      "James",
+      39
+    ],
+    [
+      "Thompson",
+      39
+    ],
+    [
+      "AI",
+      35
+    ],
+    [
+      "John",
+      34
+    ],
+    [
+      "Lila",
+      33
+    ],
+    [
+      "Shadow",
+      33
+    ],
+    [
+      "Michael",
+      32
+    ]
+  ],
+  "problems": []
+}

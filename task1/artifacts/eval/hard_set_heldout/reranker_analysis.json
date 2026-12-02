@@ -1,0 +1,285 @@
+{
+ "paired_items": 45,
+ "candidates": [
+  "gte-reranker-modernbert-base"
+ ],
+ "alpha": 0.05,
+ "recall": {
+  "bge-reranker-base (today)/original/@1": {
+   "recall": 0.778,
+   "ci95": [
+    0.637,
+    0.875
+   ]
+  },
+  "bge-reranker-base (today)/original/@3": {
+   "recall": 0.933,
+   "ci95": [
+    0.821,
+    0.977
+   ]
+  },
+  "bge-reranker-base (today)/original/@5": {
+   "recall": 0.956,
+   "ci95": [
+    0.852,
+    0.988
+   ]
+  },
+  "bge-reranker-base (today)/reworded/@1": {
+   "recall": 0.244,
+   "ci95": [
+    0.142,
+    0.387
+   ]
+  },
+  "bge-reranker-base (today)/reworded/@3": {
+   "recall": 0.467,
+   "ci95": [
+    0.329,
+    0.609
+   ]
+  },
+  "bge-reranker-base (today)/reworded/@5": {
+   "recall": 0.556,
+   "ci95": [
+    0.412,
+    0.691
+   ]
+  },
+  "bge-reranker-base (today)/no_name/@1": {
+   "recall": 0.089,
+   "ci95": [
+    0.035,
+    0.207
+   ]
+  },
+  "bge-reranker-base (today)/no_name/@3": {
+   "recall": 0.222,
+   "ci95": [
+    0.125,
+    0.363
+   ]
+  },
+  "bge-reranker-base (today)/no_name/@5": {
+   "recall": 0.289,
+   "ci95": [
+    0.177,
+    0.434
+   ]
+  },
+  "gte-reranker-modernbert-base/original/@1": {
+   "recall": 0.911,
+   "ci95": [
+    0.793,
+    0.965
+   ]
+  },
+  "gte-reranker-modernbert-base/original/@3": {
+   "recall": 0.956,
+   "ci95": [
+    0.852,
+    0.988
+   ]
+  },
+  "gte-reranker-modernbert-base/original/@5": {
+   "recall": 0.978,
+   "ci95": [
+    0.884,
+    0.996
+   ]
+  },
+  "gte-reranker-modernbert-base/reworded/@1": {
+   "recall": 0.756,
+   "ci95": [
+    0.613,
+    0.858
+   ]
+  },
+  "gte-reranker-modernbert-base/reworded/@3": {
+   "recall": 0.889,
+   "ci95": [
+    0.765,
+    0.952
+   ]
+  },
+  "gte-reranker-modernbert-base/reworded/@5": {
+   "recall": 0.889,
+   "ci95": [
+    0.765,
+    0.952
+   ]
+  },
+  "gte-reranker-modernbert-base/no_name/@1": {
+   "recall": 0.422,
+   "ci95": [
+    0.29,
+    0.567
+   ]
+  },
+  "gte-reranker-modernbert-base/no_name/@3": {
+   "recall": 0.6,
+   "ci95": [
+    0.455,
+    0.73
+   ]
+  },
+  "gte-reranker-modernbert-base/no_name/@5": {
+   "recall": 0.667,
+   "ci95": [
+    0.521,
+    0.786
+   ]
+  }
+ },
+ "decision": {
+  "gte-reranker-modernbert-base": {
+   "pooled_hard_gain": 0.356,
+   "pooled_p": 0.0,
+   "base_only": 0,
+   "new_only": 32,
+   "original_drop": -0.022,
+   "per_phrasing_tests": {
+    "original": {
+     "first_only": 0,
+     "second_only": 1,
+     "p": 1.0
+    },
+    "reworded": {
+     "first_only": 0,
+     "second_only": 15,
+     "p": 6e-05
+    },
+    "no_name": {
+     "first_only": 0,
+     "second_only": 17,
+     "p": 2e-05
+    }
+   },
+   "ms_per_passage": 7.69,
+   "adopt": true
+  }
+ },
+ "winner": "gte-reranker-modernbert-base",
+ "prompt": {
+  "bge-reranker-base (today), top 4 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.978,
+    "median_tokens": 1691
+   },
+   "reworded": {
+    "gold_in_prompt": 0.689,
+    "median_tokens": 2005
+   },
+   "no_name": {
+    "gold_in_prompt": 0.444,
+    "median_tokens": 1885
+   }
+  },
+  "bge-reranker-base (today), top 2 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.933,
+    "median_tokens": 949
+   },
+   "reworded": {
+    "gold_in_prompt": 0.511,
+    "median_tokens": 1071
+   },
+   "no_name": {
+    "gold_in_prompt": 0.356,
+    "median_tokens": 1021
+   }
+  },
+  "gte-reranker-modernbert-base, top 4 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.956,
+    "median_tokens": 1630
+   },
+   "reworded": {
+    "gold_in_prompt": 0.933,
+    "median_tokens": 1874
+   },
+   "no_name": {
+    "gold_in_prompt": 0.756,
+    "median_tokens": 1973
+   }
+  },
+  "gte-reranker-modernbert-base, top 2 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.956,
+    "median_tokens": 885
+   },
+   "reworded": {
+    "gold_in_prompt": 0.844,
+    "median_tokens": 871
+   },
+   "no_name": {
+    "gold_in_prompt": 0.711,
+    "median_tokens": 980
+   }
+  }
+ },
+ "union": {},
+ "false_premise": {},
+ "gate": {
+  "bge-reranker-base (today)": {
+   "original": {
+    "top1_story_right": 0.933,
+    "gap>=2": {
+     "fires": 0.822,
+     "precision": 1.0,
+     "n": 37
+    }
+   },
+   "reworded": {
+    "top1_story_right": 0.622,
+    "gap>=2": {
+     "fires": 0.422,
+     "precision": 1.0,
+     "n": 19
+    }
+   },
+   "no_name": {
+    "top1_story_right": 0.4,
+    "gap>=2": {
+     "fires": 0.333,
+     "precision": 0.667,
+     "n": 15
+    }
+   }
+  },
+  "gte-reranker-modernbert-base": {
+   "original": {
+    "top1_story_right": 0.956,
+    "gap>=2": {
+     "fires": 0.089,
+     "precision": 1.0,
+     "n": 4
+    }
+   },
+   "reworded": {
+    "top1_story_right": 0.911,
+    "gap>=2": {
+     "fires": 0.0,
+     "precision": null,
+     "n": 0
+    }
+   },
+   "no_name": {
+    "top1_story_right": 0.889,
+    "gap>=2": {
+     "fires": 0.0,
+     "precision": null,
+     "n": 0
+    }
+   }
+  }
+ },
+ "cost": {
+  "gte-reranker-modernbert-base": {
+   "ms_per_passage": 7.69,
+   "ms_per_54_passages": 415,
+   "peak_vram_gb": 0.7
+  }
+ }
+}

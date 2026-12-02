@@ -1,0 +1,522 @@
+{
+  "input": "artifacts/dataset/stories_clean.jsonl",
+  "boundary_mode": {
+    "boundary": "shift",
+    "shift_model": "minishlab/potion-base-8M",
+    "min_frac": 0.5
+  },
+  "chunk_sweep": [
+    {
+      "boundary": "shift",
+      "target": 128,
+      "overlap": 24,
+      "hard_max": 400,
+      "total_chunks": 14345,
+      "chunks_per_story": {
+        "n": 999,
+        "mean": 14.4,
+        "min": 1,
+        "p5": 2,
+        "p25": 12,
+        "median": 14,
+        "p75": 17,
+        "p95": 24,
+        "p99": 32,
+        "max": 44
+      },
+      "body_tokens": {
+        "n": 14345,
+        "mean": 89.1,
+        "min": 24,
+        "p5": 60,
+        "p25": 73,
+        "median": 86,
+        "p75": 105,
+        "p95": 123,
+        "p99": 127,
+        "max": 156
+      },
+      "max_input_tokens": {
+        "all-MiniLM-L6-v2": 173,
+        "bge-small-en-v1.5": 173,
+        "bge-base-en-v1.5": 173,
+        "e5-base-v2": 175,
+        "nomic-embed-text-v1.5": 177,
+        "Qwen3-Embedding-0.6B": 176
+      },
+      "overflowing_chunks": {
+        "all-MiniLM-L6-v2": 0,
+        "bge-small-en-v1.5": 0,
+        "bge-base-en-v1.5": 0,
+        "e5-base-v2": 0,
+        "nomic-embed-text-v1.5": 0,
+        "Qwen3-Embedding-0.6B": 0
+      },
+      "boundary_metrics": {
+        "sharp_shifts": 2901,
+        "sharp_shifts_on_boundary": 2258,
+        "pct_sharp_on_boundary": 77.8,
+        "pct_expected_by_chance": 77.1,
+        "mean_weakest_link_inside_chunk": 0.456,
+        "mean_similarity_at_cuts": 0.474,
+        "mid_paragraph_cuts": 53
+      },
+      "integrity": {
+        "chunks_ending_mid_sentence": [],
+        "chunks_starting_mid_sentence": [],
+        "boundaries_with_sentence_overlap": 3778,
+        "boundaries_without_overlap": 9562
+      }
+    },
+    {
+      "boundary": "shift",
+      "target": 192,
+      "overlap": 32,
+      "hard_max": 400,
+      "total_chunks": 9061,
+      "chunks_per_story": {
+        "n": 999,
+        "mean": 9.1,
+        "min": 1,
+        "p5": 1,
+        "p25": 7,
+        "median": 9,
+        "p75": 11,
+        "p95": 15,
+        "p99": 21,
+        "max": 30
+      },
+      "body_tokens": {
+        "n": 9061,
+        "mean": 145.5,
+        "min": 48,
+        "p5": 98,
+        "p25": 128,
+        "median": 148,
+        "p75": 166,
+        "p95": 185,
+        "p99": 190,
+        "max": 233
+      },
+      "max_input_tokens": {
+        "all-MiniLM-L6-v2": 263,
+        "bge-small-en-v1.5": 263,
+        "bge-base-en-v1.5": 263,
+        "e5-base-v2": 265,
+        "nomic-embed-text-v1.5": 267,
+        "Qwen3-Embedding-0.6B": 262
+      },
+      "overflowing_chunks": {
+        "all-MiniLM-L6-v2": 1,
+        "bge-small-en-v1.5": 0,
+        "bge-base-en-v1.5": 0,
+        "e5-base-v2": 0,
+        "nomic-embed-text-v1.5": 0,
+        "Qwen3-Embedding-0.6B": 0
+      },
+      "boundary_metrics": {
+        "sharp_shifts": 2901,
+        "sharp_shifts_on_boundary": 1511,
+        "pct_sharp_on_boundary": 52.1,
+        "pct_expected_by_chance": 47.1,
+        "mean_weakest_link_inside_chunk": 0.465,
+        "mean_similarity_at_cuts": 0.467,
+        "mid_paragraph_cuts": 0
+      },
+      "integrity": {
+        "chunks_ending_mid_sentence": [
+          "216737_07"
+        ],
+        "chunks_starting_mid_sentence": [],
+        "boundaries_with_sentence_overlap": 4746,
+        "boundaries_without_overlap": 3313
+      }
+    },
+    {
+      "boundary": "shift",
+      "target": 256,
+      "overlap": 48,
+      "hard_max": 400,
+      "total_chunks": 7037,
+      "chunks_per_story": {
+        "n": 999,
+        "mean": 7.0,
+        "min": 1,
+        "p5": 1,
+        "p25": 6,
+        "median": 7,
+        "p75": 8,
+        "p95": 12,
+        "p99": 16,
+        "max": 22
+      },
+      "body_tokens": {
+        "n": 7037,
+        "mean": 194.6,
+        "min": 64,
+        "p5": 133,
+        "p25": 172,
+        "median": 197,
+        "p75": 221,
+        "p95": 245,
+        "p99": 251,
+        "max": 297
+      },
+      "max_input_tokens": {
+        "all-MiniLM-L6-v2": 318,
+        "bge-small-en-v1.5": 318,
+        "bge-base-en-v1.5": 318,
+        "e5-base-v2": 320,
+        "nomic-embed-text-v1.5": 322,
+        "Qwen3-Embedding-0.6B": 327
+      },
+      "overflowing_chunks": {
+        "all-MiniLM-L6-v2": 536,
+        "bge-small-en-v1.5": 0,
+        "bge-base-en-v1.5": 0,
+        "e5-base-v2": 0,
+        "nomic-embed-text-v1.5": 0,
+        "Qwen3-Embedding-0.6B": 0
+      },
+      "boundary_metrics": {
+        "sharp_shifts": 2901,
+        "sharp_shifts_on_boundary": 1354,
+        "pct_sharp_on_boundary": 46.7,
+        "pct_expected_by_chance": 35.3,
+        "mean_weakest_link_inside_chunk": 0.449,
+        "mean_similarity_at_cuts": 0.453,
+        "mid_paragraph_cuts": 0
+      },
+      "integrity": {
+        "chunks_ending_mid_sentence": [
+          "216737_05"
+        ],
+        "chunks_starting_mid_sentence": [],
+        "boundaries_with_sentence_overlap": 4953,
+        "boundaries_without_overlap": 1083
+      }
+    },
+    {
+      "boundary": "shift",
+      "target": 384,
+      "overlap": 64,
+      "hard_max": 576,
+      "total_chunks": 4762,
+      "chunks_per_story": {
+        "n": 999,
+        "mean": 4.8,
+        "min": 1,
+        "p5": 1,
+        "p25": 4,
+        "median": 5,
+        "p75": 6,
+        "p95": 8,
+        "p99": 11,
+        "max": 16
+      },
+      "body_tokens": {
+        "n": 4762,
+        "mean": 282.8,
+        "min": 94,
+        "p5": 180,
+        "p25": 246,
+        "median": 287,
+        "p75": 330,
+        "p95": 367,
+        "p99": 376,
+        "max": 448
+      },
+      "max_input_tokens": {
+        "all-MiniLM-L6-v2": 458,
+        "bge-small-en-v1.5": 458,
+        "bge-base-en-v1.5": 458,
+        "e5-base-v2": 460,
+        "nomic-embed-text-v1.5": 462,
+        "Qwen3-Embedding-0.6B": 463
+      },
+      "overflowing_chunks": {
+        "all-MiniLM-L6-v2": 3675,
+        "bge-small-en-v1.5": 0,
+        "bge-base-en-v1.5": 0,
+        "e5-base-v2": 0,
+        "nomic-embed-text-v1.5": 0,
+        "Qwen3-Embedding-0.6B": 0
+      },
+      "boundary_metrics": {
+        "sharp_shifts": 2901,
+        "sharp_shifts_on_boundary": 1143,
+        "pct_sharp_on_boundary": 39.4,
+        "pct_expected_by_chance": 22.0,
+        "mean_weakest_link_inside_chunk": 0.411,
+        "mean_similarity_at_cuts": 0.422,
+        "mid_paragraph_cuts": 0
+      },
+      "integrity": {
+        "chunks_ending_mid_sentence": [],
+        "chunks_starting_mid_sentence": [],
+        "boundaries_with_sentence_overlap": 3048,
+        "boundaries_without_overlap": 713
+      }
+    },
+    {
+      "boundary": "shift",
+      "target": 512,
+      "overlap": 64,
+      "hard_max": 768,
+      "total_chunks": 3624,
+      "chunks_per_story": {
+        "n": 999,
+        "mean": 3.6,
+        "min": 1,
+        "p5": 1,
+        "p25": 3,
+        "median": 4,
+        "p75": 4,
+        "p95": 6,
+        "p99": 8,
+        "max": 11
+      },
+      "body_tokens": {
+        "n": 3624,
+        "mean": 358.4,
+        "min": 94,
+        "p5": 196,
+        "p25": 302,
+        "median": 358,
+        "p75": 429,
+        "p95": 488,
+        "p99": 501,
+        "max": 600
+      },
+      "max_input_tokens": {
+        "all-MiniLM-L6-v2": 612,
+        "bge-small-en-v1.5": 612,
+        "bge-base-en-v1.5": 612,
+        "e5-base-v2": 614,
+        "nomic-embed-text-v1.5": 616,
+        "Qwen3-Embedding-0.6B": 613
+      },
+      "overflowing_chunks": {
+        "all-MiniLM-L6-v2": 3278,
+        "bge-small-en-v1.5": 59,
+        "bge-base-en-v1.5": 59,
+        "e5-base-v2": 80,
+        "nomic-embed-text-v1.5": 0,
+        "Qwen3-Embedding-0.6B": 0
+      },
+      "boundary_metrics": {
+        "sharp_shifts": 2901,
+        "sharp_shifts_on_boundary": 1036,
+        "pct_sharp_on_boundary": 35.7,
+        "pct_expected_by_chance": 15.4,
+        "mean_weakest_link_inside_chunk": 0.385,
+        "mean_similarity_at_cuts": 0.401,
+        "mid_paragraph_cuts": 0
+      },
+      "integrity": {
+        "chunks_ending_mid_sentence": [
+          "216737_02"
+        ],
+        "chunks_starting_mid_sentence": [],
+        "boundaries_with_sentence_overlap": 2064,
+        "boundaries_without_overlap": 559
+      }
+    }
+  ],
+  "selected": {
+    "boundary": "shift",
+    "target": 256,
+    "overlap": 48,
+    "hard_max": 400,
+    "total_chunks": 7037,
+    "chunks_per_story": {
+      "n": 999,
+      "mean": 7.0,
+      "min": 1,
+      "p5": 1,
+      "p25": 6,
+      "median": 7,
+      "p75": 8,
+      "p95": 12,
+      "p99": 16,
+      "max": 22
+    },
+    "body_tokens": {
+      "n": 7037,
+      "mean": 194.6,
+      "min": 64,
+      "p5": 133,
+      "p25": 172,
+      "median": 197,
+      "p75": 221,
+      "p95": 245,
+      "p99": 251,
+      "max": 297
+    },
+    "max_input_tokens": {
+      "all-MiniLM-L6-v2": 318,
+      "bge-small-en-v1.5": 318,
+      "bge-base-en-v1.5": 318,
+      "e5-base-v2": 320,
+      "nomic-embed-text-v1.5": 322,
+      "Qwen3-Embedding-0.6B": 327
+    },
+    "overflowing_chunks": {
+      "all-MiniLM-L6-v2": 536,
+      "bge-small-en-v1.5": 0,
+      "bge-base-en-v1.5": 0,
+      "e5-base-v2": 0,
+      "nomic-embed-text-v1.5": 0,
+      "Qwen3-Embedding-0.6B": 0
+    },
+    "boundary_metrics": {
+      "sharp_shifts": 2901,
+      "sharp_shifts_on_boundary": 1354,
+      "pct_sharp_on_boundary": 46.7,
+      "pct_expected_by_chance": 35.3,
+      "mean_weakest_link_inside_chunk": 0.449,
+      "mean_similarity_at_cuts": 0.453,
+      "mid_paragraph_cuts": 0
+    },
+    "integrity": {
+      "chunks_ending_mid_sentence": [
+        "216737_05"
+      ],
+      "chunks_starting_mid_sentence": [],
+      "boundaries_with_sentence_overlap": 4953,
+      "boundaries_without_overlap": 1083
+    },
+    "uncovered_paragraphs": 0
+  },
+  "comparison": {
+    "shift": {
+      "boundary": "shift",
+      "target": 256,
+      "overlap": 48,
+      "hard_max": 400,
+      "total_chunks": 7037,
+      "chunks_per_story": {
+        "n": 999,
+        "mean": 7.0,
+        "min": 1,
+        "p5": 1,
+        "p25": 6,
+        "median": 7,
+        "p75": 8,
+        "p95": 12,
+        "p99": 16,
+        "max": 22
+      },
+      "body_tokens": {
+        "n": 7037,
+        "mean": 194.6,
+        "min": 64,
+        "p5": 133,
+        "p25": 172,
+        "median": 197,
+        "p75": 221,
+        "p95": 245,
+        "p99": 251,
+        "max": 297
+      },
+      "max_input_tokens": {
+        "all-MiniLM-L6-v2": 318,
+        "bge-small-en-v1.5": 318,
+        "bge-base-en-v1.5": 318,
+        "e5-base-v2": 320,
+        "nomic-embed-text-v1.5": 322,
+        "Qwen3-Embedding-0.6B": 327
+      },
+      "overflowing_chunks": {
+        "all-MiniLM-L6-v2": 536,
+        "bge-small-en-v1.5": 0,
+        "bge-base-en-v1.5": 0,
+        "e5-base-v2": 0,
+        "nomic-embed-text-v1.5": 0,
+        "Qwen3-Embedding-0.6B": 0
+      },
+      "boundary_metrics": {
+        "sharp_shifts": 2901,
+        "sharp_shifts_on_boundary": 1354,
+        "pct_sharp_on_boundary": 46.7,
+        "pct_expected_by_chance": 35.3,
+        "mean_weakest_link_inside_chunk": 0.449,
+        "mean_similarity_at_cuts": 0.453,
+        "mid_paragraph_cuts": 0
+      },
+      "integrity": {
+        "chunks_ending_mid_sentence": [
+          "216737_05"
+        ],
+        "chunks_starting_mid_sentence": [],
+        "boundaries_with_sentence_overlap": 4953,
+        "boundaries_without_overlap": 1083
+      },
+      "uncovered_paragraphs": 0
+    },
+    "greedy": {
+      "boundary": "greedy",
+      "target": 256,
+      "overlap": 48,
+      "hard_max": 400,
+      "total_chunks": 6643,
+      "chunks_per_story": {
+        "n": 999,
+        "mean": 6.6,
+        "min": 1,
+        "p5": 1,
+        "p25": 5,
+        "median": 7,
+        "p75": 8,
+        "p95": 11,
+        "p99": 16,
+        "max": 21
+      },
+      "body_tokens": {
+        "n": 6643,
+        "mean": 204.5,
+        "min": 64,
+        "p5": 128,
+        "p25": 188,
+        "median": 212,
+        "p75": 232,
+        "p95": 248,
+        "p99": 252,
+        "max": 297
+      },
+      "max_input_tokens": {
+        "all-MiniLM-L6-v2": 318,
+        "bge-small-en-v1.5": 318,
+        "bge-base-en-v1.5": 318,
+        "e5-base-v2": 320,
+        "nomic-embed-text-v1.5": 322,
+        "Qwen3-Embedding-0.6B": 327
+      },
+      "overflowing_chunks": {
+        "all-MiniLM-L6-v2": 815,
+        "bge-small-en-v1.5": 0,
+        "bge-base-en-v1.5": 0,
+        "e5-base-v2": 0,
+        "nomic-embed-text-v1.5": 0,
+        "Qwen3-Embedding-0.6B": 0
+      },
+      "boundary_metrics": {
+        "sharp_shifts": 2901,
+        "sharp_shifts_on_boundary": 876,
+        "pct_sharp_on_boundary": 30.2,
+        "pct_expected_by_chance": 33.0,
+        "mean_weakest_link_inside_chunk": 0.429,
+        "mean_similarity_at_cuts": 0.478,
+        "mid_paragraph_cuts": 0
+      },
+      "integrity": {
+        "chunks_ending_mid_sentence": [
+          "216737_05"
+        ],
+        "chunks_starting_mid_sentence": [],
+        "boundaries_with_sentence_overlap": 4625,
+        "boundaries_without_overlap": 1017
+      }
+    }
+  }
+}

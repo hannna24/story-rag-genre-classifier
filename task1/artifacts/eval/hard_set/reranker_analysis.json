@@ -1,0 +1,673 @@
+{
+ "paired_items": 61,
+ "candidates": [
+  "bge-reranker-v2-m3",
+  "gte-reranker-modernbert-base",
+  "Qwen3-Reranker-0.6B"
+ ],
+ "alpha": 0.016666666666666666,
+ "recall": {
+  "bge-reranker-base (today)/original/@1": {
+   "recall": 0.721,
+   "ci95": [
+    0.598,
+    0.818
+   ]
+  },
+  "bge-reranker-base (today)/original/@3": {
+   "recall": 0.918,
+   "ci95": [
+    0.822,
+    0.964
+   ]
+  },
+  "bge-reranker-base (today)/original/@5": {
+   "recall": 0.984,
+   "ci95": [
+    0.913,
+    0.997
+   ]
+  },
+  "bge-reranker-base (today)/reworded/@1": {
+   "recall": 0.262,
+   "ci95": [
+    0.168,
+    0.384
+   ]
+  },
+  "bge-reranker-base (today)/reworded/@3": {
+   "recall": 0.459,
+   "ci95": [
+    0.34,
+    0.583
+   ]
+  },
+  "bge-reranker-base (today)/reworded/@5": {
+   "recall": 0.574,
+   "ci95": [
+    0.449,
+    0.69
+   ]
+  },
+  "bge-reranker-base (today)/no_name/@1": {
+   "recall": 0.148,
+   "ci95": [
+    0.08,
+    0.257
+   ]
+  },
+  "bge-reranker-base (today)/no_name/@3": {
+   "recall": 0.279,
+   "ci95": [
+    0.182,
+    0.402
+   ]
+  },
+  "bge-reranker-base (today)/no_name/@5": {
+   "recall": 0.361,
+   "ci95": [
+    0.252,
+    0.486
+   ]
+  },
+  "bge-reranker-v2-m3/original/@1": {
+   "recall": 0.967,
+   "ci95": [
+    0.888,
+    0.991
+   ]
+  },
+  "bge-reranker-v2-m3/original/@3": {
+   "recall": 0.984,
+   "ci95": [
+    0.913,
+    0.997
+   ]
+  },
+  "bge-reranker-v2-m3/original/@5": {
+   "recall": 0.984,
+   "ci95": [
+    0.913,
+    0.997
+   ]
+  },
+  "bge-reranker-v2-m3/reworded/@1": {
+   "recall": 0.59,
+   "ci95": [
+    0.465,
+    0.705
+   ]
+  },
+  "bge-reranker-v2-m3/reworded/@3": {
+   "recall": 0.738,
+   "ci95": [
+    0.616,
+    0.832
+   ]
+  },
+  "bge-reranker-v2-m3/reworded/@5": {
+   "recall": 0.754,
+   "ci95": [
+    0.633,
+    0.845
+   ]
+  },
+  "bge-reranker-v2-m3/no_name/@1": {
+   "recall": 0.344,
+   "ci95": [
+    0.237,
+    0.47
+   ]
+  },
+  "bge-reranker-v2-m3/no_name/@3": {
+   "recall": 0.508,
+   "ci95": [
+    0.386,
+    0.629
+   ]
+  },
+  "bge-reranker-v2-m3/no_name/@5": {
+   "recall": 0.574,
+   "ci95": [
+    0.449,
+    0.69
+   ]
+  },
+  "gte-reranker-modernbert-base/original/@1": {
+   "recall": 0.918,
+   "ci95": [
+    0.822,
+    0.964
+   ]
+  },
+  "gte-reranker-modernbert-base/original/@3": {
+   "recall": 0.951,
+   "ci95": [
+    0.865,
+    0.983
+   ]
+  },
+  "gte-reranker-modernbert-base/original/@5": {
+   "recall": 0.984,
+   "ci95": [
+    0.913,
+    0.997
+   ]
+  },
+  "gte-reranker-modernbert-base/reworded/@1": {
+   "recall": 0.672,
+   "ci95": [
+    0.547,
+    0.777
+   ]
+  },
+  "gte-reranker-modernbert-base/reworded/@3": {
+   "recall": 0.738,
+   "ci95": [
+    0.616,
+    0.832
+   ]
+  },
+  "gte-reranker-modernbert-base/reworded/@5": {
+   "recall": 0.77,
+   "ci95": [
+    0.651,
+    0.858
+   ]
+  },
+  "gte-reranker-modernbert-base/no_name/@1": {
+   "recall": 0.541,
+   "ci95": [
+    0.417,
+    0.66
+   ]
+  },
+  "gte-reranker-modernbert-base/no_name/@3": {
+   "recall": 0.689,
+   "ci95": [
+    0.564,
+    0.791
+   ]
+  },
+  "gte-reranker-modernbert-base/no_name/@5": {
+   "recall": 0.738,
+   "ci95": [
+    0.616,
+    0.832
+   ]
+  },
+  "Qwen3-Reranker-0.6B/original/@1": {
+   "recall": 0.803,
+   "ci95": [
+    0.687,
+    0.884
+   ]
+  },
+  "Qwen3-Reranker-0.6B/original/@3": {
+   "recall": 0.918,
+   "ci95": [
+    0.822,
+    0.964
+   ]
+  },
+  "Qwen3-Reranker-0.6B/original/@5": {
+   "recall": 0.951,
+   "ci95": [
+    0.865,
+    0.983
+   ]
+  },
+  "Qwen3-Reranker-0.6B/reworded/@1": {
+   "recall": 0.59,
+   "ci95": [
+    0.465,
+    0.705
+   ]
+  },
+  "Qwen3-Reranker-0.6B/reworded/@3": {
+   "recall": 0.721,
+   "ci95": [
+    0.598,
+    0.818
+   ]
+  },
+  "Qwen3-Reranker-0.6B/reworded/@5": {
+   "recall": 0.77,
+   "ci95": [
+    0.651,
+    0.858
+   ]
+  },
+  "Qwen3-Reranker-0.6B/no_name/@1": {
+   "recall": 0.508,
+   "ci95": [
+    0.386,
+    0.629
+   ]
+  },
+  "Qwen3-Reranker-0.6B/no_name/@3": {
+   "recall": 0.672,
+   "ci95": [
+    0.547,
+    0.777
+   ]
+  },
+  "Qwen3-Reranker-0.6B/no_name/@5": {
+   "recall": 0.705,
+   "ci95": [
+    0.581,
+    0.804
+   ]
+  }
+ },
+ "decision": {
+  "bge-reranker-v2-m3": {
+   "pooled_hard_gain": 0.197,
+   "pooled_p": 0.0,
+   "base_only": 1,
+   "new_only": 25,
+   "original_drop": 0.0,
+   "per_phrasing_tests": {
+    "original": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "reworded": {
+     "first_only": 1,
+     "second_only": 12,
+     "p": 0.00342
+    },
+    "no_name": {
+     "first_only": 0,
+     "second_only": 13,
+     "p": 0.00024
+    }
+   },
+   "ms_per_passage": 13.0,
+   "adopt": true
+  },
+  "gte-reranker-modernbert-base": {
+   "pooled_hard_gain": 0.287,
+   "pooled_p": 0.0,
+   "base_only": 1,
+   "new_only": 36,
+   "original_drop": 0.0,
+   "per_phrasing_tests": {
+    "original": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "reworded": {
+     "first_only": 1,
+     "second_only": 13,
+     "p": 0.00183
+    },
+    "no_name": {
+     "first_only": 0,
+     "second_only": 23,
+     "p": 0.0
+    }
+   },
+   "ms_per_passage": 8.18,
+   "adopt": true
+  },
+  "Qwen3-Reranker-0.6B": {
+   "pooled_hard_gain": 0.27,
+   "pooled_p": 0.0,
+   "base_only": 1,
+   "new_only": 34,
+   "original_drop": 0.033,
+   "per_phrasing_tests": {
+    "original": {
+     "first_only": 2,
+     "second_only": 0,
+     "p": 0.5
+    },
+    "reworded": {
+     "first_only": 1,
+     "second_only": 13,
+     "p": 0.00183
+    },
+    "no_name": {
+     "first_only": 0,
+     "second_only": 21,
+     "p": 0.0
+    }
+   },
+   "ms_per_passage": 36.88,
+   "adopt": false
+  }
+ },
+ "winner": "gte-reranker-modernbert-base",
+ "prompt": {
+  "bge-reranker-base (today), top 4 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.951,
+    "median_tokens": 1829
+   },
+   "reworded": {
+    "gold_in_prompt": 0.557,
+    "median_tokens": 2092
+   },
+   "no_name": {
+    "gold_in_prompt": 0.525,
+    "median_tokens": 2099
+   }
+  },
+  "bge-reranker-base (today), top 2 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.902,
+    "median_tokens": 993
+   },
+   "reworded": {
+    "gold_in_prompt": 0.459,
+    "median_tokens": 1070
+   },
+   "no_name": {
+    "gold_in_prompt": 0.361,
+    "median_tokens": 1165
+   }
+  },
+  "bge-reranker-v2-m3, top 4 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.984,
+    "median_tokens": 1780
+   },
+   "reworded": {
+    "gold_in_prompt": 0.82,
+    "median_tokens": 1964
+   },
+   "no_name": {
+    "gold_in_prompt": 0.721,
+    "median_tokens": 2020
+   }
+  },
+  "bge-reranker-v2-m3, top 2 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.984,
+    "median_tokens": 954
+   },
+   "reworded": {
+    "gold_in_prompt": 0.77,
+    "median_tokens": 1042
+   },
+   "no_name": {
+    "gold_in_prompt": 0.607,
+    "median_tokens": 1083
+   }
+  },
+  "gte-reranker-modernbert-base, top 4 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.984,
+    "median_tokens": 1727
+   },
+   "reworded": {
+    "gold_in_prompt": 0.82,
+    "median_tokens": 2015
+   },
+   "no_name": {
+    "gold_in_prompt": 0.869,
+    "median_tokens": 1997
+   }
+  },
+  "gte-reranker-modernbert-base, top 2 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.967,
+    "median_tokens": 902
+   },
+   "reworded": {
+    "gold_in_prompt": 0.77,
+    "median_tokens": 1077
+   },
+   "no_name": {
+    "gold_in_prompt": 0.689,
+    "median_tokens": 1078
+   }
+  },
+  "Qwen3-Reranker-0.6B, top 4 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.967,
+    "median_tokens": 1910
+   },
+   "reworded": {
+    "gold_in_prompt": 0.803,
+    "median_tokens": 2040
+   },
+   "no_name": {
+    "gold_in_prompt": 0.77,
+    "median_tokens": 2098
+   }
+  },
+  "Qwen3-Reranker-0.6B, top 2 ± 1": {
+   "original": {
+    "gold_in_prompt": 0.902,
+    "median_tokens": 1052
+   },
+   "reworded": {
+    "gold_in_prompt": 0.721,
+    "median_tokens": 1082
+   },
+   "no_name": {
+    "gold_in_prompt": 0.738,
+    "median_tokens": 1132
+   }
+  }
+ },
+ "union": {
+  "bge-reranker-base (today)/original": {
+   "recall@5": 0.967,
+   "gold_in_candidates": 1.0,
+   "n": 61
+  },
+  "bge-reranker-base (today)/reworded": {
+   "recall@5": 0.574,
+   "gold_in_candidates": 0.869,
+   "n": 61
+  },
+  "bge-reranker-base (today)/no_name": {
+   "recall@5": 0.361,
+   "gold_in_candidates": 0.934,
+   "n": 61
+  },
+  "bge-reranker-v2-m3/original": {
+   "recall@5": 1.0,
+   "gold_in_candidates": 1.0,
+   "n": 61
+  },
+  "bge-reranker-v2-m3/reworded": {
+   "recall@5": 0.77,
+   "gold_in_candidates": 0.869,
+   "n": 61
+  },
+  "bge-reranker-v2-m3/no_name": {
+   "recall@5": 0.623,
+   "gold_in_candidates": 0.934,
+   "n": 61
+  },
+  "gte-reranker-modernbert-base/original": {
+   "recall@5": 1.0,
+   "gold_in_candidates": 1.0,
+   "n": 61
+  },
+  "gte-reranker-modernbert-base/reworded": {
+   "recall@5": 0.787,
+   "gold_in_candidates": 0.869,
+   "n": 61
+  },
+  "gte-reranker-modernbert-base/no_name": {
+   "recall@5": 0.852,
+   "gold_in_candidates": 0.934,
+   "n": 61
+  },
+  "Qwen3-Reranker-0.6B/original": {
+   "recall@5": 0.951,
+   "gold_in_candidates": 1.0,
+   "n": 61
+  },
+  "Qwen3-Reranker-0.6B/reworded": {
+   "recall@5": 0.787,
+   "gold_in_candidates": 0.869,
+   "n": 61
+  },
+  "Qwen3-Reranker-0.6B/no_name": {
+   "recall@5": 0.787,
+   "gold_in_candidates": 0.934,
+   "n": 61
+  }
+ },
+ "false_premise": {
+  "bge-reranker-base (today)": {
+   "n": 40,
+   "median_top_false_premise": 0.721,
+   "auroc_original_vs_false_premise": 0.825,
+   "auroc_reworded_vs_false_premise": 0.283,
+   "auroc_no_name_vs_false_premise": 0.22
+  },
+  "bge-reranker-v2-m3": {
+   "n": 40,
+   "median_top_false_premise": 0.831,
+   "auroc_original_vs_false_premise": 0.89,
+   "auroc_reworded_vs_false_premise": 0.465,
+   "auroc_no_name_vs_false_premise": 0.265
+  },
+  "gte-reranker-modernbert-base": {
+   "n": 40,
+   "median_top_false_premise": 0.888,
+   "auroc_original_vs_false_premise": 0.927,
+   "auroc_reworded_vs_false_premise": 0.43,
+   "auroc_no_name_vs_false_premise": 0.333
+  },
+  "Qwen3-Reranker-0.6B": {
+   "n": 40,
+   "median_top_false_premise": 0.774,
+   "auroc_original_vs_false_premise": 0.851,
+   "auroc_reworded_vs_false_premise": 0.576,
+   "auroc_no_name_vs_false_premise": 0.541
+  }
+ },
+ "gate": {
+  "bge-reranker-base (today)": {
+   "original": {
+    "top1_story_right": 0.836,
+    "gap>=2": {
+     "fires": 0.754,
+     "precision": 1.0,
+     "n": 46
+    }
+   },
+   "reworded": {
+    "top1_story_right": 0.508,
+    "gap>=2": {
+     "fires": 0.328,
+     "precision": 0.7,
+     "n": 20
+    }
+   },
+   "no_name": {
+    "top1_story_right": 0.508,
+    "gap>=2": {
+     "fires": 0.393,
+     "precision": 0.75,
+     "n": 24
+    }
+   }
+  },
+  "bge-reranker-v2-m3": {
+   "original": {
+    "top1_story_right": 0.984,
+    "gap>=2": {
+     "fires": 0.82,
+     "precision": 1.0,
+     "n": 50
+    }
+   },
+   "reworded": {
+    "top1_story_right": 0.738,
+    "gap>=2": {
+     "fires": 0.492,
+     "precision": 0.933,
+     "n": 30
+    }
+   },
+   "no_name": {
+    "top1_story_right": 0.754,
+    "gap>=2": {
+     "fires": 0.475,
+     "precision": 1.0,
+     "n": 29
+    }
+   }
+  },
+  "gte-reranker-modernbert-base": {
+   "original": {
+    "top1_story_right": 0.984,
+    "gap>=2": {
+     "fires": 0.082,
+     "precision": 1.0,
+     "n": 5
+    }
+   },
+   "reworded": {
+    "top1_story_right": 0.803,
+    "gap>=2": {
+     "fires": 0.0,
+     "precision": null,
+     "n": 0
+    }
+   },
+   "no_name": {
+    "top1_story_right": 0.803,
+    "gap>=2": {
+     "fires": 0.0,
+     "precision": null,
+     "n": 0
+    }
+   }
+  },
+  "Qwen3-Reranker-0.6B": {
+   "original": {
+    "top1_story_right": 0.918,
+    "gap>=2": {
+     "fires": 0.672,
+     "precision": 1.0,
+     "n": 41
+    }
+   },
+   "reworded": {
+    "top1_story_right": 0.705,
+    "gap>=2": {
+     "fires": 0.557,
+     "precision": 0.941,
+     "n": 34
+    }
+   },
+   "no_name": {
+    "top1_story_right": 0.754,
+    "gap>=2": {
+     "fires": 0.541,
+     "precision": 0.97,
+     "n": 33
+    }
+   }
+  }
+ },
+ "cost": {
+  "bge-reranker-v2-m3": {
+   "ms_per_passage": 13.0,
+   "ms_per_54_passages": 702,
+   "peak_vram_gb": 2.79
+  },
+  "gte-reranker-modernbert-base": {
+   "ms_per_passage": 8.18,
+   "ms_per_54_passages": 442,
+   "peak_vram_gb": 0.7
+  },
+  "Qwen3-Reranker-0.6B": {
+   "ms_per_passage": 36.88,
+   "ms_per_54_passages": 1992,
+   "peak_vram_gb": 1.68
+  }
+ }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "item": "l0036",
+    "reworded": "Why is Theodore so keen to tell the woman he is dating about his daughter's upcoming visit?",
+    "reworded_name": "Theodore",
+    "no_name": "During a walk with the librarian he has been seeing, why does the widowed former teacher excitedly announce that his daughter is visiting from college for a short stay?",
+    "false_premise": "Why does Max object so strongly to his widowed father dating the librarian?",
+    "false_premise_name": "Max",
+    "why_false": "Max and his sister both welcome the librarian with open arms when their father introduces her, and nobody in the family objects to the relationship.",
+    "note": ""
+  },
+  {
+    "item": "l0037",
+    "reworded": "Why did the reigning monarch order Amelia and her noble companion to travel to the capital?",
+    "reworded_name": "Amelia",
+    "no_name": "Why does the ruling monarch order a noble couple, who are being slandered by a vindictive rival, to travel to the capital?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0038",
+    "reworded": "Whom did Xander rope in to put his scheme into action?",
+    "reworded_name": "Xander",
+    "no_name": "In a futuristic perfect society, who gets recruited by the charismatic schemer plotting to topple its elderly rulers by wrecking the monorail?",
+    "false_premise": "How does Xander end up ruling the utopia after he overthrows its elders?",
+    "false_premise_name": "Xander",
+    "why_false": "Xander never takes power: he is defeated, and the council of elders stays in charge and introduces reforms after his defeat.",
+    "note": ""
+  },
+  {
+    "item": "l0039",
+    "reworded": "How did Alistair and his close friend stay so highly esteemed among the locals as they aged?",
+    "reworded_name": "Alistair",
+    "no_name": "How did the sage who gave up his obsessive hunt for ultimate truth and the wandering youth who befriended him stay so highly regarded by the locals into old age?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0040",
+    "reworded": "Which talisman did an enigmatic spellcaster give Amelia before she headed into the woods?",
+    "reworded_name": "Amelia",
+    "no_name": "What object did a secretive wizard hand to the young herbalist who unwittingly cursed a magical woodland by taking a pond lily's offering, before she set out for its colossal ancient tree?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0042",
+    "reworded": "Which clandestine group, whose leader is Malcolm Vore, has long been quietly striking the futuristic metropolis and its partners?",
+    "reworded_name": "Malcolm Vore",
+    "no_name": "Which clandestine group, run by a disillusioned former army tactician, has long been quietly striking an eco-friendly futuristic metropolis and its partners?",
+    "false_premise": "How does Malcolm Vore manage to slip away after his followers are crushed in the final battle?",
+    "false_premise_name": "Malcolm Vore",
+    "why_false": "Malcolm Vore does not escape: he is captured and brought to justice after his group's forces crumble and its weapon project is destroyed.",
+    "note": ""
+  },
+  {
+    "item": "l0043",
+    "reworded": "What does William urge his relatives to do about their clashing viewpoints?",
+    "reworded_name": "William",
+    "no_name": "After a stroll where he watched a mixed-background crowd of youngsters dancing in a nearby park, what does the elderly patriarch urge his middle-aged son and adult grandson to do about their quarrels?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0044",
+    "reworded": "What did Martha and her shipmates eventually learn about how the isle's earliest dwellers prepared for a future champion's coming?",
+    "reworded_name": "Martha",
+    "no_name": "Long after retiring on a remote isle, what did a steam-age flying-ship crew learn about how the isle's earliest people prepared for a champion destined to topple a despotic faction?",
+    "false_premise": "Why does Martha decide to destroy the ancient relic she finds in the hidden chamber?",
+    "false_premise_name": "Martha",
+    "why_false": "Martha does not destroy it: she activates the ancient artifact in the hidden chamber, and its beam of light turns the crew's ship into a super-powered vessel that lets them win.",
+    "note": ""
+  },
+  {
+    "item": "l0045",
+    "reworded": "What fresh peril will eventually confront Lily and her husband long after their wedding?",
+    "reworded_name": "Lily",
+    "no_name": "What fresh danger awaits the bakery-owning witch and her warlock husband, the pair who crushed a sinister cult, long after their wedding?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0047",
+    "reworded": "What kept drawing Alexander out to roam the rural landscape day after day?",
+    "reworded_name": "Alexander",
+    "no_name": "Why did the wiry recluse who is mesmerized by flickering silhouettes on his walls keep roaming the rural landscape for such long stretches?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": "The original adds 'instead of staying in a city', which the story never mentions; the questions keep only the part the gold paragraph answers (why he wandered the countryside: in pursuit of knowledge)."
+  }
+]

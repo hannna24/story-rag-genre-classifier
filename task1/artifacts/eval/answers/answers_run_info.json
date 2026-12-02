@@ -1,0 +1,67 @@
+{
+ "args": {
+  "stages": "hard,regression",
+  "index": "artifacts/index_shift",
+  "llm": "hf:Qwen/Qwen3.5-4B",
+  "cases": "task2/artifacts/qa_preservation/cases_40.jsonl",
+  "out_dir": "/kaggle/working/answers",
+  "k": 4,
+  "window": 1,
+  "seed": 42,
+  "limit": 0,
+  "smoke": false,
+  "shard": null,
+  "merge_shards": 0
+ },
+ "systems": {
+  "bge-reranker-base": "cross-encoder:BAAI/bge-reranker-base",
+  "gte-reranker-modernbert-base": "cross-encoder:Alibaba-NLP/gte-reranker-modernbert-base"
+ },
+ "n_questions": 358,
+ "by_type": {
+  "original": 106,
+  "reworded": 106,
+  "no_name": 106,
+  "false_premise": 40
+ },
+ "k": 4,
+ "window": 1,
+ "max_new_tokens": 200,
+ "regression": {
+  "bge-reranker-base": {
+   "n": 40,
+   "passed": 38,
+   "mem": {
+    "peak_vram_gb": 11.52,
+    "peak_ram_mb": 9224.8,
+    "gpus": 1
+   },
+   "seconds": 344
+  },
+  "gte-reranker-modernbert-base": {
+   "n": 40,
+   "passed": 36,
+   "mem": {
+    "peak_vram_gb": 11.44,
+    "peak_ram_mb": 9224.8,
+    "gpus": 1
+   },
+   "seconds": 364
+  }
+ },
+ "reranker_dtype": {
+  "bge-reranker-base": "fp16",
+  "gte-reranker-modernbert-base": "fp16"
+ },
+ "wall_s_this_run": 8417.8,
+ "hardware": {
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "gpu": "Tesla T4",
+  "peak_vram_gb": 11.44,
+  "transformers": "5.24.1",
+  "sentence_transformers": "6.3.0"
+ },
+ "llm_dtype": "torch.bfloat16"
+}

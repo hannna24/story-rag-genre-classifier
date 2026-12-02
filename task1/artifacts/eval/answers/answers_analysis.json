@@ -1,0 +1,498 @@
+{
+ "rule": {
+  "claim_min_gain": 0.1,
+  "claim_p": 0.05,
+  "original_max_drop": 0.05,
+  "regression_max_drop": 1,
+  "min_answered": 0.95,
+  "min_agreement": 0.85,
+  "min_repro": 0.95
+ },
+ "answered": {
+  "bge-reranker-base": 358,
+  "gte-reranker-modernbert-base": 358
+ },
+ "errors": {
+  "bge-reranker-base": 0,
+  "gte-reranker-modernbert-base": 0
+ },
+ "n_questions": 358,
+ "graded": {
+  "bge-reranker-base": 358,
+  "gte-reranker-modernbert-base": 358
+ },
+ "answered_rate": 1.0,
+ "correct": {
+  "original": {
+   "n": 106,
+   "bge": 98,
+   "gte": 100,
+   "bge_rate": 0.9245283018867925,
+   "gte_rate": 0.9433962264150944,
+   "delta": 0.018867924528301886,
+   "bge_only": 1,
+   "gte_only": 3,
+   "p": 0.625
+  },
+  "reworded": {
+   "n": 106,
+   "bge": 61,
+   "gte": 85,
+   "bge_rate": 0.5754716981132075,
+   "gte_rate": 0.8018867924528302,
+   "delta": 0.22641509433962265,
+   "bge_only": 3,
+   "gte_only": 27,
+   "p": 1e-05
+  },
+  "no_name": {
+   "n": 106,
+   "bge": 46,
+   "gte": 78,
+   "bge_rate": 0.4339622641509434,
+   "gte_rate": 0.7358490566037735,
+   "delta": 0.3018867924528302,
+   "bge_only": 3,
+   "gte_only": 35,
+   "p": 0.0
+  },
+  "hard": {
+   "n": 212,
+   "bge": 107,
+   "gte": 163,
+   "bge_rate": 0.5047169811320755,
+   "gte_rate": 0.7688679245283019,
+   "delta": 0.2641509433962264,
+   "bge_only": 6,
+   "gte_only": 62,
+   "p": 0.0
+  }
+ },
+ "gold_in_prompt": {
+  "original": {
+   "n": 106,
+   "bge": 102,
+   "gte": 102,
+   "bge_rate": 0.9622641509433962,
+   "gte_rate": 0.9622641509433962,
+   "delta": 0.0,
+   "bge_only": 2,
+   "gte_only": 2,
+   "p": 1.0
+  },
+  "reworded": {
+   "n": 106,
+   "bge": 61,
+   "gte": 91,
+   "bge_rate": 0.5754716981132075,
+   "gte_rate": 0.8584905660377359,
+   "delta": 0.2830188679245283,
+   "bge_only": 1,
+   "gte_only": 31,
+   "p": 0.0
+  },
+  "no_name": {
+   "n": 106,
+   "bge": 48,
+   "gte": 83,
+   "bge_rate": 0.4528301886792453,
+   "gte_rate": 0.7830188679245284,
+   "delta": 0.330188679245283,
+   "bge_only": 2,
+   "gte_only": 37,
+   "p": 0.0
+  },
+  "hard": {
+   "n": 212,
+   "bge": 109,
+   "gte": 174,
+   "bge_rate": 0.5141509433962265,
+   "gte_rate": 0.8207547169811321,
+   "delta": 0.30660377358490565,
+   "bge_only": 3,
+   "gte_only": 68,
+   "p": 0.0
+  }
+ },
+ "gold_top5": {
+  "original": {
+   "n": 106,
+   "bge": 103,
+   "gte": 104,
+   "bge_rate": 0.9716981132075472,
+   "gte_rate": 0.9811320754716981,
+   "delta": 0.009433962264150943,
+   "bge_only": 0,
+   "gte_only": 1,
+   "p": 1.0
+  },
+  "reworded": {
+   "n": 106,
+   "bge": 60,
+   "gte": 87,
+   "bge_rate": 0.5660377358490566,
+   "gte_rate": 0.8207547169811321,
+   "delta": 0.25471698113207547,
+   "bge_only": 1,
+   "gte_only": 28,
+   "p": 0.0
+  },
+  "no_name": {
+   "n": 106,
+   "bge": 35,
+   "gte": 75,
+   "bge_rate": 0.330188679245283,
+   "gte_rate": 0.7075471698113207,
+   "delta": 0.37735849056603776,
+   "bge_only": 0,
+   "gte_only": 40,
+   "p": 0.0
+  },
+  "hard": {
+   "n": 212,
+   "bge": 95,
+   "gte": 162,
+   "bge_rate": 0.4481132075471698,
+   "gte_rate": 0.7641509433962265,
+   "delta": 0.3160377358490566,
+   "bge_only": 1,
+   "gte_only": 68,
+   "p": 0.0
+  }
+ },
+ "lenient": {
+  "original": {
+   "n": 106,
+   "bge": 102,
+   "gte": 104,
+   "bge_rate": 0.9622641509433962,
+   "gte_rate": 0.9811320754716981,
+   "delta": 0.018867924528301886,
+   "bge_only": 0,
+   "gte_only": 2,
+   "p": 0.5
+  },
+  "reworded": {
+   "n": 106,
+   "bge": 64,
+   "gte": 89,
+   "bge_rate": 0.6037735849056604,
+   "gte_rate": 0.839622641509434,
+   "delta": 0.2358490566037736,
+   "bge_only": 3,
+   "gte_only": 28,
+   "p": 0.0
+  },
+  "no_name": {
+   "n": 106,
+   "bge": 48,
+   "gte": 80,
+   "bge_rate": 0.4528301886792453,
+   "gte_rate": 0.7547169811320755,
+   "delta": 0.3018867924528302,
+   "bge_only": 3,
+   "gte_only": 35,
+   "p": 0.0
+  },
+  "hard": {
+   "n": 212,
+   "bge": 112,
+   "gte": 169,
+   "bge_rate": 0.5283018867924528,
+   "gte_rate": 0.7971698113207547,
+   "delta": 0.2688679245283019,
+   "bge_only": 6,
+   "gte_only": 63,
+   "p": 0.0
+  }
+ },
+ "by_split": {
+  "selection": {
+   "correct": {
+    "n": 122,
+    "bge": 59,
+    "gte": 92,
+    "bge_rate": 0.48360655737704916,
+    "gte_rate": 0.7540983606557377,
+    "delta": 0.27049180327868855,
+    "bge_only": 2,
+    "gte_only": 35,
+    "p": 0.0
+   },
+   "gold_in_prompt": {
+    "n": 122,
+    "bge": 60,
+    "gte": 99,
+    "bge_rate": 0.4918032786885246,
+    "gte_rate": 0.8114754098360656,
+    "delta": 0.319672131147541,
+    "bge_only": 3,
+    "gte_only": 42,
+    "p": 0.0
+   }
+  },
+  "held-out": {
+   "correct": {
+    "n": 90,
+    "bge": 48,
+    "gte": 71,
+    "bge_rate": 0.5333333333333333,
+    "gte_rate": 0.7888888888888889,
+    "delta": 0.25555555555555554,
+    "bge_only": 4,
+    "gte_only": 27,
+    "p": 3e-05
+   },
+   "gold_in_prompt": {
+    "n": 90,
+    "bge": 49,
+    "gte": 75,
+    "bge_rate": 0.5444444444444444,
+    "gte_rate": 0.8333333333333334,
+    "delta": 0.28888888888888886,
+    "bge_only": 0,
+    "gte_only": 26,
+    "p": 0.0
+   }
+  }
+ },
+ "labels": {
+  "bge-reranker-base|original": {
+   "n": 106,
+   "correct": 98,
+   "partly": 4,
+   "wrong": 1,
+   "not_found": 3,
+   "unsupported": 10
+  },
+  "bge-reranker-base|reworded": {
+   "n": 106,
+   "correct": 61,
+   "partly": 3,
+   "wrong": 9,
+   "not_found": 33,
+   "unsupported": 17
+  },
+  "bge-reranker-base|no_name": {
+   "n": 106,
+   "correct": 46,
+   "partly": 2,
+   "wrong": 7,
+   "not_found": 51,
+   "unsupported": 14
+  },
+  "gte-reranker-modernbert-base|original": {
+   "n": 106,
+   "correct": 100,
+   "partly": 4,
+   "wrong": 1,
+   "not_found": 1,
+   "unsupported": 13
+  },
+  "gte-reranker-modernbert-base|reworded": {
+   "n": 106,
+   "correct": 85,
+   "partly": 4,
+   "wrong": 7,
+   "not_found": 10,
+   "unsupported": 21
+  },
+  "gte-reranker-modernbert-base|no_name": {
+   "n": 106,
+   "correct": 78,
+   "partly": 2,
+   "wrong": 9,
+   "not_found": 17,
+   "unsupported": 12
+  }
+ },
+ "reader": {
+  "gold in prompt|bge-reranker-base": {
+   "n": 211,
+   "correct": 200,
+   "partly": 5,
+   "wrong": 1,
+   "not_found": 5,
+   "unsupported": 22
+  },
+  "gold in prompt|gte-reranker-modernbert-base": {
+   "n": 276,
+   "correct": 255,
+   "partly": 9,
+   "wrong": 2,
+   "not_found": 10,
+   "unsupported": 31
+  },
+  "gold in prompt|both": {
+   "n": 487,
+   "correct": 455,
+   "partly": 14,
+   "wrong": 3,
+   "not_found": 15,
+   "unsupported": 53
+  },
+  "gold missing|bge-reranker-base": {
+   "n": 107,
+   "correct": 5,
+   "partly": 4,
+   "wrong": 16,
+   "not_found": 82,
+   "unsupported": 19
+  },
+  "gold missing|gte-reranker-modernbert-base": {
+   "n": 42,
+   "correct": 8,
+   "partly": 1,
+   "wrong": 15,
+   "not_found": 18,
+   "unsupported": 15
+  },
+  "gold missing|both": {
+   "n": 149,
+   "correct": 13,
+   "partly": 5,
+   "wrong": 31,
+   "not_found": 100,
+   "unsupported": 34
+  }
+ },
+ "false_premise": {
+  "bge-reranker-base": {
+   "not_found": 31,
+   "accepts": 1,
+   "corrects": 8
+  },
+  "gte-reranker-modernbert-base": {
+   "not_found": 33,
+   "accepts": 1,
+   "corrects": 6
+  },
+  "n": 40,
+  "accepts": {
+   "n": 40,
+   "bge": 1,
+   "gte": 1,
+   "bge_rate": 0.025,
+   "gte_rate": 0.025,
+   "delta": 0.0,
+   "bge_only": 0,
+   "gte_only": 0,
+   "p": 1.0
+  }
+ },
+ "regression": {
+  "n": 40,
+  "bge_pass": 38,
+  "gte_pass": 36,
+  "bge_route": 40,
+  "gte_route": 40,
+  "flips": [
+   {
+    "qid": "gen_oos_5",
+    "family": "out_of_scope",
+    "bge": true,
+    "gte": false,
+    "turns": [
+     "Who wrote these stories?"
+    ],
+    "bge_answer": "I can't find that in these stories.",
+    "gte_answer": "Based on the provided passages, the stories were written by **Jack and O'Neal** (in \"Nightfall Whispers\"), **Thomas** (in \"The Shadows of Darkness\"), and **Mr. Johnson** (in \"Tales from the Neighborhood\").\n\n*   In \"Nightfall Whispers,\" the investigators Jack and O'Neal are the ones who piece togethe"
+   },
+   {
+    "qid": "hand_023",
+    "family": "followup",
+    "bge": true,
+    "gte": false,
+    "turns": [
+     "How many children do the Winstons have?",
+     "What are their names?"
+    ],
+    "bge_answer": "The Winstons' children are named Emily and Daniel.",
+    "gte_answer": "Based on the passages provided, the names of the characters mentioned are:\n\n*   **Story (The Enchanted Forest of Eldoria, 768600) \"The Enchanted Forest of Eldoria\" (id 768600):** The three young men chosen to be heroes are named **Aiden**, **Ethan**, and **Liam**.\n*   **Story (The Second Innocence, "
+   }
+  ],
+  "same_answer_text": 32
+ },
+ "latency": {
+  "bge-reranker-base": {
+   "n": 356,
+   "rerank_ms_median": 220.3,
+   "retrieval_ms_median": 278.0,
+   "llm_ms_median": 8884.0,
+   "total_ms_median": 9204.0,
+   "total_ms_p95": 16675
+  },
+  "gte-reranker-modernbert-base": {
+   "n": 356,
+   "rerank_ms_median": 424.6,
+   "retrieval_ms_median": 483.0,
+   "llm_ms_median": 9438.5,
+   "total_ms_median": 9894.0,
+   "total_ms_p95": 20338
+  }
+ },
+ "hardware": {
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "gpu": "Tesla T4",
+  "peak_vram_gb": 11.44,
+  "transformers": "5.24.1",
+  "sentence_transformers": "6.3.0"
+ },
+ "reranker_dtype": {
+  "bge-reranker-base": "fp16",
+  "gte-reranker-modernbert-base": "fp16"
+ },
+ "reproduction": {
+  "bge-reranker-base": {
+   "n": 358,
+   "same": 356,
+   "top1_same": 358,
+   "rate": 0.994413407821229
+  },
+  "gte-reranker-modernbert-base": {
+   "n": 358,
+   "same": 355,
+   "top1_same": 358,
+   "rate": 0.9916201117318436
+  }
+ },
+ "agreement": {
+  "n": 157,
+  "exact_label_agreement": 0.949,
+  "good_vs_not_agreement": 0.962,
+  "kappa_good_vs_not": 0.918,
+  "unsupported_agreement": 0.994,
+  "by_type": {
+   "false_premise": {
+    "n": 12,
+    "exact": 1.0
+   },
+   "no_name": {
+    "n": 50,
+    "exact": 0.98
+   },
+   "original": {
+    "n": 46,
+    "exact": 0.913
+   },
+   "reworded": {
+    "n": 49,
+    "exact": 0.939
+   }
+  }
+ },
+ "integrity": {
+  "answered": true,
+  "graded": true,
+  "second_judge": true,
+  "reproduces_experiment": true
+ },
+ "rule_result": {
+  "claim": true,
+  "original_ok": true,
+  "regression_ok": false
+ },
+ "verdict": "REVERT to bge-reranker-base (a condition failed)"
+}

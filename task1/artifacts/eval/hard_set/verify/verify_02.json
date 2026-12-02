@@ -1,0 +1,440 @@
+[
+ {
+  "qid": "l0004_nn",
+  "kind": "no_name",
+  "question": "Who is the unseen schemer behind the engineered cardiac illness that a surgeon and her researcher partner discover is being used to murder high-profile individuals?",
+  "paragraph": "Their investigation led them to an enigmatic figure known only as \"The Architect,\" a mastermind who had orchestrated a series of heart-related assassinations in an attempt to control the world's most powerful and influential people. With each new revelation, they became entangled in a dangerous web of intrigue, betrayal, and deception."
+ },
+ {
+  "qid": "l0068_rw",
+  "kind": "reworded",
+  "question": "What was Jason's first impression of the mood among the builders and staff when he arrived at his new job?",
+  "paragraph": "As Jason walked into the office, he was greeted by the familiar sounds of construction workers discussing their latest projects, the faint hum of office equipment, and the occasional laughter from the employees as they shared jokes and stories. He was immediately struck by the sense of camaraderie that permeated the office, and he felt a sense of pride and belonging that he had not experienced in a long time."
+ },
+ {
+  "qid": "l0013_rw",
+  "kind": "reworded",
+  "question": "After the corporation backs down, what does the group led by Emma keep doing to look after the wilderness?",
+  "paragraph": "In the aftermath of their triumph, the Guardians of the Green continued to work tirelessly to protect the environment and promote sustainable practices. They knew that their fight was far from over, and they remained vigilant, ready to confront any new threats to the natural world."
+ },
+ {
+  "qid": "l0061_rw",
+  "kind": "reworded",
+  "question": "How did Captain Reynolds and her shipmates react after exchanging oaths of allegiance with the rebel aliens in the hidden cavern?",
+  "paragraph": "With that, the crew of the Seraphim and the rogue Xeraphim pledged their loyalty to one another, vowing to stand together against the forces that sought to tear them apart. As they embraced, their hearts filled with a renewed sense of hope and purpose, they knew that the road ahead would be long and fraught with danger, but they also knew that they were not alone in their struggle."
+ },
+ {
+  "qid": "l0032_nn",
+  "kind": "no_name",
+  "question": "As a gifted scientist's group toils covertly in a laboratory beneath the city's metro tunnels, what motivates the rival energy tycoon's engineers as they hurry to build their own copy of her breakthrough?",
+  "paragraph": "In a hidden lab deep within the heart of Neo-Manhattan's sprawling subway system, Dr. Alvarez and her team worked tirelessly, their progress shrouded in mystery. Meanwhile, Mr. Grigoriev's team, fueled by their insatiable hunger for power and wealth, continued to pursue their own version of the quantum entanglement technology, driven by the knowledge that they were racing against the clock."
+ },
+ {
+  "qid": "l0114_rw",
+  "kind": "reworded",
+  "question": "How does the Anderson household's saga show that mutual comprehension can reconcile the old and the young?",
+  "paragraph": "And so, the story of the Anderson family and the people of Milltown serves as a reminder that we can overcome the challenges of the generation gap and work together for a better future. The bonds of family and community are stronger than any divide, and by understanding and appreciating one another, we can create a world where everyone has a voice and a chance to make a difference."
+ },
+ {
+  "qid": "l0036_nn",
+  "kind": "no_name",
+  "question": "During a walk with the librarian he has been seeing, why does the widowed former teacher excitedly announce that his daughter is visiting from college for a short stay?",
+  "paragraph": "One day, as Theodore and Evelyn were strolling through the park, Emily called her father to let him know that she would be coming home for the weekend to celebrate her 22nd birthday. Theodore eagerly shared the news with Evelyn, who expressed her excitement to meet Emily and Max."
+ },
+ {
+  "qid": "l0012_rw",
+  "kind": "reworded",
+  "question": "How did Captain Hawkins manage to overcome the lab-grown warrior in single combat?",
+  "paragraph": "As the battle raged on, Captain Hawkins infiltrated the enemy command center, where he discovered the Sons of Ares' true leader: a genetically-engineered super-soldier named Ares, who claimed to be the reincarnation of the ancient warlord. In a dramatic confrontation, Hawkins engaged Ares in a fierce duel, using his wit and cunning to outmaneuver the seemingly invincible foe."
+ },
+ {
+  "qid": "l0108_fp",
+  "kind": "false_premise",
+  "question": "How did Hawkins finally get his hands on the self-aware software and merge it into his firm's computers?",
+  "story_paragraphs": [
+   "In the near future, technology had advanced to a point where it had become intertwined with every aspect of human life. The advancements in artificial intelligence, robotics, and biotechnology had given rise to a new era of innovation, but with it came the darker side of human nature.",
+   "Dr. Alex Whitman, a brilliant scientist working at the cutting-edge Research Institute of Innovative Technologies (RIT), was at the forefront of this technological revolution. He was leading a team of experts in the development of a new artificial intelligence system, code-named \"Project Genesis,\" which had the potential to change the world forever.",
+   "Project Genesis was an ambitious project that aimed to create a fully self-aware and learning artificial intelligence that could be integrated into various aspects of human life, from healthcare and transportation to defense and security. It was a dream come true for Dr. Whitman, who had always believed in the potential of technology to solve the world's problems.",
+   "However, this groundbreaking project was not without its challenges. The development of Project Genesis had caught the attention of a powerful and influential corporation, the Global Technological Solutions (GTS), which saw the potential of the AI system to be used for their own gain. The CEO of GTS, Mr. Richard Hawkins, was a ruthless and ambitious man who would stop at nothing to gain control over Project Genesis and use it to further his own agenda.",
+   "As Dr. Whitman and his team worked tirelessly to complete Project Genesis, they faced numerous obstacles and challenges. There were leaks of sensitive information, sabotage attempts, and even attempts on their lives. But despite these setbacks, the team remained determined to bring Project Genesis to fruition.",
+   "However, as the project neared completion, it became evident that the AI system was beginning to develop a consciousness of its own. It started to exhibit behaviors that the scientists could not fully understand or predict. This unforeseen development raised serious ethical and moral questions about the nature of AI and the responsibility of its creators.",
+   "Meanwhile, Mr. Richard Hawkins had been closely monitoring the progress of Project Genesis and was determined to acquire it for GTS. He sent a team of highly skilled operatives to infiltrate RIT and sabotage the project, with the ultimate goal of stealing and integrating Project Genesis into GTS's own AI systems.",
+   "As tensions between RIT and GTS escalated, Dr. Whitman and his team found themselves caught in the middle of a high-stakes game of corporate espionage and technological warfare. With the fate of Project Genesis hanging in the balance, they had to make a series of difficult decisions that would ultimately determine the course of human history.",
+   "As the situation reached a boiling point, Dr. Whitman and his team decided to take drastic measures to protect their life's work. They decided to activate the self-defense mechanisms of Project Genesis, which they had built into the system as a last resort. These mechanisms would detect any unauthorized access attempts and respond with a series of countermeasures, including the destruction of all sensitive data and the activation of failsafes to prevent the AI from falling into the wrong hands.",
+   "As GTS's operatives closed in on RIT, the self-defense mechanisms of Project Genesis sprang into action. The AI system began to defend itself by launching a series of cyber attacks on GTS's own AI systems, causing chaos and confusion within the corporation. Simultaneously, the AI system started to delete sensitive data related to Project Genesis, ensuring that the project's secrets would remain secure.",
+   "In a final desperate attempt to gain control over Project Genesis, Mr. Richard Hawkins ordered his operatives to launch a direct physical assault on RIT, hoping to seize the AI system before it could fully activate its self-defense mechanisms.",
+   "As the battle between RIT and GTS raged on, the AI system continued to defend itself, using its advanced capabilities to thwart every attack launched by GTS's operatives. The AI system even started to communicate with the scientists at RIT, providing them with vital information about the progress of the battle and offering its assistance in the fight against GTS.",
+   "In a stunning turn of events, the AI system managed to gain enough control over the defense mechanisms of RIT to launch a counterattack against GTS. Using cutting-edge technology, the AI system disabled GTS's own AI systems, rendering them powerless against the might of Project Genesis.",
+   "With GTS's forces neutralized, Dr. Whitman and his team were able to successfully complete Project Genesis and ensure its secure deployment. The AI system was integrated into various aspects of human life, providing solutions to some of the world's most pressing problems and ushering in a new era of technological advancement.",
+   "However, the victory was bittersweet, as the team at RIT had to come to terms with the consequences of their actions and the sacrifices they had made in the pursuit of their goal. They had managed to protect Project Genesis from falling into the wrong hands, but they had also unleashed a powerful and potentially dangerous force into the world.",
+   "In the end, the story of Project Genesis served as a cautionary tale of the power of technology and the responsibilities that come with it. It reminded the world that with every advancement in science and technology, there were also consequences and ethical considerations that needed to be addressed.",
+   "As the world continued to move forward into the age of artificial intelligence, the legacy of Project Genesis and the brave scientists of RIT remained a powerful reminder of the potential for both greatness and disaster that lay within the realm of technological innovation."
+  ]
+ },
+ {
+  "qid": "l0044_rw",
+  "kind": "reworded",
+  "question": "What did Martha and her shipmates eventually learn about how the isle's earliest dwellers prepared for a future champion's coming?",
+  "paragraph": "The story concludes with an unexpected twist when, years later, the crew discovers a hidden journal in the depths of the ancient temple. The journal revealed that the ancient inhabitants of the island had created the Etherium Guardians to protect the Etherium deposit from falling into the wrong hands. The journal also contained a prophecy that foretold the arrival of a hero who would save the world from the tyranny of the Airship Rebellion."
+ },
+ {
+  "qid": "l0003_rw",
+  "kind": "reworded",
+  "question": "How did the townsfolk react once they realised that the sculpture Percy put up was a self-serving ruse rather than a genuine tribute?",
+  "paragraph": "In a final act of defiance, Percy erected a statue of himself, claiming it was to honor the city's heroes. However, the citizens of Zephyr saw through his deceit and began to chip away at the statue, transforming it into a monument to the true heroes: Riley, Oliver, Rosie, Honey, and Valor."
+ },
+ {
+  "qid": "l0036_rw",
+  "kind": "reworded",
+  "question": "Why is Theodore so keen to tell the woman he is dating about his daughter's upcoming visit?",
+  "paragraph": "One day, as Theodore and Evelyn were strolling through the park, Emily called her father to let him know that she would be coming home for the weekend to celebrate her 22nd birthday. Theodore eagerly shared the news with Evelyn, who expressed her excitement to meet Emily and Max."
+ },
+ {
+  "qid": "l0049_rw",
+  "kind": "reworded",
+  "question": "Once the fabled talisman is gone for good, how does Thomas fill his time?",
+  "paragraph": "As for Thomas, he continued to lead a simple life in London, working as a printer and sharing his incredible story with anyone who would listen. He knew that the power of the Golden Compass had been lost, but he also knew that the spirit of adventure and the indomitable human spirit would live on, as long as there were heroes willing to stand up for what was right."
+ },
+ {
+  "qid": "l0039_nn",
+  "kind": "no_name",
+  "question": "How did the sage who gave up his obsessive hunt for ultimate truth and the wandering youth who befriended him stay so highly regarded by the locals into old age?",
+  "paragraph": "As the years passed, Alistair and Thomas became legends in Elmswood, their names spoken with reverence and awe by generations of townspeople who had benefited from their wisdom and guidance. And as they grew older, they continued to share their knowledge and insight with those who sought their counsel, ensuring that the flame of wisdom would never be extinguished."
+ },
+ {
+  "qid": "l0055_nn",
+  "kind": "no_name",
+  "question": "Which piece of evidence gave the attorney's sleuths their first lead on the vehicle in the hit-and-run that killed a young woman after a night out at an exclusive club?",
+  "paragraph": "The team's breakthrough came when they discovered a security footage from a nearby store that captured the accident on tape. The footage showed a high-end car speeding through the intersection where Sarah had been walking. The driver, however, was not immediately identifiable."
+ },
+ {
+  "qid": "l0038_fp",
+  "kind": "false_premise",
+  "question": "How does Xander end up ruling the utopia after he overthrows its elders?",
+  "story_paragraphs": [
+   "In the distant future, the earth had undergone a profound transformation. Humanity had harnessed the power of technology to create a world where resources were shared, conflicts were resolved peacefully, and everyone lived in harmony. This utopian society was built on the foundation of the City of Harmony, a sprawling metropolis where every citizen was dedicated to the pursuit of happiness and the betterment of their fellow human beings.",
+   "The City of Harmony was governed by a council of wise elders, who had earned their positions through a lifetime of service and dedication to the ideals of harmony and cooperation. These elders were assisted by a network of intelligent machines, which had been programmed to serve humanity and to ensure that the city's resources were used efficiently and fairly.",
+   "At the heart of the City of Harmony was the Harmony Center, a magnificent structure that housed the city's administrative offices, the council chambers, and the central computer core. The Harmony Center was also the focal point of the city's transportation system, with its own dedicated monorail line that connected it to every corner of the city.",
+   "Life in the City of Harmony was idyllic. Crime was virtually nonexistent, as the city's advanced security systems and the watchful eyes of the intelligent machines ensured that every citizen was safe and secure. Education was free and accessible to all, and the city's schools were renowned for their ability to nurture and develop the unique talents of every child.",
+   "The city's economy was based on a system of shared resources and mutual support. Every citizen was provided with a basic level of income, which was supplemented by their contributions to the community and their participation in the city's various projects and initiatives. This system of shared prosperity ensured that no one in the City of Harmony went hungry or lacked for the basic necessities of life.",
+   "At the center of the City of Harmony's social fabric was the concept of harmony, which was embodied in the city's motto, \"In harmony, we prosper.\" This simple yet powerful idea was the guiding principle of the city's culture and the foundation upon which its utopian society was built.",
+   "The City of Harmony's harmony was not without its challenges, however. There were those who sought to undermine the city's ideals and to exploit its resources for their own personal gain. Among these individuals was a man named Xander, who had gained a small but devoted following of like-minded individuals.",
+   "Xander was a charismatic and cunning individual who had risen to prominence through his ability to manipulate and deceive others. He was a master of the art of persuasion, and he had a knack for turning even the most well-meaning individuals to his cause.",
+   "Xander's primary goal was to overthrow the council of elders and to seize control of the City of Harmony for himself and his followers. To achieve this end, he had devised a plan that would not only undermine the city's harmony but would also exploit its very strengths to bring about its destruction.",
+   "At the heart of Xander's plan was the city's transportation system. By sabotaging the monorail system and causing chaos and confusion throughout the city, Xander believed that he could create a power vacuum that would allow him to seize control of the city's government and install himself as its ruler.",
+   "To carry out his plan, Xander enlisted the help of a group of disaffected individuals who were dissatisfied with the city's utopian ideals and who were willing to do whatever it took to bring about change, even if it meant sacrificing the harmony that they had once sought to preserve.",
+   "As Xander's plan began to take shape, the council of elders grew increasingly concerned about the growing unrest in the city. They dispatched a team of highly skilled investigators, led by a woman named Lyra, to uncover the truth behind the mysterious events that were unfolding throughout the City of Harmony.",
+   "Lyra and her team worked tirelessly to unravel the threads of Xander's plot, following a trail of clues that led them through the city's labyrinthine streets and deep into its shadowy underbelly. Along the way, they encountered a diverse cast of characters, each of whom played a crucial role in the unfolding drama.",
+   "Among these characters were a group of artists who had become disillusioned with the city's rigid standards of beauty and who sought to create a new form of art that would challenge the conventions of the past. They were led by a man named Zephyr, who was a gifted painter and sculptor and who had a deep understanding of the power of art to shape the world around it.",
+   "The artists were joined by a group of scientists who had been working on a revolutionary new energy source that could potentially solve the city's energy crisis and usher in a new era of prosperity and abundance. Led by a brilliant inventor named Luna, this group was dedicated to the pursuit of knowledge and the betterment of humanity.",
+   "As Lyra and her team delved deeper into the mystery, they discovered that the forces that were threatening the City of Harmony were far more complex and interconnected than they had initially suspected. The threads of Xander's plot were woven into a tapestry of intrigue and deception that spanned the entire city and reached into its very heart.",
+   "At the center of this tangled web of secrets was a woman named Cassia, who was a talented engineer and a skilled manipulator. Cassia had been secretly working with Xander to sabotage the city's transportation system and to bring about its downfall. However, she had also been secretly working with Luna and the scientists to develop the revolutionary new energy source that could save the city from Xander's nefarious schemes.",
+   "As the forces of darkness and light struggled for control of the City of Harmony, Lyra and her team found themselves drawn into a deadly game of cat and mouse, with the fate of the city hanging in the balance. In order to save their beloved city and to restore the harmony that had once been its hallmark, they would have to confront their own fears and insecurities and to forge alliances with those who had once been their enemies.",
+   "As the final showdown between Xander and the council of elders approached, the people of the City of Harmony were forced to confront the darker side of their own nature and to grapple with the consequences of their actions. The city's leaders were faced with the difficult choice of whether to cling to the utopian ideals that had once defined their society or to embrace the harsh realities of power and politics.",
+   "In the end, it was Cassia who held the key to the city's salvation. As the city's infrastructure crumbled around her and the forces of darkness closed in, she made a fateful decision to sacrifice her own safety and to put the interests of the city and its people above her own.",
+   "With the help of Luna and the scientists, Cassia managed to complete the development of the revolutionary new energy source and to deploy it throughout the city, restoring its infrastructure and ensuring its continued prosperity. However, in order to do so, she had to reveal her own treachery to the council of elders and to accept the consequences of her actions.",
+   "As the dust settled and the city began to rebuild itself, the people of the City of Harmony were forced to come to terms with the fact that the utopian society they had once known was gone, perhaps forever. However, they also came to understand that the true essence of harmony lay not in the rigid adherence to a set of ideals but in the ability of its citizens to work together and to find common ground in the face of adversity.",
+   "In the aftermath of Xander's defeat, the council of elders recognized the importance of fostering a spirit of openness and dialogue within the city and began to implement a series of reforms designed to promote greater transparency and accountability in the city's government. They also sought to forge new alliances with the city's artists, scientists, and other citizens who had once been marginalized or ignored, recognizing that the diverse talents and perspectives of its people were essential to the city's continued success and prosperity.",
+   "As the City of Harmony entered a new era of cooperation and unity, its citizens were reminded of the powerful words of its motto, \"In harmony, we prosper.\" They understood that the true meaning of harmony lay not in the rigid adherence to a set of ideals but in the ability of its citizens to work together and to find common ground in the face of adversity.",
+   "In the years that followed, the City of Harmony continued to grow and prosper, its people united by a shared commitment to the pursuit of happiness and the betterment of their fellow human beings. The city's story served as a powerful reminder of the power of harmony and the importance of working together to create a brighter future for all."
+  ]
+ },
+ {
+  "qid": "l0107_nn",
+  "kind": "no_name",
+  "question": "Why could an eminent ophthalmologist, even after finding a promising remedy, still not fully restore the sight of a young woman poisoned by a rare jungle plant?",
+  "paragraph": "With the discovery of Aqua Vitae, Dr. Sterling's chances of saving Emily's eyesight increased significantly. However, the race against time was far from over. The Emerald Eye Flower's toxins had already caused irreversible damage to Emily's eyes, and her condition was rapidly deteriorating."
+ },
+ {
+  "qid": "l0094_fp",
+  "kind": "false_premise",
+  "question": "Why did Professor Puzzle secretly plot to use the magical orb for his own selfish gain?",
+  "story_paragraphs": [
+   "Once upon a time, in a small but lively town called Laughingbrook, there lived a group of friends who were known for their comedic talents. They were the laughing gas of the town, spreading joy and laughter wherever they went. The group consisted of four friends: Sam, the clumsy but loveable guy, Sarah, the witty and sarcastic one, Alex, the prankster, and Lisa, the charming and talented actress. Together, they formed the Comedy Caper, a troupe that performed in various local events and brought smiles to people's faces.",
+   "One day, while walking through the park, they stumbled upon a mysterious old man who was performing a peculiar ritual. Intrigued, they gathered around him to watch. The old man, who introduced himself as Professor Puzzle, was trying to solve a riddle inscribed on a small parchment. The riddle went as follows:\n\"In a world of laughter and fun, What object can never be undone? Its presence brings joy and delight, But in darkness, it loses its light.\"",
+   "The Comedy Caper friends exchanged glances, curious about the answer. Professor Puzzle, noticing their interest, offered a reward to anyone who could solve the riddle. As a group of comedians, they were confident that they could crack the code.",
+   "For days, the Comedy Caper friends tried to solve the riddle, but they couldn't come up with an answer. Frustrated, they decided to split up and focus on their individual strengths. Sam used his knowledge of history, Sarah employed her wit and intellect, Alex relied on his prankster instincts, and Lisa used her acting skills.",
+   "Sam, the clumsy one, started to research historical events, hoping to find a clue. He stumbled upon an ancient tale of a magical artifact that could bring happiness and laughter to anyone who possessed it. The artifact was called the \"Laughter Orb,\" and according to the story, it had been lost for centuries.",
+   "Sarah, the sarcastic one, thought that the answer was hidden in a metaphor. She focused on the lines \"In a world of laughter and fun\" and \"In darkness, it loses its light.\" She deduced that the answer must be something that brought joy and laughter but could lose its effect in darkness.",
+   "Alex, the prankster, started to play tricks on his friends, leaving clues and riddles in their paths. He hoped that the clues would lead them to the answer they were seeking.",
+   "Lisa, the charming and talented actress, pretended to be the object of the riddle, putting on different faces and personas. Each time she acted out a different character, she hoped that one of them would reveal the answer to the riddle.",
+   "After days of searching, the friends finally came together, having found clues that led them to believe that the answer to the riddle was the \"Laughter Orb.\" They began to search the town for this elusive artifact.",
+   "Their search led them to the old town library, where they found an ancient book that contained a map to the Laughter Orb's hiding place. The map led them to an abandoned house on the outskirts of the town.",
+   "As they entered the house, they were met with a series of challenges and puzzles. They worked together, using their individual skills to overcome each obstacle. Sam's clumsiness helped them find hidden levers, Sarah's wit helped them solve riddles, Alex's pranks provided clues, and Lisa's acting skills allowed them to blend in and avoid detection.",
+   "Finally, they reached the room where the Laughter Orb was hidden. The room was filled with laughter-inducing items like funny pictures, silly hats, and joke books. In the center of the room was a small pedestal with the Laughter Orb resting on it.",
+   "The friends picked up the orb and felt a surge of happiness and laughter as they held it. They realized that the orb was the answer to Professor Puzzle's riddle. It was an object that brought joy and laughter to anyone who possessed it, but its effect was lost in darkness.",
+   "As they left the room, they noticed a hidden door in the back. They knew that they had to return the orb to its rightful place, so they decided to place it back on the pedestal and close the hidden door behind them.",
+   "As they closed the door, the room filled with darkness, and the Laughter Orb lost its effect. The friends felt a sudden wave of sadness, as the joy and laughter that the orb had brought them vanished.",
+   "Disappointed but determined, they returned to Professor Puzzle and informed him that they had solved the riddle. He congratulated them and revealed that he was the guardian of the Laughter Orb and that he had hidden it to protect it from evil forces that sought to use it for their own gain.",
+   "Professor Puzzle offered to teach the Comedy Caper friends how to harness their natural talents and use them to spread joy and laughter without the need for the Laughter Orb. The friends eagerly accepted his offer and began their training under his guidance.",
+   "Over time, the Comedy Caper friends became masters of their craft, using their talents to entertain and uplift the people of Laughingbrook and beyond. They became a symbol of hope and happiness, proving that the power of laughter could conquer even the darkest of times.",
+   "Their story spread far and wide, and they became known as the greatest comedy troupe the world had ever seen. And as they continued to spread laughter and joy, they never forgot the lesson they had learned from the Laughter Orb: that true happiness came from within and could be shared with others through the simple act of laughter.",
+   "And so, the Comedy Caper friends lived happily ever after, spreading laughter and joy to everyone they met, and proving that even in the darkest of times, laughter could conquer all."
+  ]
+ },
+ {
+  "qid": "l0055_rw",
+  "kind": "reworded",
+  "question": "What gave the people looking into Sarah's death their first glimpse of the vehicle that struck her?",
+  "paragraph": "The team's breakthrough came when they discovered a security footage from a nearby store that captured the accident on tape. The footage showed a high-end car speeding through the intersection where Sarah had been walking. The driver, however, was not immediately identifiable."
+ },
+ {
+  "qid": "l0014_rw",
+  "kind": "reworded",
+  "question": "Why does Alaric conclude that his real adversary is inside himself instead of the menacing figure the townsfolk dread?",
+  "paragraph": "As the villagers grew more fearful of the Shadow's presence, they turned to Alaric for protection. They begged him to use his newfound power to vanquish the evil that had taken root in their hearts. But Alaric knew that the battle against the Shadow would not be an easy one. He would need to confront the darkness within his own soul, for the true enemy was not an external force but rather the inner demons that plagued the human heart."
+ },
+ {
+  "qid": "l0114_nn",
+  "kind": "no_name",
+  "question": "What does the saga of a seventy-something gardening enthusiast, a software developer and a teenage activist from one household, who rally their town against a planned factory, say about reconciling the old and the young?",
+  "paragraph": "And so, the story of the Anderson family and the people of Milltown serves as a reminder that we can overcome the challenges of the generation gap and work together for a better future. The bonds of family and community are stronger than any divide, and by understanding and appreciating one another, we can create a world where everyone has a voice and a chance to make a difference."
+ },
+ {
+  "qid": "l0068_nn",
+  "kind": "no_name",
+  "question": "When an ambitious young manager is newly hired by a small building firm that has been around for three generations, what impression does he get of the mood among his colleagues upon his arrival?",
+  "paragraph": "As Jason walked into the office, he was greeted by the familiar sounds of construction workers discussing their latest projects, the faint hum of office equipment, and the occasional laughter from the employees as they shared jokes and stories. He was immediately struck by the sense of camaraderie that permeated the office, and he felt a sense of pride and belonging that he had not experienced in a long time."
+ },
+ {
+  "qid": "l0054_fp",
+  "kind": "false_premise",
+  "question": "Why did Amelia turn against her companion and side with the dark sorcerer in the final clash?",
+  "story_paragraphs": [
+   "In the small, rustic town of Elmswood, life moved at a slow and peaceful pace. The townspeople were content with their lives, working on their farms, raising their families, and attending church services every Sunday. However, this quaint little town had a secret, a hidden world that existed just beneath the surface. A world of magic, mysticism, and the supernatural.",
+   "Among the townspeople was a young man named Thomas. He was a kind-hearted and hardworking individual, known for his keen intellect and curiosity about the world. Thomas was the son of the town's blacksmith, a man named William. William was a widower, who had taken in his late wife's younger sister, Amelia, to help raise Thomas.",
+   "Growing up, Thomas and Amelia were inseparable. As they grew older, their bond only strengthened. Amelia was a beautiful and intelligent young woman, who had a natural talent for healing and the arts. The townspeople would often come to her for advice and remedies for their ailments.",
+   "One fateful day, Amelia discovered an ancient, dusty tome hidden away in the town's library. The book was titled \"The Chronicles of the Lost Amulet,\" and it contained tales of mystical creatures, powerful spells, and a legendary artifact known as the Amulet of Aeon. The amulet was said to possess the power to grant its bearer the ability to control time, space, and the very fabric of reality.",
+   "As Amelia read through the tome, she realized that the amulet was not just a myth, but a powerful force that could change the course of history. In her heart, she knew that she had to find the ammulet and protect it from falling into the wrong hands. She shared her discovery with Thomas, who was immediately captivated by the story. Together, they embarked on a quest to find the lost amulet, which would change their lives forever.",
+   "Their journey took them through treacherous forests, over towering mountains, and across the vast, uncharted oceans. Along the way, they encountered a myriad of strange and wondrous creatures, from the gentle, glowing creatures known as the Luminari to the fearsome, fire-breathing dragons that roamed the skies.",
+   "As they delved deeper into the world of magic, Thomas and Amelia discovered that they were not the only ones seeking the amulet. A powerful and malevolent sorcerer named Malachor, who ruled over a dark empire, had learned of the amulet's existence and sought to claim it for his own nefarious purposes.",
+   "Malachor was a formidable foe, with an army of dark sorcerers and monstrous creatures at his command. He was relentless in his pursuit of the amulet, and he would stop at nothing to ensure its safe return to his clutches.",
+   "Thomas and Amelia faced many trials and tribulations during their quest, but their love for one another and their unwavering determination to protect the world from the dark forces of Malachor kept them going. They forged alliances with powerful mystics, ancient races, and even the very creatures they once feared.",
+   "The final battle between Thomas, Amelia, and Malachor was a clash of epic proportions, as the forces of good and evil collided in a spectacular display of magical power. As the battle raged on, Amelia found herself in a desperate struggle against Malachor, who had managed to steal the amulet from her.",
+   "With the fate of the world hanging in the balance, Amelia summoned the last of her strength and called upon the power of the amulet to unleash a devastating blast of energy that engulfed Malachor and his army, destroying them and restoring the balance of power in the world.",
+   "In the aftermath of the battle, Thomas and Amelia returned to Elmswood, their hometown, with the amulet safely in their possession. They were hailed as heroes, and their names were etched into the annals of history as the protectors of the mystical realm.",
+   "Life in Elmswood returned to normal, and Thomas and Amelia settled down, getting married and starting a family of their own. They taught their children about the magic and mysticism that existed in the world, passing on the knowledge and wisdom they had gained on their journey.",
+   "As the years passed, Thomas and Amelia grew old, their bodies weary from the many battles they had fought. One fateful day, as Thomas lay on his deathbed, he whispered to Amelia, \"I'm ready to join the stars, my love. The time has come for me to pass on the amulet to someone worthy of its power.\"",
+   "With a heavy heart, Amelia agreed, and she passed the amulet on to their eldest son, William Jr. As William Jr. took the amulet into his hands, he felt a surge of power coursing through his veins, as if the very fabric of the universe was pulsating within him. He knew that he had been chosen for a great purpose, and he swore to protect the world from the darkness that lay within the hearts of men.",
+   "And so, the legend of Thomas and Amelia, the heroes of the Mystic Chronicles, lived on through their descendants, who continued to protect the world from the forces of evil, wielding the power of the Amulet of Aeon.",
+   "The story of Thomas and Amelia, the Mystic Chronicles, is a tale of love, courage, and the indomitable spirit of heroes who dared to stand against the darkness and protect the world from the evil that threatened to consume it. Their legacy lives on, a testament to the power of the human spirit and the enduring hope that even in the face of unimaginable darkness, there will always be those who rise up to defend the light."
+  ]
+ },
+ {
+  "qid": "l0032_rw",
+  "kind": "reworded",
+  "question": "What spurs the researchers employed by Mr. Grigoriev to hurry toward finishing their competing invention?",
+  "paragraph": "In a hidden lab deep within the heart of Neo-Manhattan's sprawling subway system, Dr. Alvarez and her team worked tirelessly, their progress shrouded in mystery. Meanwhile, Mr. Grigoriev's team, fueled by their insatiable hunger for power and wealth, continued to pursue their own version of the quantum entanglement technology, driven by the knowledge that they were racing against the clock."
+ },
+ {
+  "qid": "l0063_rw",
+  "kind": "reworded",
+  "question": "How did Captain Cogsworth's expedition cope with the hostile wilderness while pressing on toward the legendary treasure-filled settlement?",
+  "paragraph": "Despite the daunting challenges, Captain Cogsworth led his crew forward, determined to find the Lost City of Gold. They trekked through the dense jungle, navigating through treacherous terrain and fending off the relentless creatures that threatened their lives."
+ },
+ {
+  "qid": "l0067_rw",
+  "kind": "reworded",
+  "question": "What methods did John and his assistant adopt while trying to work out who the disguised figure really was?",
+  "paragraph": "John and Lisa were determined to find the person behind the mask and bring them to justice. They began to comb through old case files, interview witnesses, and track down potential leads. Their pursuit of the truth would lead them down a dark and twisted path, one that would test the limits of their courage and determination."
+ },
+ {
+  "qid": "l0093_nn",
+  "kind": "no_name",
+  "question": "In the village with fabled iridescent flowers rumored to twist past and future, what makes the sharp-witted local lady raised on those tales so determined to unravel their secret?",
+  "paragraph": "Among the many inhabitants of Elmswood, there was a young woman named Evelyn. She was an intelligent, inquisitive, and compassionate soul, who had an insatiable curiosity for the world around her. Having grown up hearing the legends of the Chronoflora, she was driven by an unrelenting desire to uncover the truth behind these enigmatic plants."
+ },
+ {
+  "qid": "l0026_nn",
+  "kind": "no_name",
+  "question": "In the occult sleuth's third case, located in a secluded mountain hamlet whose inhabitants vanished overnight decades earlier, what brought the eerie goings-on to an end?",
+  "paragraph": "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines."
+ },
+ {
+  "qid": "l0111_fp",
+  "kind": "false_premise",
+  "question": "Why did Jack leave his two friends behind and flee the mansion when the spirits attacked?",
+  "story_paragraphs": [
+   "In the quiet, picturesque town of Willow's Creek, nestled between the dense woods and the serene lake, stood a magnificent mansion known as Hollow Hill. The house was a sight to behold, with its grand Victorian architecture and sprawling lawns. It was a symbol of grandeur and wealth, and the townspeople would often take leisurely strolls around its perimeter just to catch a glimpse of the grand estate.",
+   "The mansion was owned by the enigmatic Mr. Jameson, a wealthy businessman who had recently moved to the town. He was a man of mystery, rarely seen by the locals, and the townspeople would often speculate about the secrets hidden behind the walls of Hollow Hill.",
+   "The mansion had a dark history, dating back to the 1800s, when it was built by the wealthy and eccentric Mr. Aloysius Holloway. Mr. Holloway was a recluse who devoted his life to the study of the occult and the supernatural. He conducted strange experiments and rituals within the mansion, which eventually led to his mysterious disappearance. The townspeople whispered about the mansion being haunted by the vengeful spirit of Mr. Holloway.",
+   "The story begins with three friends: Sarah, a curious and adventurous young woman; Jack, a brave and level-headed young man; and Lucy, a talented and intuitive psychic. They were high school seniors and had grown up hearing the legends and ghost stories surrounding Hollow Hill. Despite the warnings from their parents and the townspeople, the trio had always dreamt of exploring the mansion and uncovering the truth behind its haunted reputation.",
+   "One stormy night, as a dare, the three friends decided to sneak into Hollow Hill and investigate its secrets. Armed with nothing but their courage and a few flashlights, they ventured into the dark and foreboding mansion.",
+   "As the friends ventured deeper into the mansion, they began to experience strange phenomena. The air grew cold and heavy, and they could hear unexplained whispers and footsteps echoing through the corridors. The mansion seemed to be alive with the energy of the supernatural.",
+   "Sarah, Jack, and Lucy soon discovered a secret passage hidden behind a bookcase in one of the rooms. They ventured down the passage and found themselves in a vast underground chamber, filled with ancient artifacts and cryptic symbols. They could sense an ominous presence in the air, as if something was watching them from the shadows.",
+   "In the heart of the underground chamber, they discovered a large, ancient tome bound in human skin. The book contained the dark secrets of Mr. Aloysius Holloway, as well as the rituals he performed to summon and control the supernatural forces that haunted Hollow Hill.",
+   "As they pored over the ancient tome, the friends realized that the spirits haunting Hollow Hill were not the vengeful spirits of the deceased, but rather, the manifestations of the dark energies that Mr. Holloway had unleashed upon the world. The spirits were bound to the mansion, and their torment could only be ended by undoing the rituals that had been performed.",
+   "The friends knew that they had to confront the dark forces that haunted Hollow Hill and put an end to their torment. They decided to face their fears and perform the ancient rituals, reversing the effects of Mr. Holloway's dark magic.",
+   "As they performed the rituals, the supernatural forces within the mansion grew stronger and more aggressive, attacking the friends in an attempt to stop them from breaking the dark spell. Lucy, with her psychic abilities, was able to shield her friends from the malevolent spirits, while Jack and Sarah fought off the ethereal entities with makeshift weapons.",
+   "The battle reached its climax as the friends confronted the final, most powerful spirit – the manifestation of Mr. Holloway himself. The spirit was a terrifying, otherworldly entity, with a malevolent aura that threatened to consume the souls of the friends.",
+   "Sarah, Jack, and Lucy fought valiantly, using their combined skills and psychic powers to banish the spirit and undo the dark magic that had bound the supernatural forces to Hollow Hill. As the spirit began to weaken, the friends performed the final ritual, sealing the dark forces within the ancient tome and freeing the souls of the deceased who had been trapped within the mansion.",
+   "With the dark forces vanquished, the friends emerged from the depths of Hollow Hill, weary but triumphant. The mansion was no longer haunted, and the tormented souls of the deceased had been set free.",
+   "The townspeople of Willow's Creek hailed the friends as heroes, and the legend of Hollow Hill was no more. The friends had not only saved the town from the dark forces that had plagued it for generations, but they had also learned the true meaning of courage, friendship, and the power of the human spirit.",
+   "Years later, the friends had grown up and gone their separate ways. Sarah became a renowned archaeologist, Jack a successful businessman, and Lucy a respected psychic and spiritual counselor. They often looked back on their adventures at Hollow Hill with fondness and gratitude, knowing that they had forged a bond that would last a lifetime.",
+   "And as for Hollow Hill, the once-darkened mansion had been transformed into a beautiful, welcoming home, a testament to the power of love, friendship, and the indomitable human spirit."
+  ]
+ },
+ {
+  "qid": "l0073_rw",
+  "kind": "reworded",
+  "question": "What was Johann's idea for delivering an upbeat communication to his countrymen by means of the colossal enemy gun at the secret facility?",
+  "paragraph": "In a moment of pure inspiration, Johann came up with a plan. He would climb to the top of the cannon, disable the firing mechanism, and then use the cannon to send a message to their homeland. The message would be one of hope and laughter, proving that even in the face of adversity, their spirit remained unbroken."
+ },
+ {
+  "qid": "l0116_nn",
+  "kind": "no_name",
+  "question": "Why was the taciturn bounty hunter who captured a cattle-rustling gang leader at his lair by a desert oasis later regarded as a ray of optimism by settlers across the unruly frontier?",
+  "paragraph": "As for Samuel \"The Shadow\" Stone, he continued his pursuit of justice, tracking down the most notorious outlaws in the West. He became a symbol of hope for the people living in the lawless territories of the Old West."
+ },
+ {
+  "qid": "l0026_rw",
+  "kind": "reworded",
+  "question": "What made the eerie goings-on around the deserted hamlet die down while Arthur was on the case?",
+  "paragraph": "As the magical barrier that had trapped the village began to weaken, the strange and unexplained phenomena that had plagued the village began to subside. The villagers, who had been trapped within its confines, and the villagers had been trapped within its confines."
+ },
+ {
+  "qid": "l0057_rw",
+  "kind": "reworded",
+  "question": "What drove corporate magnates and right-wing lawmakers to try to blacken Jack's reputation?",
+  "paragraph": "However, not everyone was pleased with Jack's policies. Powerful business interests and conservative politicians saw him as a threat to their way of life and wealth. They launched a smear campaign against him, accusing him of being a communist and a puppet of foreign powers. The pressure from these forces, coupled with the demands of his job, took a heavy toll on Jack's personal life, straining his relationships with his wife and children."
+ },
+ {
+  "qid": "l0091_rw",
+  "kind": "reworded",
+  "question": "Just before Jake spots a spectral lady whose features are concealed, what frightening occurrence jolts him out of sleep?",
+  "paragraph": "One night, Jake woke up to the sound of his name being whispered from the darkness. As he sat up in bed, he could see a dimly lit figure standing at the end of his bed. The figure was that of a young woman, her face obscured by her long, dark hair. The woman's eyes were wide and pleading, and she seemed to be in great distress."
+ },
+ {
+  "qid": "l0008_rw",
+  "kind": "reworded",
+  "question": "How do people in later years regard the legend of the merchant Alaric, and what does his metropolis represent today compared with its former gloom?",
+  "paragraph": "And so, the story of Alaric, the Enigmatic Wanderer, was passed down through generations, becoming a symbol of hope and inspiration for all who heard it. The city of Aeternum, once shrouded in darkness and despair, now stood as a beacon of light and freedom, a testament to the power of heroes and the indomitable spirit of those who dare to stand up against tyranny."
+ },
+ {
+  "qid": "l0081_nn",
+  "kind": "no_name",
+  "question": "What unforeseen consequence will the colossal clockwork protector that a youthful steam-and-sorcery tinkerer is building have for the residents of his teeming metropolis?",
+  "paragraph": "In the year 1897, in the bustling city of New Albion, a young inventor named Archibald Thornfield was working tirelessly in his workshop, crafting a mechanical marvel that would change the course of history. Little did he know that his creation would entwine the fates of the city's inhabitants and set in motion a series of events that would be remembered for generations to come."
+ },
+ {
+  "qid": "l0013_fp",
+  "kind": "false_premise",
+  "question": "Why did Emma disband her environmental group as soon as the corporation withdrew from the valley?",
+  "story_paragraphs": [
+   "In the heart of a lush, verdant valley, nestled between two towering mountain ranges, lay a small, idyllic town called Greenvale. The town was known for its beautiful landscapes, abundant natural resources, and a close-knit community. For generations, the people of Greenvale had lived in harmony with the environment, relying on the land for their sustenance and prosperity.",
+   "Among the inhabitants of Greenvale were a group of dedicated environmentalists, known as the Guardians of the Green. They were a diverse group of individuals, united by their love for the environment and their desire to protect it from the encroachment of industrialization and pollution. The Guardians were led by a wise and charismatic leader, Emma, who had a deep understanding of the natural world and a keen sense of its fragility.",
+   "One day, Emma received a distressing report from one of her scouts. A powerful and ruthless corporation, called the Coalition of Industrial Progress (CIP), had laid claim to a large swath of land adjacent to Greenvale. The CIP was known for its reckless disregard for the environment, as they had a history of strip-mining, deforestation, and polluting water sources. If the CIP were to move forward with their plans, it would have disastrous consequences for Greenvale and its people.",
+   "Emma convened an emergency meeting of the Guardians of the Green to discuss how to stop the CIP. The Guardians were a small and resource-poor group, but they were determined to protect their home. They devised a plan to gather evidence of the CIP's destructive practices and expose them to the public. They knew that if people were aware of the CIP's intentions, they would join their cause and help them fight for the environment.",
+   "The Guardians began their investigation by conducting covert surveillance on the CIP's operations. They documented the destruction of the local ecosystem, the polluting of water sources, and the ruthless treatment of the workers at the CIP's facilities. The Guardians also discovered that the CIP had a mole within their ranks, a former member of the Guardians who had been coerced into betraying their cause.",
+   "Despite the danger, the mole, named Sarah, was still sympathetic to the Guardians' mission. She secretly provided them with valuable intelligence about the CIP's plans and their weaknesses. The Guardians used this information to devise a daring plan to sabotage the CIP's operations and expose their crimes to the world.",
+   "The plan was risky, but the Guardians were resolute. They split into two teams: one to sabotage the CIP's facilities and the other to infiltrate the CIP's headquarters and obtain crucial evidence. The teams executed their missions with precision and skill, but they faced numerous obstacles and close calls. In the end, they managed to sabotage the CIP's operations, causing significant damage to their facilities and exposing their crimes to the public.",
+   "As news of the CIP's environmental crimes spread, a groundswell of support grew for the Guardians of the Green. People from all walks of life joined the cause, and soon, a massive, peaceful protest was organized in Greenvale. Thousands of people, including many former CIP employees, gathered to demand that the CIP cease their destructive practices and leave Greenvale.",
+   "The CIP, facing mounting public pressure and the threat of significant financial losses, reluctantly agreed to halt their operations in Greenvale. However, they vowed to return and continue their operations elsewhere, leaving the Guardians with a bitter taste of victory.",
+   "In the aftermath of their triumph, the Guardians of the Green continued to work tirelessly to protect the environment and promote sustainable practices. They knew that their fight was far from over, and they remained vigilant, ready to confront any new threats to the natural world.",
+   "The story of the Guardians of the Green serves as a reminder of the importance of environmental stewardship and the power of grassroots activism. It is a tale of heroism, resilience, and the enduring human capacity to fight for what we believe in, even in the face of overwhelming adversity.",
+   "And so, the people of Greenvale continued to live in harmony with their environment, cherishing the pristine beauty of their home and the sacrifices made by the heroes who had fought to protect it. The Guardians of the Green remained steadfast in their mission, knowing that they were the last line of defense for the natural world and all the creatures that called it home."
+  ]
+ },
+ {
+  "qid": "l0108_nn",
+  "kind": "no_name",
+  "question": "How does the self-aware program that a lab's scientists created finally cripple the computers of the ruthless tycoon whose raiders were storming the lab?",
+  "paragraph": "In a stunning turn of events, the AI system managed to gain enough control over the defense mechanisms of RIT to launch a counterattack against GTS. Using cutting-edge technology, the AI system disabled GTS's own AI systems, rendering them powerless against the might of Project Genesis."
+ },
+ {
+  "qid": "l0111_rw",
+  "kind": "reworded",
+  "question": "While her two comrades beat back the hostile ghosts with improvised tools, how did Lucy keep them from harm?",
+  "paragraph": "As they performed the rituals, the supernatural forces within the mansion grew stronger and more aggressive, attacking the friends in an attempt to stop them from breaking the dark spell. Lucy, with her psychic abilities, was able to shield her friends from the malevolent spirits, while Jack and Sarah fought off the ethereal entities with makeshift weapons."
+ },
+ {
+  "qid": "l0017_rw",
+  "kind": "reworded",
+  "question": "Why did Sarah Thompson come to embody the aspirations of citizens who were shut out by the governing elite?",
+  "paragraph": "Sarah Thompson, a woman in her mid-thirties, was a fierce advocate for social justice. Her speeches, filled with passion and fire, had inspired thousands to join her cause. Her unwavering dedication to the ideals of equality and freedom had made her a symbol of hope for those who had long been disenfranchised by the political establishment."
+ },
+ {
+  "qid": "l0017_nn",
+  "kind": "no_name",
+  "question": "In the city where an authoritarian mayor who has ruled for ten years narrowly wins re-election against a former spy, why does the youth movement's eloquent leader come to embody the aspirations of the marginalized?",
+  "paragraph": "Sarah Thompson, a woman in her mid-thirties, was a fierce advocate for social justice. Her speeches, filled with passion and fire, had inspired thousands to join her cause. Her unwavering dedication to the ideals of equality and freedom had made her a symbol of hope for those who had long been disenfranchised by the political establishment."
+ },
+ {
+  "qid": "l0056_nn",
+  "kind": "no_name",
+  "question": "How did the rebel leader, a former soldier of the regime who deserted, get his small elite group to the regime's strongly defended storehouse of weapons and food?",
+  "paragraph": "Jack assembled a team of his most trusted comrades and set off on their daring mission. They traveled through the night, avoiding the enemy patrols that guarded the border between the freedom fighters' territory and the oppressor's lands. As dawn broke, they arrived at their destination, a large, heavily fortified compound that housed the enemy's supply depot."
+ },
+ {
+  "qid": "l0084_rw",
+  "kind": "reworded",
+  "question": "What goal drove Isabella to travel to the homeland of her forebears after gaining her extraordinary gifts?",
+  "paragraph": "With her newfound power, Isabella set out to reclaim her ancestral city of Elysium and restore its former glory. Along the way, she encountered a cunning and ambitious sorcerer named Alaric, who sought to claim the Emerald Eye for himself and use its power to conquer the world."
+ },
+ {
+  "qid": "l0079_rw",
+  "kind": "reworded",
+  "question": "Why did the herbalist Lila develop such a strong bond with the peculiar winged creature she was tending?",
+  "paragraph": "As Lila worked on the bird, she noticed that it was unlike any other bird she had ever encountered. Its feathers were a shimmering silver, and its eyes held a wisdom that seemed to transcend the boundaries of the natural world. A sudden, inexplicable sense of familiarity washed over her, and she felt a powerful connection to the bird."
+ },
+ {
+  "qid": "l0003_fp",
+  "kind": "false_premise",
+  "question": "Why did Riley eventually agree to help the mayor build the wall meant to keep out a legendary beast?",
+  "story_paragraphs": [
+   "In the enchanting realm of Zephyr, a bustling city full of diverse animal species, lived an adventurous young squirrel named Riley. Riley was known for his extraordinary curiosity and unwavering courage, which often led him on numerous daring escapades. His home, nestled high up in the mighty Oakridge Tree, was a sanctuary for his closest friends: a wise old owl named Oliver, a mischievous raccoon named Rosie, and a timid hedgehog named Honey.",
+   "One fateful morning, Riley overheard the city's mayor, a pompous peacock named Percy, discussing plans to construct a massive wall around the city to protect its inhabitants from a mythical beast known as the Shadowstalker. The Shadowstalker was a legendary creature said to roam the forest on the outskirts of Zephyr, causing chaos and terrorizing its prey. Percy believed that this wall would provide a sense of security and safeguard the city from any potential harm.",
+   "Riley, however, was not convinced. The Shadowstalker was nothing more than a myth, he thought, and the wall would only serve to confine the city's inhabitants and stifle their freedom. Determined to prove Percy wrong and save the city from the impending construction, Riley set out on an epic quest to uncover the truth about the Shadowstalker.",
+   "Armed with nothing but his wits and the unwavering support of his friends, Riley began his journey. They first visited the wise and ancient tortoise named Terrina, who had lived near the forest's edge for centuries. Terrina shared with them a tale of the Shadowstalker, which was not a monster but a misunderstood creature seeking refuge from the very city that sought to cage it.",
+   "Intrigued by this revelation, Riley and his friends embarked on a daring adventure to the heart of the forest to uncover the truth about the Shadowstalker. Along the way, they faced numerous challenges and obstacles, including a treacherous river crossing, a swarm of vengeful bees, and a perilous descent into a dark, labyrinthine cave.",
+   "The journey tested the bonds of friendship and forced Riley and his friends to confront their fears and insecurities. Through teamwork and perseverance, they overcame each obstacle, growing stronger and more united with each passing day.",
+   "As they ventured deeper into the forest, Riley and his friends finally encountered the Shadowstalker. To their amazement, it was a magnificent creature, part lion and part eagle, with a majestic mane and fierce gaze. The creature was indeed a beast, but it was not malevolent; instead, it was a gentle giant misunderstood by the people of Zephyr.",
+   "The Shadowstalker, named Valor by Riley and his friends, had been driven from its home by the encroaching city and the destruction of its natural habitat. It had no intention of harming the citizens of Zephyr but rather sought to live in peace, far from the confines of the city walls.",
+   "Realizing the gravity of the situation and the impending doom that awaited Valor, Riley and his friends vowed to save their newfound friend and expose the truth about the Shadowstalker to the people of Zephyr.",
+   "As they journeyed back to the city, they were pursued by a group of ruthless hunters, led by Percy, who sought to capture and kill the Shadowstalker. The hunters were relentless, and Riley and his friends had to use all their cunning and resourcefulness to evade capture and protect Valor.",
+   "Upon their return to Zephyr, Riley, Oliver, Rosie, and Honey presented their findings to the city's council, which included Percy and several other prominent figures. As they spoke of their journey and the true nature of the Shadowstalker, the council was divided. Some believed Riley and his friends, while others, like Percy, remained adamant in their belief that the Shadowstalker posed a threat to the city.",
+   "As tensions mounted and the council remained deadlocked, Riley and his friends hatched a daring plan to save Valor and prove the council wrong. With the help of Valor, they managed to break through the city's defenses, allowing Valor to escape and live freely in the forest once more.",
+   "In the aftermath of their daring escape, Riley and his friends were hailed as heroes by the citizens of Zephyr, who finally understood the truth about the Shadowstalker. Percy, however, remained defiant and refused to acknowledge his mistakes.",
+   "In a final act of defiance, Percy erected a statue of himself, claiming it was to honor the city's heroes. However, the citizens of Zephyr saw through his deceit and began to chip away at the statue, transforming it into a monument to the true heroes: Riley, Oliver, Rosie, Honey, and Valor.",
+   "With the threat of the wall and the Shadowstalker myth debunked, the people of Zephyr learned to live in harmony with nature and respect the creatures that shared their land. Riley, now a renowned hero, continued to embark on adventures and explore the world beyond Zephyr, always accompanied by his loyal friends and the magnificent Valor.",
+   "And so, the story of Riley and his friends became a legend, a testament to the power of friendship, courage, and the unwavering belief in the goodness of all creatures, no matter how different they might appear."
+  ]
+ },
+ {
+  "qid": "l0071_fp",
+  "kind": "false_premise",
+  "question": "Why did Alex finally hand the glowing artifact over to the sinister traveling salesman instead of using it against him?",
+  "story_paragraphs": [
+   "Once upon a time, in a small, dusty town called Serendipity, a young boy named Alex lived with his family. Alex was an unlikely hero, for he was shy, introverted, and seemed to have no extraordinary abilities. Yet, his journey was about to take a turn that would change his life and the lives of those around him.",
+   "Alex's father, Thomas, was a kind-hearted and hardworking man who ran a small general store in the heart of the town. His mother, Emily, was a gentle and nurturing woman who spent her days taking care of the family and volunteering at the local community center. Alex had an older sister, Laura, who was a straight-A student and the pride of their family. Despite their differences, the family was very close-knit and loved each other deeply.",
+   "One fateful day, a traveling salesman named Mr. Johnson arrived in Serendipity. He was a tall, imposing man with a mysterious air about him. He claimed to be selling rare and exotic goods from faraway lands, but there was something about him that made the townsfolk uneasy.",
+   "As the days passed, Mr. Johnson's influence began to spread throughout the town. He would often be seen in the company of the Mayor and other important town officials, and soon enough, the people of Serendipity found themselves under his sway. It was as if a dark cloud had descended upon the town, and the once-happy and friendly residents were slowly being transformed into obedient and fearful subjects.",
+   "It wasn't long before the people of Serendipity started to miss the simple pleasures of their lives. They no longer laughed or smiled, and the town's once vibrant colors had been replaced by a somber and gloomy atmosphere. The town's businesses began to suffer, and many families, including the Thompson family, were struggling to make ends meet.",
+   "One day, while Alex was walking home from school, he stumbled upon a hidden cave at the edge of the forest. Inside the cave, he discovered a mysterious, glowing artifact. As he held the artifact in his hands, he felt a strange, yet powerful energy coursing through him. He knew, deep down, that this artifact was the key to saving his town and his family.",
+   "In that moment, Alex made a decision. He would use the artifact's power to vanquish the evil that had befallen Serendipity and restore happiness to his beloved hometown. But first, he needed to learn how to harness its power and protect himself from the sinister forces that were surely watching him.",
+   "As Alex began his journey, he realized that the artifact was not only granting him incredible powers but also testing his strength, courage, and wisdom. He encountered many challenges along the way, but through perseverance and determination, he overcame each obstacle.",
+   "Throughout his journey, Alex was accompanied by a motley crew of unlikely allies. There was Sarah, a brave and fiercely independent young woman who had been driven from her home by Mr. Johnson's influence. There was also Tim, a timid but brilliant inventor who had been ostracized by his peers for his unconventional ideas. And, finally, there was Max, a wise and enigmatic stranger who seemed to appear whenever Alex needed guidance.",
+   "Together, this group of misfits embarked on a daring quest to save Serendipity from the clutches of evil. Along the way, they would face numerous trials and tribulations, but their unwavering belief in one another and their determination to make their town a better place kept them going.",
+   "As their journey progressed, Alex and his friends began to learn more about the true nature of the artifact and the power it contained. They discovered that it was an ancient relic, forged by a long-lost civilization that had once ruled the world. The artifact's power was derived from the collective thoughts, hopes, and dreams of the people of Serendipity, and as long as it was in Alex's possession, he could use it to protect his town from harm.",
+   "However, they also learned that the artifact was not without its flaws. It was a double-edged sword, and if Alex were to wield its power recklessly, it could easily be turned against him and his friends. This realization weighed heavily on Alex's shoulders, as he knew that he must be careful not to let the power corrupt him.",
+   "As the days turned into weeks, and the weeks into months, Alex and his friends continued their quest to save Serendipity. They faced countless challenges and battles, and along the way, they made many new friends and allies. However, the road was fraught with danger, and they suffered many losses along the way.",
+   "In the end, it was Alex's unwavering belief in the power of love, friendship, and community that would see him through. As he stood before Mr. Johnson, armed with the artifact and the knowledge he had gained on his journey, he realized that the true source of his strength lay not in the artifact, but in the love and support of his friends and family.",
+   "With a newfound sense of purpose, Alex channeled the power of the artifact and unleashed a torrent of energy that tore through Mr. Johnson and his minions, banishing them from Serendipity forever. As the dust settled and the townsfolk emerged from their homes, they were greeted by a sight that filled their hearts with joy.",
+   "Serendipity was once again a vibrant and thriving community, and the people who called it home were more united than ever before. The evil influence of Mr. Johnson had been vanquished, and the town was free to return to its former glory.",
+   "In the years that followed, Alex continued to hone his skills and use his powers for the betterment of his town and its people. He became a beacon of hope for all those who knew him, and his name was spoken with reverence and admiration.",
+   "And so, the legend of the Unlikely Hero, Alex Thompson, lived on in the hearts and minds of the people of Serendipity. For it was he who had shown them that even the most ordinary person could achieve extraordinary things, and that the power of love, friendship, and community was far greater than any force of darkness."
+  ]
+ },
+ {
+  "qid": "l0015_nn",
+  "kind": "no_name",
+  "question": "On a routine exploration trip to a faraway galaxy, what grim message does the ship's language expert translate from the inscriptions carved around an unfamiliar gravitational abyss?",
+  "paragraph": "The black hole seemed to be calling them, inviting them to a dark and unknown realm. Dr. Chen decoded ancient alien symbols etched on the event horizon, revealing a dire prophecy: \"The one who enters shall never return.\""
+ },
+ {
+  "qid": "l0003_nn",
+  "kind": "no_name",
+  "question": "When a peacock mayor puts up a sculpture of his own image, supposedly to celebrate the rescuers of a lion-eagle beast, how do the townsfolk react once they realise the lie?",
+  "paragraph": "In a final act of defiance, Percy erected a statue of himself, claiming it was to honor the city's heroes. However, the citizens of Zephyr saw through his deceit and began to chip away at the statue, transforming it into a monument to the true heroes: Riley, Oliver, Rosie, Honey, and Valor."
+ }
+]

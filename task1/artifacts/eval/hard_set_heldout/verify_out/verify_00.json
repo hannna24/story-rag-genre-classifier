@@ -1,0 +1,331 @@
+[
+ {
+  "qid": "l0194_rw",
+  "answerable": "no",
+  "specific": "no",
+  "premise": null,
+  "reason": "paragraph states the 5 am routine but not why; generic"
+ },
+ {
+  "qid": "l0124_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "converter joined energy grid and cut waste"
+ },
+ {
+  "qid": "l0165_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "indomitable spirit"
+ },
+ {
+  "qid": "l0184_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "magical amulet from the Tree of Knowledge"
+ },
+ {
+  "qid": "l0179_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "education, healthcare, infrastructure reforms"
+ },
+ {
+  "qid": "l0178_rw",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "paragraph says counterattack was mounted, not why"
+ },
+ {
+  "qid": "l0131_rw",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "paragraph does not say Elena was the one liberated; ambiguous who rescued whom"
+ },
+ {
+  "qid": "l0172_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "Whisker devised an antidote"
+ },
+ {
+  "qid": "l0174_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "saddened by Aquila's greed; pact and true wealth"
+ },
+ {
+  "qid": "l0140_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "sudden violent storm"
+ },
+ {
+  "qid": "l0141_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "discovered during covert surveillance investigation"
+ },
+ {
+  "qid": "l0177_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "VR could create a world within a world"
+ },
+ {
+  "qid": "l0189_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "used wind to flank and pick off Cutter's gang"
+ },
+ {
+  "qid": "l0198_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "escape desert, reach Elpis"
+ },
+ {
+  "qid": "l0127_rw",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "mission purpose not stated in paragraph"
+ },
+ {
+  "qid": "l0180_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "promise resonated, Rebellion grew, tensions boiled"
+ },
+ {
+  "qid": "l0163_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "wants Sunset Ranch fortune; cunning ruthless"
+ },
+ {
+  "qid": "l0159_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "torn between justice and desire to expose them"
+ },
+ {
+  "qid": "l0145_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "rare lethal cardiac disease took over the city"
+ },
+ {
+  "qid": "l0145_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "rare lethal cardiac disease took over New York"
+ },
+ {
+  "qid": "l0174_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "reminded him of pact and true wealth, saddened by greed"
+ },
+ {
+  "qid": "l0196_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "assault on The Order's fortress, confronted Malphas"
+ },
+ {
+  "qid": "l0181_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "final desperate attack on the Iron Cogwheel"
+ },
+ {
+  "qid": "l0195_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "hailed as heroes, love story a beacon of hope"
+ },
+ {
+  "qid": "l0185_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "final chance to catch the Phantom Pharaoh"
+ },
+ {
+  "qid": "l0193_rw",
+  "answerable": "yes",
+  "specific": "no",
+  "premise": null,
+  "reason": "generic detective reputation; fits many stories"
+ },
+ {
+  "qid": "l0135_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "choice between quest and surrendering artifact to the Shadow"
+ },
+ {
+  "qid": "l0166_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "Evergreen, Scorched Sands, Frostfang; ruins, hidden cities"
+ },
+ {
+  "qid": "l0198_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "escape desert, reach Elpis"
+ },
+ {
+  "qid": "l0127_nn",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "mission purpose not stated in paragraph"
+ },
+ {
+  "qid": "l0122_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "new society free from corruption and greed"
+ },
+ {
+  "qid": "l0147_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "respected philosopher whose counsel is sought"
+ },
+ {
+  "qid": "l0149_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "buried deep in the heart of the forest"
+ },
+ {
+  "qid": "l0180_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "promise resonated, Rebellion grew, tensions boiled"
+ },
+ {
+  "qid": "l0131_nn",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "paragraph does not say Elena leads the spirits; ambiguous roles"
+ },
+ {
+  "qid": "l0152_rw",
+  "answerable": "yes",
+  "specific": "no",
+  "premise": null,
+  "reason": "generic time-travel ripple question; Alex common"
+ },
+ {
+  "qid": "l0184_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "magical amulet"
+ },
+ {
+  "qid": "l0179_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "education, healthcare, infrastructure reforms"
+ },
+ {
+  "qid": "l0197_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "provoke US-USSR war, fill power vacuum"
+ },
+ {
+  "qid": "l0160_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "sacrifices own safety for the city"
+ },
+ {
+  "qid": "l0173_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "phenomena subsided and stopped"
+ },
+ {
+  "qid": "l0120_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "consumed by newfound power"
+ },
+ {
+  "qid": "l0138_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "fortress lair hidden in caves"
+ },
+ {
+  "qid": "l0123_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "explore the unknown, discoveries for the Federation"
+ },
+ {
+  "qid": "l0133_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "keeps gifts secret, free from prying eyes"
+ },
+ {
+  "qid": "l0153_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "settlers fleeing disaster, tasked to guard against Great Darkness"
+ },
+ {
+  "qid": "l0123_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "explore the unknown, discoveries for the Federation"
+ }
+]

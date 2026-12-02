@@ -1,0 +1,102 @@
+[
+ {
+  "item": "l0060",
+  "reworded": "How did Captain Jameson's long space voyage finally wrap up for him and his shipmates?",
+  "reworded_name": "Captain Jameson",
+  "no_name": "After a starship commander uncovers a resource-hungry race of glowing blue aliens living beneath a toxic exoplanet, how does his whole expedition finally wrap up?",
+  "false_premise": "How did Captain Jameson lose his life in the final fight against the ruthless leader of the rogue alien faction?",
+  "false_premise_name": "Captain Jameson",
+  "why_false": "Captain Jameson survives: his team defeats the rebel leader and captures him, and the crew returns home hailed as heroes.",
+  "note": ""
+ },
+ {
+  "item": "l0061",
+  "reworded": "How did Captain Reynolds and her shipmates react after exchanging oaths of allegiance with the rebel aliens in the hidden cavern?",
+  "reworded_name": "Captain Reynolds",
+  "no_name": "After years as fugitives from a telepathic, caste-ruled alien government, how do an exploring ship's human and alien shipmates react once they and the rebel aliens swear allegiance to each other in a hidden cavern?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0063",
+  "reworded": "How did Captain Cogsworth's expedition cope with the hostile wilderness while pressing on toward the legendary treasure-filled settlement?",
+  "reworded_name": "Captain Cogsworth",
+  "no_name": "After a cryptographer cracks the code on an old explorer's map, how does the airship's party push on across the island's savage wilds while hunting a legendary treasure metropolis?",
+  "false_premise": "Why did the incantation meant to lift the ancient sorcerer's curse fail when Captain Cogsworth's team attempted it?",
+  "false_premise_name": "Captain Cogsworth",
+  "why_false": "The incantation works: as the crew's inventor finishes reciting it, a bolt of lightning strikes the city and the curse is broken.",
+  "note": ""
+ },
+ {
+  "item": "l0066",
+  "reworded": "In the end, how did people come to regard Jack Reynolds, and what enduring impact did he have on his nation and beyond?",
+  "reworded_name": "Jack Reynolds",
+  "no_name": "How did people come to regard a farmer's son who rose to lead his nation as its first working-class head of government and died of cancer, and what enduring impact did he have?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": "The original question asks why he chose his cause, which the gold paragraph does not state (it only sums up his life and how he was remembered), so both questions ask its main fact instead: how people came to regard him and the lasting impact he had."
+ },
+ {
+  "item": "l0067",
+  "reworded": "What methods did John and his assistant adopt while trying to work out who the disguised figure really was?",
+  "reworded_name": "John",
+  "no_name": "What methods do a young defense lawyer and his assistant adopt to identify the hooded stranger seen on a nearby building's security footage, hoping to clear a woman accused of murdering her husband?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0068",
+  "reworded": "What was Jason's first impression of the mood among the builders and staff when he arrived at his new job?",
+  "reworded_name": "Jason",
+  "no_name": "When an ambitious young manager is newly hired by a small building firm that has been around for three generations, what impression does he get of the mood among his colleagues upon his arrival?",
+  "false_premise": "Why was Mark dismissed from the building company after the ambitious newcomer and his allies exposed his sabotage?",
+  "false_premise_name": "Mark",
+  "why_false": "Mark is never dismissed: when confronted with the evidence he agrees to seek help, make amends and work alongside Jason on the new project.",
+  "note": ""
+ },
+ {
+  "item": "l0069",
+  "reworded": "Why did the celestial guardians confer a special favor on Eldron and his priestly companion in the forest temple?",
+  "reworded_name": "Eldron",
+  "no_name": "Why do the heavenly rulers shower an orphaned scholar and a high priest with favor once the scholar starts deciphering an ancient parchment in a long-forgotten temple deep in a forest?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0071",
+  "reworded": "What made Alex so sure that the shining relic he came across was the answer to rescuing his neighbors and relatives?",
+  "reworded_name": "Alex",
+  "no_name": "Why does a timid boy from a dusty hamlet oppressed by a sinister traveling merchant decide that the luminous relic he finds in a grotto beside the woods can rescue everyone he loves?",
+  "false_premise": "Why did Alex finally hand the glowing artifact over to the sinister traveling salesman instead of using it against him?",
+  "false_premise_name": "Alex",
+  "why_false": "Alex never gives the artifact away: he channels its energy against the traveling salesman and banishes him and his minions from the town forever.",
+  "note": ""
+ },
+ {
+  "item": "l0072",
+  "reworded": "Which leader of a survivor band did Jack overpower in the decisive showdown that rescued his birthplace from oppression?",
+  "reworded_name": "Jack",
+  "no_name": "In the story where a giant space rock threatens the planet, who does the astrophysicist's mercenary brother overpower in the decisive showdown that frees the small community where he grew up from oppression?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0073",
+  "reworded": "What was Johann's idea for delivering an upbeat communication to his countrymen by means of the colossal enemy gun at the secret facility?",
+  "reworded_name": "Johann",
+  "no_name": "In the comedy about a squad of farmers turned soldiers, how does the lanky joker among them intend to get an upbeat communication to their countrymen once they reach the enemy's secret weapon site?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ }
+]

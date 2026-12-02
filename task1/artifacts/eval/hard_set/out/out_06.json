@@ -1,0 +1,102 @@
+[
+ {
+  "item": "l0074",
+  "reworded": "What perilous challenge must Amara overcome to reach the reality-bending relic that she is searching for?",
+  "reworded_name": "Amara",
+  "no_name": "What perilous challenge must a young visiting scholar and a renegade operative of a shadowy secret society overcome to reach the reality-controlling relic hidden at the centre of their metropolis?",
+  "false_premise": "Why does Cassius finally turn on the young scholar he rescued and deliver her to her pursuers?",
+  "false_premise_name": "Cassius",
+  "why_false": "Cassius never betrays Amara: the rogue agent rescues her from the assassins, swears to protect her, and the two remain allies until the Mastermind is defeated and the city is saved.",
+  "note": ""
+ },
+ {
+  "item": "l0075",
+  "reworded": "Who was the dangerous rival with an outstanding reputation that confronted Alex when the visiting football club came to the village?",
+  "reworded_name": "Alex",
+  "no_name": "Who was the visiting club's most dangerous attacker, boasting an outstanding career history, who confronted the small village's prolific goal-scorer?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0077",
+  "reworded": "What drives the private eye Thomas to keep resisting evil even though the struggle is perpetual?",
+  "reworded_name": "Thomas",
+  "no_name": "Why do the private eye and his veteran cop friend, after crushing a syndicate that was producing drug-created super-soldiers, still pledge to keep resisting evil although the struggle is perpetual?",
+  "false_premise": "How does Thomas lose his life while sabotaging the laboratory that is about to unleash the super-soldiers?",
+  "false_premise_name": "Thomas",
+  "why_false": "Thomas does not die: he and Simmons disable the release mechanism, return to the city, dismantle Nightfall and vow to keep fighting.",
+  "note": ""
+ },
+ {
+  "item": "l0078",
+  "reworded": "What did the horticulturist James do to keep his blooming haven a cherished landmark for the local residents?",
+  "reworded_name": "James",
+  "no_name": "After saving his magical park from a ruthless shopping-mall tycoon, what did the green-thumbed young man do afterwards to keep it a cherished landmark for the community?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0079",
+  "reworded": "Why did the herbalist Lila develop such a strong bond with the peculiar winged creature she was tending?",
+  "reworded_name": "Lila",
+  "no_name": "Why did the town herbalist, exploring a mysteriously hushed forest, instantly form a deep kinship with the wounded winged creature of gleaming plumage she was tending?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0080",
+  "reworded": "By what means did Lily ultimately overcome the sorceress and her horde of minions?",
+  "reworded_name": "Lily",
+  "no_name": "How did the twelve-year-old girl who received an anonymous parcel and teamed up with a skilled outcast archer finally defeat the wicked sorceress and her horde of monsters in the concealed lair?",
+  "false_premise": "Why does Lily hand the golden key over to the sorceress when they meet face to face in the lair?",
+  "false_premise_name": "Lily",
+  "why_false": "Lily never hands over the key: she keeps it and channels its power into a torrent of light that banishes Morgana and her army of darkness.",
+  "note": ""
+ },
+ {
+  "item": "l0081",
+  "reworded": "What unforeseen impact will the steam-driven contraption that the tinkerer Archibald is building have on the lives of the local population?",
+  "reworded_name": "Archibald",
+  "no_name": "What unforeseen consequence will the colossal clockwork protector that a youthful steam-and-sorcery tinkerer is building have for the residents of his teeming metropolis?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0082",
+  "reworded": "What drives Lila to roam beyond the protection of the settlement and into the perilous, barren expanse?",
+  "reworded_name": "Lila",
+  "no_name": "Why did the celebrated researcher, who grew up in a bunker and brought back a glowing crystal, choose to leave her community's refuge and push further into the irradiated desert?",
+  "false_premise": "How does Lila lose her life while channeling the crystal's energy against the dark entity in the decisive battle?",
+  "false_premise_name": "Lila",
+  "why_false": "Lila does not die: she channels the artifact's energy to banish The Shadow, survives, and goes on leading her people as the hero foretold by The Guardian.",
+  "note": ""
+ },
+ {
+  "item": "l0083",
+  "reworded": "What lasting legacy do the soldiers commanded by Alex leave behind once the hostilities have ceased?",
+  "reworded_name": "Alex",
+  "no_name": "What lasting legacy do the elite commandos who defended a rural village against a ruthless militia, with help from a feisty local girl, leave behind once the hostilities cease?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0084",
+  "reworded": "What goal drove Isabella to travel to the homeland of her forebears after gaining her extraordinary gifts?",
+  "reworded_name": "Isabella",
+  "no_name": "Why did the last surviving heir of a cursed ancient dynasty, who lifted the curse by touching a legendary gemstone in the catacombs, head for her forebears' fabled capital?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ }
+]

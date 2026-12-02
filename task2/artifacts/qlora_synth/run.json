@@ -1,0 +1,63 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "quantization": "4-bit NF4, double quant, fp16 compute",
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "processes": 2,
+  "train_stories": 699,
+  "train_examples": 1032,
+  "augment_windows": 0,
+  "windows_added": 0,
+  "synthetic_file": "task2/artifacts/synthetic/synthetic_stories.jsonl",
+  "synthetic_stories_added": 333,
+  "tokens_per_example": {
+    "median": 1603,
+    "max": 4068
+  },
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "layers": 248,
+    "kinds": [
+      "down_proj",
+      "gate_proj",
+      "in_proj_a",
+      "in_proj_b",
+      "in_proj_qkv",
+      "in_proj_z",
+      "k_proj",
+      "o_proj",
+      "out_proj",
+      "q_proj",
+      "up_proj",
+      "v_proj"
+    ],
+    "trainable_params": 32464896
+  },
+  "optim": {
+    "lr": 0.0002,
+    "schedule": "cosine",
+    "warmup_steps": 6,
+    "effective_batch": 16,
+    "epochs_planned": 3,
+    "stopped_after": 3,
+    "resumed": false,
+    "init_adapter": null,
+    "epoch_offset": 0,
+    "init_scale": null
+  },
+  "steps_per_epoch": 65,
+  "wall_seconds_this_run": 10581.6,
+  "seconds_per_example_per_epoch": 3.42,
+  "peak_vram_gb_per_gpu": [
+    9.16,
+    9.17
+  ],
+  "seed": 42,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.24.1",
+  "peft": "0.22.0"
+}

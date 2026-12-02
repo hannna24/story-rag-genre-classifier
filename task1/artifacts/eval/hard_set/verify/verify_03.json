@@ -1,0 +1,457 @@
+[
+ {
+  "qid": "l0042_nn",
+  "kind": "no_name",
+  "question": "Which clandestine group, run by a disillusioned former army tactician, has long been quietly striking an eco-friendly futuristic metropolis and its partners?",
+  "paragraph": "The Resurgence had been operating in the shadows for years, carrying out covert attacks on Harmony City and its allies. Their actions had been largely unnoticed, as the city's security forces were focused on maintaining peace and order within their borders."
+ },
+ {
+  "qid": "l0115_rw",
+  "kind": "reworded",
+  "question": "Who makes up the crew of specialists that Alex recruited to counter the rising menace posed by elite digital criminals?",
+  "paragraph": "Alex's firm was dedicated to protecting the world from the growing threat of the Quantum Hackers. Alongside her, she had assembled a team of experts, each with their own unique skills and talents. There was her estranged brother, Adam, an expert in artificial intelligence and machine learning; her best friend, Javier, a former Army Ranger turned private security contractor; and her protégé, Sarah, a prodigious quantum physicist and coder."
+ },
+ {
+  "qid": "l0038_nn",
+  "kind": "no_name",
+  "question": "In a futuristic perfect society, who gets recruited by the charismatic schemer plotting to topple its elderly rulers by wrecking the monorail?",
+  "paragraph": "To carry out his plan, Xander enlisted the help of a group of disaffected individuals who were dissatisfied with the city's utopian ideals and who were willing to do whatever it took to bring about change, even if it meant sacrificing the harmony that they had once sought to preserve."
+ },
+ {
+  "qid": "l0096_rw",
+  "kind": "reworded",
+  "question": "Who is the merciless, formidable chief of the dark-magic cabal whom Alex clashes with inside its stronghold?",
+  "paragraph": "In the heart of the fortress, they finally come face-to-face with the Shadow Syndicate's enigmatic leader, a man named Arcturus, who is as ruthless as he is powerful. Arcturus revels in his own wickedness, and he is utterly unrepentant in his quest to bring about the city's destruction. As he and Alex engage in a fierce battle of wills, the fate of the city hangs in the balance."
+ },
+ {
+  "qid": "l0060_fp",
+  "kind": "false_premise",
+  "question": "How did Captain Jameson lose his life in the final fight against the ruthless leader of the rogue alien faction?",
+  "story_paragraphs": [
+   "In the year 2250, Earth was no longer the solitary haven it once was. The human race had expanded its reach into the vast, uncharted territories of the cosmos, establishing colonies on distant planets and moons. The Earth Federation, a governing body formed to oversee the newly formed interstellar communities, sought to maintain order and ensure the safety of its citizens.",
+   "The story begins with our protagonist, Captain Jameson, a seasoned astronaut and commander of the starship, the USS Galileo. His mission: to investigate a newly discovered exoplanet named Neptune Prime, located in the Goldilocks Zone of its star system, a region where conditions were believed to be conducive for life.",
+   "As Captain Jameson and his crew of diverse backgrounds and exceptional skills embarked on their journey, they were faced with a series of challenges and unexpected events. Their initial excitement was tempered by the harsh realities of space travel, as they grappled with the perils of isolation, resource scarcity, and the unpredictability of space.",
+   "Neptune Prime, as it turned out, was not as idyllic as it appeared on the surface. Upon arrival, the crew discovered a hostile environment, with a harsh climate and an atmosphere teeming with toxic gases. However, they also detected signs of intelligent life, emanating from an underground city.",
+   "Captain Jameson decided to send an exploratory team to investigate the source of the signal. Comprised of Luna, a skilled geologist, and Omar, a versatile engineer, the team ventured into the alien underworld. They encountered a sophisticated civilization, inhabited by a race of beings known as the Neptunians.",
+   "The Neptunians were an enigmatic species, with a bioluminescent skin that shimmered in various hues of blue and purple. Their city, constructed deep beneath the planet's surface, was a marvel of engineering and architecture, with towering crystalline structures that harnessed the power of the planet's unique energy sources.",
+   "Captain Jameson and his crew established diplomatic relations with the Neptunians, learning about their society and culture. The Neptunians, it seemed, had been observing humanity for quite some time, and had developed a deep understanding of the Earth Federation's technological advancements and political systems.",
+   "The crew of the USS Galileo was initially welcomed with open arms, but as time went on, tensions began to arise. The Neptunians revealed their true intentions: they were a resource-depleted civilization, seeking to exploit Earth's resources to sustain their own existence. They were not interested in peaceful coexistence, but rather, a symbiotic relationship in which Earth would serve as a resource-rich satellite of Neptune Prime.",
+   "Faced with this revelation, Captain Jameson was left with a difficult decision: to uphold the principles of the Earth Federation and protect the rights of his people, or to succumb to the allure of the advanced technology and resources that the Neptunians offered.",
+   "As the situation deteriorated, a rogue faction within the Neptunian society emerged, led by a charismatic and ruthless leader named Zoren. Zoren sought to take advantage of the situation and seize power, not only on Neptune Prime but across the galaxy. He believed that with Earth's resources, he could build an unstoppable empire and dominate the cosmos.",
+   "Captain Jameson and his crew, now united in their resolve to protect Earth, embarked on a daring mission to thwart Zoren's plans and expose the Neptunians' true intentions. As they delved deeper into the heart of the Neptunian city, they discovered a hidden chamber, containing a powerful energy source that the Neptunians had been using to manipulate the planet's energy field.",
+   "With the help of Luna and Omar, they managed to sabotage the energy source, plunging the city into chaos and confusion. The crew of the USS Galileo, along with a group of dissident Neptunians who opposed Zoren's regime, launched a counterattack against the rogue faction.",
+   "In a climactic battle, Captain Jameson and his team faced off against Zoren and his forces in the heart of the Neptunian city. As the two sides clashed, the crew of the USS Galileo managed to outmaneuver and defeat Zoren's forces, ultimately capturing Zoren himself.",
+   "With Zoren's defeat, the Neptunian people began to question the motives of their leaders and the true nature of their society. As the Earth Federation's influence grew, a wave of reform swept across Neptune Prime, leading to a new era of cooperation and mutual respect between the two species.",
+   "Captain Jameson and his crew returned to Earth, hailed as heroes for their bravery and ingenuity. The story of Neptune Prime served as a cautionary tale, highlighting the importance of diplomacy and the dangers of exploiting resources for personal gain.",
+   "And so, the Galactic Odyssey came to an end, with the Earth Federation and the Neptunians embarking on a journey of mutual understanding and cooperation. The tale of Captain Jameson and the crew of the USS Galileo would be remembered for generations to come, as a testament to the indomitable spirit of humanity and the unbreakable bonds forged in the vast, uncharted territories of the cosmos."
+  ]
+ },
+ {
+  "qid": "l0101_rw",
+  "kind": "reworded",
+  "question": "What motivated Sarah, a visual artist lured away from a competitor, to take a job at a marketing firm?",
+  "paragraph": "The story begins with the arrival of a new employee, Sarah Thompson, a brilliant graphic designer who was poached from a rival agency. Sarah was a talented young woman who had the ability to breathe life into even the most mundane concepts. She was a quick learner and had a keen eye for detail. Sarah was also ambitious and wanted to make her mark in the world of advertising."
+ },
+ {
+  "qid": "l0116_rw",
+  "kind": "reworded",
+  "question": "Why did Samuel come to be seen as a beacon of optimism among settlers in the unruly frontier lands?",
+  "paragraph": "As for Samuel \"The Shadow\" Stone, he continued his pursuit of justice, tracking down the most notorious outlaws in the West. He became a symbol of hope for the people living in the lawless territories of the Old West."
+ },
+ {
+  "qid": "l0100_nn",
+  "kind": "no_name",
+  "question": "In a near-future world where cities have fused into one giant urban sprawl, what difference did the invention of a lightning-fast link between the stars make to how people investigate faraway places?",
+  "paragraph": "Among the many marvels of this new era was the creation of the Quantum Internet, a network that transcended the boundaries of time and space, allowing instantaneous communication across the cosmos. This revolutionary technology had ushered in a new age of exploration and discovery, as humanity ventured forth into the unknown realms of the universe."
+ },
+ {
+  "qid": "l0013_nn",
+  "kind": "no_name",
+  "question": "After a small valley town's eco-activists, aided by a double agent inside the polluting company, sabotage its facilities and stage a huge peaceful protest, what do they keep doing afterwards?",
+  "paragraph": "In the aftermath of their triumph, the Guardians of the Green continued to work tirelessly to protect the environment and promote sustainable practices. They knew that their fight was far from over, and they remained vigilant, ready to confront any new threats to the natural world."
+ },
+ {
+  "qid": "l0001_nn",
+  "kind": "no_name",
+  "question": "In the story about a young library worker who follows a riddling poem to a powerful relic beneath the streets, which evil being wants to devour all sorcery and leave everything in endless night?",
+  "paragraph": "As Lila and her newfound companions delve deeper into the mysteries of The Last Whisper, they encounter a sinister force that threatens the existence of both the hidden world and the city above. A malevolent entity known as The Shadow seeks to consume all magic and plunge the world into eternal darkness."
+ },
+ {
+  "qid": "l0067_nn",
+  "kind": "no_name",
+  "question": "What methods do a young defense lawyer and his assistant adopt to identify the hooded stranger seen on a nearby building's security footage, hoping to clear a woman accused of murdering her husband?",
+  "paragraph": "John and Lisa were determined to find the person behind the mask and bring them to justice. They began to comb through old case files, interview witnesses, and track down potential leads. Their pursuit of the truth would lead them down a dark and twisted path, one that would test the limits of their courage and determination."
+ },
+ {
+  "qid": "l0060_nn",
+  "kind": "no_name",
+  "question": "After a starship commander uncovers a resource-hungry race of glowing blue aliens living beneath a toxic exoplanet, how does his whole expedition finally wrap up?",
+  "paragraph": "And so, the Galactic Odyssey came to an end, with the Earth Federation and the Neptunians embarking on a journey of mutual understanding and cooperation. The tale of Captain Jameson and the crew of the USS Galileo would be remembered for generations to come, as a testament to the indomitable spirit of humanity and the unbreakable bonds forged in the vast, uncharted territories of the cosmos."
+ },
+ {
+  "qid": "l0101_nn",
+  "kind": "no_name",
+  "question": "What drove the visual artist lured away from a competing studio to take a job at a big-city marketing firm that later split into two feuding camps?",
+  "paragraph": "The story begins with the arrival of a new employee, Sarah Thompson, a brilliant graphic designer who was poached from a rival agency. Sarah was a talented young woman who had the ability to breathe life into even the most mundane concepts. She was a quick learner and had a keen eye for detail. Sarah was also ambitious and wanted to make her mark in the world of advertising."
+ },
+ {
+  "qid": "l0048_fp",
+  "kind": "false_premise",
+  "question": "Why did Carlos lose his final duel with the warlord and let him seize the legendary blade?",
+  "story_paragraphs": [
+   "In the year 1492, a young swordsman named Carlos embarked on a daring adventure to retrieve the legendary Sword of Valor. It was said that the sword held the power to protect its wielder from all harm and bring justice to the land.",
+   "Carlos, armed with only his wits and a worn-out dagger, journeyed through treacherous terrains and faced countless dangers. He overcame deadly traps, defeated fearsome creatures, and outsmarted cunning foes.",
+   "His travels led him to the hidden fortress of the evil warlord, Alistair, who sought to possess the Sword of Valor to rule the world. In a climactic duel, Carlos fought valiantly, using every ounce of his strength and skill.",
+   "Ultimately, Carlos emerged victorious, claiming the Sword of Valor. He returned it to the kingdom, restoring peace and earning his place among the legends of history."
+  ]
+ },
+ {
+  "qid": "l0083_nn",
+  "kind": "no_name",
+  "question": "What lasting legacy do the elite commandos who defended a rural village against a ruthless militia, with help from a feisty local girl, leave behind once the hostilities cease?",
+  "paragraph": "The Unyielding Battlefield is a story of courage, sacrifice, and the indomitable human spirit. It is a tale of heroes who fought against all odds to protect their people and their way of life, and of the bonds of friendship and loyalty that were forged in the crucible of war. And while the battles may have ended, the struggle for peace and justice continues, as the heroes of the story continue to fight for a better world."
+ },
+ {
+  "qid": "l0113_rw",
+  "kind": "reworded",
+  "question": "What obstacles must Lysander and his fellow travelers get past to earn admission to the ancient storehouse of knowledge their ancestors left behind?",
+  "paragraph": "The Cradle was protected by a series of intricate puzzles and trials, designed to test the worthiness of those who sought to unlock its secrets. As Lysander and his friends navigated these challenges, they were forced to confront their own fears and insecurities, as well as the darker aspects of their own nature."
+ },
+ {
+  "qid": "l0100_rw",
+  "kind": "reworded",
+  "question": "In the world where Elara lives, what difference did the arrival of a lightning-fast link between the stars make to how mankind investigates faraway places?",
+  "paragraph": "Among the many marvels of this new era was the creation of the Quantum Internet, a network that transcended the boundaries of time and space, allowing instantaneous communication across the cosmos. This revolutionary technology had ushered in a new age of exploration and discovery, as humanity ventured forth into the unknown realms of the universe."
+ },
+ {
+  "qid": "l0040_rw",
+  "kind": "reworded",
+  "question": "Which talisman did an enigmatic spellcaster give Amelia before she headed into the woods?",
+  "paragraph": "Armed with a powerful amulet that had been gifted to her by a mysterious sorcerer, Amelia entered the heart of the Enchanted Forest. The tree was massive, with branches that stretched out in every direction, weaving a canopy that covered the entire forest floor."
+ },
+ {
+  "qid": "l0087_fp",
+  "kind": "false_premise",
+  "question": "Why did Amelia choose to stage her own disappearance from the mansion?",
+  "story_paragraphs": [
+   "Detective James Harris, a seasoned investigator with a career spanning over twenty years, was known for his ability to unravel the most complex cases. The sun had just begun to rise on a cool autumn morning as he entered the sprawling mansion nestled in the quaint town of Elmswood. The house, a masterpiece of Victorian architecture, was known to belong to the enigmatic heiress, Amelia Winchester.",
+   "Amelia, a woman in her mid-twenties, was the sole inheritor of a vast fortune amassed by her late parents. However, she had mysteriously vanished a week ago, leaving her staff and friends in a state of panic. The local police had been stumped by the case, and the desperate family retainers had called in Detective Harris to solve the baffling mystery.",
+   "Upon entering the mansion, Detective Harris was greeted by the butler, Charles. Charles, a tall man with a stern demeanor, escorted the detective to the main drawing room where Amelia's closest friends and family members had gathered. Among them were Amelia's younger sister, Emily; her aunt, Lady Margaret; and her childhood friend, Thomas, a young lawyer.",
+   "Charles addressed the group, \"Mr. Harris, the family and I have placed our trust in you to uncover the truth behind Amelia's disappearance. We implore you to exhaust every possible lead and leave no stone unturned.\"",
+   "Detective Harris nodded solemnly, \"I assure you, I will do everything in my power to find Amelia and bring her home safely.\"",
+   "As the butler left the room, Detective Harris began his investigation. He meticulously scrutinized every detail of the case, from Amelia's recent social engagements to her potential enemies. During his inquiry, he discovered that Amelia had been receiving anonymous threats demanding her to hand over her entire fortune or face dire consequences.",
+   "With this new information, Detective Harris decided to delve deeper into the shadows of Elmswood's underbelly. He spent several days questioning the town's shadiest characters, including a notorious gang leader named Vincent \"The Viper\" Valenti. However, his inquiries led to no significant breakthroughs.",
+   "In the meantime, Amelia's sister Emily was also conducting her own investigation, secretly following the trail of her sister's mysterious disappearance. She had her suspicions that Amelia's estranged ex-boyfriend, Richard, was involved in her disappearance, but she lacked concrete evidence to support her claims.",
+   "One evening, as Detective Harris and Emily were independently pursuing their leads, they both stumbled upon a shocking discovery. In separate locations, they uncovered a series of cryptic messages hidden within the town's public records. The messages, when pieced together, revealed a hidden meeting between Amelia and an unknown individual just days before her disappearance.",
+   "Armed with this new information, Detective Harris and Emily decided to collaborate on the case. They agreed to keep their findings confidential, fearing that the revelation of their partnership would taint the investigation.",
+   "As they delved deeper into the case, they discovered that the mysterious individual Amelia had met with was none other than Richard, Amelia's estranged ex-boyfriend. In a twist of fate, Richard had recently returned to Elmswood after a lengthy absence, seeking to rekindle his relationship with Amelia. However, Amelia had been steadfast in her refusal to reconnect with him.",
+   "Detective Harris and Emily confronted Richard, who was taken aback by their discovery. He vehemently denied any involvement in Amelia's disappearance, insisting that he only wanted to reconcile with her.",
+   "However, as the investigation continued, more unsettling revelations came to light. It was discovered that a notorious forger, Horace Blackwood, had been secretly operating in Elmswood. Blackwood had been known to manipulate historical artifacts and forge valuable documents for criminal organizations. It was suspected that he might be involved in Amelia's disappearance, as her vast fortune made her an attractive target for his illicit activities.",
+   "As the evidence mounted against Blackwood, Detective Harris and Emily began to close in on the forger's whereabouts. They learned that he had been seen in the company of a woman who bore a striking resemblance to Amelia. This woman, it turned out, was none other than Blackwood's estranged sister, Isabella.",
+   "Isabella had long been estranged from her brother due to their father's will, which left her with a meager inheritance while bestowing the majority of the family fortune upon Horace. Consumed by jealousy and resentment, Isabella had devoted her life to seeking vengeance against her brother.",
+   "Detective Harris and Emily, with their suspicions aroused, decided to pay a visit to the forger's hidden workshop, located on the outskirts of Elmswood. Upon entering the workshop, they were shocked to find Amelia, alive and well, bound and gagged in the corner.",
+   "As they untied Amelia and listened to her harrowing account of her captivity, they realized that the entire scheme had been masterminded by Isabella, who had orchestrated Amelia's disappearance in a bid to frame Horace for her own criminal activities.",
+   "In a shocking twist, Isabella, who had been hiding in the shadows, revealed her true identity to the stunned detectives. She then proceeded to confess her crimes, admitting that she had forged a series of valuable documents and sold them to the highest bidder.",
+   "Detective Harris, with the help of Emily and the local police, arrested Isabella and brought her to justice. Horace, although innocent of the forgery charges, was arrested for his involvement in the criminal underworld. Amelia, overjoyed to be reunited with her family, returned to her mansion, her fortune secure and her reputation untarnished.",
+   "As the case of the vanishing heiress came to a close, Detective Harris and Emily were hailed as heroes, their relentless pursuit of the truth having saved Amelia from a life of crime and deceit. And as the sun set on the quaint town of Elmswood, the residents breathed a sigh of relief, knowing that justice had finally prevailed."
+  ]
+ },
+ {
+  "qid": "l0068_fp",
+  "kind": "false_premise",
+  "question": "Why was Mark dismissed from the building company after the ambitious newcomer and his allies exposed his sabotage?",
+  "story_paragraphs": [
+   "In a small, bustling town in the heart of Texas, nestled between the rolling hills and vast plains, stood a modest office building. This unassuming structure housed the headquarters of a small but thriving company known as \"Jensen & Sons Construction.\" The company had been in business for over three generations, and it specialized in the construction of residential and commercial buildings.",
+   "The company was well-respected within the community, and the people who worked there were dedicated, hardworking, and committed to maintaining the high standards that had been set by the company's founders. However, beneath the surface, tensions were brewing, and unforeseen events would soon bring these simmering tensions to a boiling point.",
+   "On a warm, sunny morning, the front door of the Jensen & Sons Construction office swung open, and a new face stepped into the office. This was Jason Turner, a young, ambitious man in his late twenties. Jason had recently moved to town in search of new opportunities, and he had heard about the strong reputation of Jensen & Sons Construction. Eager to make a name for himself and to contribute to the continued success of the company, Jason had applied for a position as a project manager, and to his delight, he had been offered the job.",
+   "As Jason walked into the office, he was greeted by the familiar sounds of construction workers discussing their latest projects, the faint hum of office equipment, and the occasional laughter from the employees as they shared jokes and stories. He was immediately struck by the sense of camaraderie that permeated the office, and he felt a sense of pride and belonging that he had not experienced in a long time.",
+   "Jason quickly proved himself to be an invaluable asset to the company. He was a natural-born leader, and he possessed an uncanny ability to bring out the best in the people he worked with. As he took on more and more responsibilities, his reputation within the company and the community grew, and soon enough, he was hailed as the \"golden boy\" of Jensen & Sons Construction.",
+   "However, as Jason's star continued to rise, so too did the jealousy and resentment of his colleagues. In particular, there was a man named Mark Thompson, who had been working at the company for nearly two decades. Mark was a skilled and experienced construction worker, but he had never been given the opportunity to advance within the company. He had always been content with his role, but as he watched Jason's rapid ascent, he couldn't help but feel a deep sense of injustice.",
+   "Mark began to harbor resentment not only towards Jason but also towards the company's management, who he believed were favoring the newcomer over long-time employees like himself. This resentment festered within him, and it eventually manifested itself in the form of passive-aggressive behavior and underhanded tactics, which he used to undermine Jason's authority and sabotage his projects.",
+   "As the weeks went by, the tensions between Jason and Mark reached a breaking point. The two men were constantly at odds, and their disagreements often spilled over into the workplace, causing chaos and confusion among the employees. The management of the company was well aware of the growing animosity between the two men, but they were reluctant to intervene, fearing that doing so would only exacerbate the situation.",
+   "Meanwhile, Jason was becoming increasingly frustrated and demoralized by the constant barrage of hostility he faced on a daily basis. He began to question his own abilities and his decision to join Jensen & Sons Construction, and he even began to entertain the idea of leaving the company and seeking employment elsewhere.",
+   "Just as Jason was on the verge of giving up and walking away from the company, he received news that would change the course of his life and the fate of Jensen & Sons Construction forever. The company had been awarded a lucrative contract to build a state-of-the-art facility for a major corporation, and it was up to Jason to oversee the project from start to finish.",
+   "This was the opportunity that Jason had been waiting for, the chance to prove himself as a project manager and to demonstrate the value he brought to the company. However, as he prepared to embark on this monumental project, he was faced with the daunting task of finding a way to resolve the simmering tensions between himself and Mark, and to restore harmony and productivity within the company.",
+   "As Jason pondered the best course of action, he realized that in order to succeed, he would need to employ a strategy that was as cunning and deceptive as the challenges he faced. He decided to enlist the help of his closest friends and colleagues, and together, they devised a plan to expose Mark's deceitful tactics and to bring him to justice.",
+   "The first step in their plan was to gather evidence of Mark's misconduct, which they did by carefully documenting his actions and recording his conversations with other employees. They also enlisted the help of a few sympathetic employees who were willing to testify against Mark in the event that their efforts to resolve the situation internally failed.",
+   "With a solid foundation of evidence in hand, Jason and his allies approached Mark and confronted him with the evidence of his misconduct. They offered him a choice: to either admit his wrongdoing and seek professional help for his issues, or to face the consequences of his actions, which could include termination of his employment.",
+   "Mark was taken aback by the evidence presented against him, and he was forced to confront the reality of his own behavior for the first time. After much soul-searching and reflection, he finally agreed to seek help for his issues and to make amends for his past actions. He also agreed to work alongside Jason on the company's new project, with the hope that the two men could put their differences aside and move forward together.",
+   "As the company embarked on the construction of the new facility, a sense of renewed hope and optimism began to permeate the office. The employees, who had once been divided by resentment and animosity, now worked together as a cohesive unit, united by a shared sense of purpose and a desire to see the project through to completion.",
+   "Jason and Mark, who had once been bitter adversaries, now found themselves forging a new bond, built on trust, respect, and a mutual commitment to the success of the company. Together, they navigated the challenges and obstacles that stood in their way, and they emerged stronger and more resilient than ever before.",
+   "The facility they constructed was a testament to the power of teamwork, perseverance, and the indomitable human spirit. It stood as a symbol of hope and a reminder of the importance of working together, even in the face of adversity.",
+   "As the years went by, Jensen & Sons Construction continued to thrive, and the story of Jason, Mark, and their incredible journey became the stuff of legend within the company. It served as a reminder to all who heard it that even in the darkest of times, and in the face of seemingly insurmountable challenges, it was possible to overcome adversity and to forge a new path forward, united by the bonds of friendship, loyalty, and a shared commitment to excellence.",
+   "And so, the tale of Jason, Mark, and the art of deception serves as a powerful reminder that even in the most difficult of circumstances, there is always hope, and that the power of human ingenuity, resilience, and the ability to adapt and learn from our mistakes can ultimately triumph over even the most insurmountable of obstacles."
+  ]
+ },
+ {
+  "qid": "l0087_nn",
+  "kind": "no_name",
+  "question": "While looking into the friends and foes of a missing wealthy young woman, what secret pressure over her inheritance does the veteran sleuth hired by her household uncover?",
+  "paragraph": "As the butler left the room, Detective Harris began his investigation. He meticulously scrutinized every detail of the case, from Amelia's recent social engagements to her potential enemies. During his inquiry, he discovered that Amelia had been receiving anonymous threats demanding her to hand over her entire fortune or face dire consequences."
+ },
+ {
+  "qid": "l0084_nn",
+  "kind": "no_name",
+  "question": "Why did the last surviving heir of a cursed ancient dynasty, who lifted the curse by touching a legendary gemstone in the catacombs, head for her forebears' fabled capital?",
+  "paragraph": "With her newfound power, Isabella set out to reclaim her ancestral city of Elysium and restore its former glory. Along the way, she encountered a cunning and ambitious sorcerer named Alaric, who sought to claim the Emerald Eye for himself and use its power to conquer the world."
+ },
+ {
+  "qid": "l0108_rw",
+  "kind": "reworded",
+  "question": "At the decisive moment of the clash, how did the self-aware program that Whitman helped build incapacitate the rival firm's machine minds?",
+  "paragraph": "In a stunning turn of events, the AI system managed to gain enough control over the defense mechanisms of RIT to launch a counterattack against GTS. Using cutting-edge technology, the AI system disabled GTS's own AI systems, rendering them powerless against the might of Project Genesis."
+ },
+ {
+  "qid": "l0086_nn",
+  "kind": "no_name",
+  "question": "Why does the manipulative politician who governs half of a divided metropolis, spurned by a mysterious man who could turn crowds with a gesture, start scheming to reclaim his influence and ruin his humble counterpart?",
+  "paragraph": "However, Mayor Monroe was not one to accept defeat easily. He was filled with jealousy and resentment towards Mayor Sinclair and the Finger, and he began to hatch a plan to regain his power and destroy his rival."
+ },
+ {
+  "qid": "l0104_rw",
+  "kind": "reworded",
+  "question": "Why is Richard overcome with amazement as daybreak spreads across his neighborhood?",
+  "paragraph": "As Richard gazed out the window, watching the sun rise over the small suburban town of Fairfield, he couldn't help but feel a sense of awe and wonder. He had come a long way since his 40th birthday, and he knew that he had many more adventures and challenges ahead of him."
+ },
+ {
+  "qid": "l0031_rw",
+  "kind": "reworded",
+  "question": "Who was the wicked wizard that Lily faced in her debut fight, as he schemed to exploit her pendant for sinister ends?",
+  "paragraph": "Lily's first battle as the Magical Girl was against an evil sorcerer named Malvagio, who had a dark and twisted heart. Malvagio sought to harness the power of the Enchanted Crystal for his own nefarious purposes, and he would stop at nothing to achieve his goal."
+ },
+ {
+  "qid": "l0050_rw",
+  "kind": "reworded",
+  "question": "What makes Dr. Harrington such a fearsome opponent for the two sleuths who tracked her down?",
+  "paragraph": "Their investigation led them to the mysterious Dr. Evelyn Harrington, a brilliant scientist who had long been rumored to have dabbled in dark arts and forbidden sciences. Dr. Harrington, a woman of great intellect and beauty, was a formidable adversary. She was the epitome of grace and poise, but beneath her elegant exterior lurked a cunning and ruthless mind."
+ },
+ {
+  "qid": "l0007_nn",
+  "kind": "no_name",
+  "question": "In the showdown between the town's lawman, a former outlaw, and the gang leader whose younger brother he once shot, why does the lawman say the other man's years of seeking revenge were pointless?",
+  "paragraph": "Samuel raised his hands, palms outward, in a placating gesture. \"I'm not the one running from anything, Cutter. You are. You're running from the truth, from the fact that you've wasted your life on a futile quest for vengeance.\""
+ },
+ {
+  "qid": "l0085_fp",
+  "kind": "false_premise",
+  "question": "Why did Captain Li Wei secretly defect to the ruthless alien conquerors that the crew was fighting?",
+  "story_paragraphs": [
+   "The year was 2145, and humanity had reached a new milestone in their quest for exploration and discovery. The International Space Exploration Agency (ISEA) had successfully developed a state-of-the-art spacecraft named the \"Odyssey Beyond the Stars,\" capable of traveling faster than light and reaching the farthest corners of the universe.",
+   "Dr. James Carter, a renowned astrophysicist, was chosen as the leader of the mission. Alongside him were four other highly skilled crew members, each representing a different nation: Dr. Sarah Martinez (USA), an expert in robotics and artificial intelligence; Captain Li Wei (China), a decorated astronaut with extensive experience in space navigation; Dr. Anjali Rao (India), a brilliant biologist and expert in extraterrestrial life; and Lieutenant Adrian Harris (UK), an ace pilot and engineer.",
+   "As the Odyssey Beyond the Stars departed from Earth, the crew was filled with excitement and anticipation. Their mission was to explore a distant exoplanet named Kepler-186f, believed to have the right conditions for life.",
+   "After months of traveling through space, they finally arrived at Kepler-186f. The planet was a breathtaking sight, with swirling blue oceans and green landmasses. The crew began their exploration, with Dr. Martinez deploying robotic probes to gather data and samples.",
+   "Days turned into weeks, and the crew began to uncover fascinating discoveries. Dr. Rao discovered that the planet harbored an abundance of microbial life forms in its oceans, while Dr. Martinez's probes detected the presence of advanced technology in the atmosphere. This suggested that there was, or had been, an intelligent civilization on the planet.",
+   "As the crew continued their investigation, they discovered a massive space structure buried deep beneath the planet's surface. They decided to send a probe inside the structure to gather more information. To their astonishment, the probe returned with an unexpected message: \"We are the Guardians of the Galaxy. We have been expecting you.\"",
+   "The crew was both amazed and apprehensive about what this meant. They decided to send a coded response, expressing their peaceful intentions and requesting a meeting with the Guardians.",
+   "Days later, the Odyssey Beyond the Stars was approached by a massive spacecraft, which they dubbed \"The Guardian.\" Inside the ship, the crew met the leaders of the Guardians, who introduced themselves as an advanced alien race known as the Zephyrians.",
+   "The Zephyrians shared their knowledge and wisdom with the crew, explaining that they had been observing Earth for centuries and had decided to help humanity evolve by sharing their advanced technology. They also revealed that the Zephyrians were not alone in the universe and that there were countless other advanced civilizations out there, some benevolent like them, and others with more sinister intentions.",
+   "The crew was in awe of the Zephyrians and their knowledge. Dr. Carter, in particular, was fascinated by their advanced technology and its potential applications on Earth. The Zephyrians offered to share some of their technology with the crew, but they insisted that it be used only for the betterment of humanity and not for destructive purposes.",
+   "As the crew prepared to return to Earth, Captain Li Wei proposed a daring idea: instead of returning to Earth, they should stay with the Zephyrians and learn from them, ultimately becoming the \"Guardians of the Galaxy\" themselves.",
+   "The crew discussed the proposal and ultimately agreed, realizing that they had a unique opportunity to make a real difference in the universe. With the Zephyrians' guidance, they would dedicate their lives to protecting and helping other civilizations, ensuring that the galaxy remained a peaceful and harmonious place.",
+   "The Odyssey Beyond the Stars, along with the crew, left Kepler-186f and set course for the Zephyrian homeworld, embarking on a new and extraordinary journey.",
+   "Years passed, and the crew had become skilled and trusted members of the Zephyrian fleet. They had learned to wield the advanced technology the Zephyrians had shared with them, using it to protect and assist other civilizations.",
+   "However, their newfound life took a dark turn when they encountered a malevolent alien race known as the Nihilists. This ruthless and expansionist force sought to conquer and destroy all life in the galaxy, leaving nothing but chaos and destruction in their wake.",
+   "The crew, now known as the \"Guardians of the Galaxy,\" mustered their courage and determination, vowing to stand against the Nihilists and defend the innocent lives that the Zephyrians had sworn to protect.",
+   "As they embarked on a series of daring missions to thwart the Nihilists' plans, the crew discovered a secret: the Nihilists had infiltrated the Zephyrian fleet, using their advanced technology to sabotage the Guardians from within. The crew was horrified to learn that even their closest allies had been compromised.",
+   "With this newfound knowledge, the crew faced a difficult choice: they could either expose the traitors within their ranks and risk tearing the Zephyrian fleet apart or continue their fight against the Nihilists and hope that the truth would eventually come to light.",
+   "In the end, the crew chose to expose the traitors, knowing that it could lead to a civil war among the Zephyrians. They believed that the truth was the only way to restore peace and unity to the galaxy.",
+   "As the crew set out to uncover the traitors, they were met with resistance from their former allies. The traitors, now aware of their betrayal, waged a bitter and brutal war against the crew and their fellow Guardians.",
+   "Throughout the conflict, the crew remained steadfast in their mission, refusing to back down even as their numbers dwindled. They fought alongside the loyal Zephyrians, who were determined to protect their galaxy from the Nihilists' tyranny.",
+   "In the final battle, the crew faced off against the Nihilist leader, a monstrous and seemingly unstoppable entity known as the Dark Star. The crew, with the help of their loyal Zephyrian allies, managed to defeat the Dark Star, putting an end to the Nihilist threat once and for all.",
+   "In the aftermath of the war, the crew returned to the Zephyrian homeworld, where they were hailed as heroes. The Zephyrians, grateful for their sacrifices and dedication, welcomed them back as true Guardians of the Galaxy.",
+   "Though the crew had achieved their ultimate goal, they knew that their journey was far from over. With the Nihilists defeated, they now faced the challenge of rebuilding the galaxy and helping the countless civilizations that had been affected by the war.",
+   "As the crew embarked on this new chapter of their odyssey, they were filled with hope and determination, knowing that they had the support and wisdom of the Zephyrians to guide them. Together, they would continue to protect and serve the galaxy, ensuring that the light of hope and unity would always shine brighter than the darkness that threatened to consume it.",
+   "In conclusion, the story of the Odyssey Beyond the Stars and its crew is one of bravery, sacrifice, and hope. Their journey began with the dream of exploring the cosmos and discovering new worlds, but it ultimately led them to become the Guardians of the Galaxy, defending life and unity throughout the universe.",
+   "Their story serves as a reminder that even in the face of adversity and darkness, the power of friendship, determination, and the pursuit of knowledge can change the course of history and bring hope to the farthest reaches of the cosmos."
+  ]
+ },
+ {
+  "qid": "l0033_nn",
+  "kind": "no_name",
+  "question": "After the cyber-defense expert at a young artificial-intelligence company teamed up with a mysterious former operative to track down an informant, which clandestine group did they learn wanted to seize the firm's creation?",
+  "paragraph": "As the duo investigated the mole, they uncovered a web of deceit and betrayal that stretched far beyond the walls of NeuralTech. They discovered that a powerful, shadowy organization known as \"The Cabal\" was trying to steal Silicon for their own nefarious purposes. The Cabal was a global network of criminals, terrorists, and rogue government agents who sought to control the world through manipulation and fear."
+ },
+ {
+  "qid": "l0069_nn",
+  "kind": "no_name",
+  "question": "Why do the heavenly rulers shower an orphaned scholar and a high priest with favor once the scholar starts deciphering an ancient parchment in a long-forgotten temple deep in a forest?",
+  "paragraph": "As Eldron began to read, the air in the chamber seemed to crackle with energy. The words on the scroll seemed to come to life, filling the chamber with a brilliant light that bathed the pair in its radiant glow. The divine beings, sensing the power that was about to be unleashed, sent their blessings upon Eldron and Eldric, granting them the power to protect Abar from the forces of darkness that sought to destroy the sacred covenant."
+ },
+ {
+  "qid": "l0044_nn",
+  "kind": "no_name",
+  "question": "Long after retiring on a remote isle, what did a steam-age flying-ship crew learn about how the isle's earliest people prepared for a champion destined to topple a despotic faction?",
+  "paragraph": "The story concludes with an unexpected twist when, years later, the crew discovers a hidden journal in the depths of the ancient temple. The journal revealed that the ancient inhabitants of the island had created the Etherium Guardians to protect the Etherium deposit from falling into the wrong hands. The journal also contained a prophecy that foretold the arrival of a hero who would save the world from the tyranny of the Airship Rebellion."
+ },
+ {
+  "qid": "l0099_nn",
+  "kind": "no_name",
+  "question": "How did a scholar, a warrior and a thief hunting a mythical firebird for an imperial reward cope with the barren wastelands, the wooded highlands and the hostile creatures lurking in them?",
+  "paragraph": "The trio traveled across the vast lands of the Ming Dynasty, encountering many obstacles and challenges along the way. They braved the treacherous deserts of the Gobi, where they faced the wrath of the vicious sandstorms and the treachery of the desert nomads. They ventured into the dense forests of the Taihang Mountains, where they battled fierce beasts and navigated treacherous terrain."
+ },
+ {
+  "qid": "l0036_fp",
+  "kind": "false_premise",
+  "question": "Why does Max object so strongly to his widowed father dating the librarian?",
+  "story_paragraphs": [
+   "In the quaint little town of Willowbrook, nestled comfortably in the rolling hills of rural America, lived a man named Theodore Thompson. Theodore was a widower, a retired teacher, and a doting father of two. His wife, Eleanor, had passed away a few years ago, leaving him to raise their two children, Emily and Max, on his own. The children were now 22 and 19 respectively, and were away at college.",
+   "Theodore spent his days tending to his small but flourishing vegetable garden, volunteering at the local library, and playing chess with his old friends at the community center. He enjoyed the peaceful routine of his life and cherished the bonds he had forged over the years in his beloved town.",
+   "One fateful day, while Theodore was volunteering at the library, he met a new librarian named Evelyn. She was a woman in her early 40s, with a warm smile and a fiery passion for literature. The two struck up a conversation about a mutual favorite author, Jane Austen, and soon found themselves engrossed in each other's company.",
+   "As the weeks went by, Theodore and Evelyn grew closer, finding solace and companionship in one another. Their shared love for literature and their similar experiences as parents of college students brought them together. It wasn't long before they started seeing each other outside of the library, taking long walks in the park and enjoying candlelit dinners at cozy local bistros.",
+   "One day, as Theodore and Evelyn were strolling through the park, Emily called her father to let him know that she would be coming home for the weekend to celebrate her 22nd birthday. Theodore eagerly shared the news with Evelyn, who expressed her excitement to meet Emily and Max.",
+   "As the weekend approached, Theodore's anticipation grew, not only for his children's arrival but also for the prospect of introducing Evelyn to his family. He knew that his children, who had been through so much loss, could use a new connection and a fresh start.",
+   "Emily and Max arrived on a Friday evening, and the reunion was heartwarming. Theodore introduced Evelyn as his special friend, and Emily and Max both welcomed her with open arms. They spent the evening reminiscing about old times and catching up on each other's lives.",
+   "Saturday morning, Theodore, Evelyn, Emily, and Max decided to spend the day together, exploring the town and visiting their favorite spots. They started at the community center, where Theodore challenged Emily and Max to a friendly game of chess. Evelyn watched from the sidelines, amused by her newfound knowledge of the game and the father-children dynamic.",
+   "After the game, they strolled through the quaint shops and antique stores along Willowbrook's main street, where Theodore and Evelyn shared their love for vintage items and the stories behind them. As they browsed through a charming antique store, Emily spotted a beautiful, vintage locket. She excitedly shared her thoughts on the piece with Evelyn, who appreciated the craftsmanship and the history it represented.",
+   "As the day came to an end, they gathered around the fireplace, sharing stories and laughter. Theodore, feeling a sense of gratitude and happiness he hadn't experienced in years, expressed his gratitude for having such a wonderful family and the addition of Evelyn to their lives.",
+   "In the midst of their celebration, they heard a knock on the door. To their surprise, it was their old neighbor, Mr. Johnson, who had been a close friend of Theodore and Eleanor for many years. He had heard about the family gathering and wanted to join in the festivities.",
+   "As the evening wore on, Theodore and Evelyn found themselves alone in the living room, talking about their dreams and aspirations. Theodore, who had been content with his simple life, suddenly felt a surge of energy and ambition. He confessed to Evelyn that he had always wanted to travel the world and explore new cultures and experiences.",
+   "Evelyn, who had been hesitant to pursue her own dreams due to the responsibilities of being a single mother, was inspired by Theodore's newfound zest for life. She admitted to him that she had always wanted to write a novel, drawing inspiration from the countless books she had read over the years.",
+   "Their conversation turned into a late-night brainstorming session, filled with ideas and dreams that had long been buried. It was then that they made a pact: to embark on a journey of self-discovery and adventure, together.",
+   "The following morning, they woke up to the sound of rain gently tapping against the windows. Emily and Max were still asleep, so Theodore and Evelyn decided to spend a few more hours alone, discussing their plans and making a list of places they wanted to visit.",
+   "As they sat by the window, watching the rainfall, a sudden realization struck them both: they had forgotten to wake up Emily and Max for their birthday breakfast. Panicked, they rushed to the kitchen, only to find that their children had already risen and prepared a delicious breakfast for them.",
+   "Their surprise quickly turned into laughter and joy, as they celebrated the love and connection that had been rekindled within their family. As they sat around the table, Emily and Max shared stories of their own, revealing their own hopes and dreams for the future.",
+   "In that moment, Theodore realized that the love and support of his children, and the newfound companionship with Evelyn, had given him a second chance at life. He felt a renewed sense of purpose and determination, knowing that he had the strength and love of his family behind him.",
+   "As the weekend came to an end, Emily and Max returned to college, filled with newfound hope and inspiration, while Theodore and Evelyn prepared for their journey of self-discovery and adventure. Together, they embarked on a path of growth and exploration, learning from one another and forging a bond that would last a lifetime.",
+   "The story of Theodore and Evelyn is a testament to the power of love, friendship, and the courage to embrace new experiences. It is a tale of second chances and the transformative power of human connections, reminding us that even in our darkest moments, there is always hope for a brighter future."
+  ]
+ },
+ {
+  "qid": "l0023_nn",
+  "kind": "no_name",
+  "question": "In the space epic where a pilot commands a squad that includes a scientist, a marksman and an alien telepath, how did they score their opening triumph against the conquering species?",
+  "paragraph": "The team's first major victory came when they discovered an ancient weapon, the \"Celestial Aegis,\" hidden deep within the heart of a dying star. Dr. Zephyr and her team were able to activate the weapon, which unleashed a powerful energy blast that destroyed a Xyloxian mothership and its accompanying fleet."
+ },
+ {
+  "qid": "l0037_rw",
+  "kind": "reworded",
+  "question": "Why did the reigning monarch order Amelia and her noble companion to travel to the capital?",
+  "paragraph": "In the midst of this turmoil, the Duke and Duchess were summoned to London by the Queen, who had heard whispers of their impending marriage and wished to bestow her blessing upon the union. Upon their arrival, the Duke and Duchess were greeted with more rumors and gossip, which only served to deepen their mistrust of one another."
+ },
+ {
+  "qid": "l0071_rw",
+  "kind": "reworded",
+  "question": "What made Alex so sure that the shining relic he came across was the answer to rescuing his neighbors and relatives?",
+  "paragraph": "One day, while Alex was walking home from school, he stumbled upon a hidden cave at the edge of the forest. Inside the cave, he discovered a mysterious, glowing artifact. As he held the artifact in his hands, he felt a strange, yet powerful energy coursing through him. He knew, deep down, that this artifact was the key to saving his town and his family."
+ },
+ {
+  "qid": "l0043_nn",
+  "kind": "no_name",
+  "question": "After a stroll where he watched a mixed-background crowd of youngsters dancing in a nearby park, what does the elderly patriarch urge his middle-aged son and adult grandson to do about their quarrels?",
+  "paragraph": "Returning home, Grandfather William shared his thoughts with his family. He acknowledged that the world was changing, and that they needed to adapt to the new realities. He suggested that they all try to understand each other's perspectives and find common ground, rather than focusing on their differences."
+ },
+ {
+  "qid": "l0114_fp",
+  "kind": "false_premise",
+  "question": "Why did Luke refuse to take part in his family's tree-planting and rainwater project?",
+  "story_paragraphs": [
+   "Once upon a time in a small, picturesque town named Milltown, nestled in the rolling hills, lived a family named the Andersons. The family was made up of three generations: Grandfather Arthur, Father Jack, and Son Luke. Each generation had its own values, beliefs, and interests, which often led to misunderstandings and conflicts.",
+   "Grandfather Arthur, a wise and experienced man in his seventies, was the patriarch of the family. He had lived through the Great Depression and World War II, which had shaped his worldview and values. He was a strong believer in traditional values, hard work, and self-reliance. He had a deep love for nature and a profound respect for the elderly. Grandfather Arthur's favorite pastimes included gardening, fishing, and reading books from his extensive library.",
+   "Father Jack, a middle-aged man in his forties, was a product of the 1980s and 1990s. He had a more open-minded and flexible attitude towards life compared to his father. He was a progressive thinker who believed in equal rights, environmental conservation, and the importance of education. Jack worked as a software engineer for a reputable company, and he was passionate about technology and its potential to improve people's lives. In his free time, he enjoyed playing video games, attending tech conferences, and spending time with his friends.",
+   "Son Luke, a teenager in his teens, represented the current generation. He was a digital native who grew up with the internet and social media at his fingertips. He had a short attention span and was easily distracted by the constant stream of information and entertainment available online. Luke was a skilled gamer and a social media influencer with thousands of followers. He was also an environmental activist, which often led to debates with his father about the importance of technology versus the need to protect the environment.",
+   "The story begins on a quiet Sunday morning when the family gathered around the table for breakfast. Grandfather Arthur sat at the head of the table, Jack to his left, and Luke to his right. As the family began to eat, the conversation gradually turned to the topic of the day's newspaper.",
+   "\"So, have you read the latest article on climate change, Luke?\" asked Jack, eager to discuss the topic with his son. \"It's really important that we all do our part to protect the environment.\"",
+   "Luke rolled his eyes and replied, \"Yeah, Dad, I know. I've been working on my environmental activism project for school. It's a lot of work, but I think it's worth it.\"",
+   "\"That's great to hear, son,\" Jack replied, feeling proud of his son's efforts. \"But you know, your grandfather here has some valuable wisdom to share about living sustainably. Maybe you could learn something from him.\"",
+   "Grandfather Arthur looked up from his plate and smiled, \"Well, Jack, I'm glad you mentioned that. When I was a boy, we didn't have all the fancy gadgets and conveniences that you and Luke have today. We had to be more resourceful and self-reliant. We grew our own food, repurposed old items, and lived in harmony with nature. That's why I have such a deep appreciation for the environment and its resources.\"",
+   "Luke, feeling a bit defensive, retorted, \"But Grandfather, things are different now. We have technology that can help us save energy and reduce our carbon footprint. Why can't we use that to our advantage?\"",
+   "\"That's a fair point, Luke,\" Jack intervened, trying to mediate the conversation. \"But we can still learn from Grandfather's experiences and apply them to our modern lives. For example, growing some of our own food or recycling and reusing materials can be a great way to reduce our impact on the environment.\"",
+   "As the conversation continued, the family members began to appreciate each other's perspectives and found common ground in their shared concern for the environment. They decided to work together on a community project to plant trees, build rainwater harvesting systems, and educate the town's residents about the importance of environmental conservation.",
+   "As the weeks went by, the family worked tirelessly on their project. Grandfather Arthur shared his wisdom and experience, Jack brought his knowledge of technology and engineering, and Luke used his social media influence to spread awareness about the project. The community project quickly gained momentum, and soon, the entire town was involved in the effort to protect their environment.",
+   "One day, as the family was planting a tree together, Luke turned to his father and said, \"Dad, I think I understand why you're so passionate about this. It's not just about technology or the environment. It's about bringing people together and making a difference in our community.\"",
+   "Jack smiled and replied, \"You're absolutely right, Luke. That's what it's all about. And I'm proud of you for realizing that.\"",
+   "As the family continued to work on their project, they began to bond over their shared passion for the environment. They discovered that they had more in common than they had initially realized. The project not only brought the family closer together but also strengthened the community as a whole.",
+   "However, as the story comes to an end, a twist awaits the reader.",
+   "One day, as the family sat around the table, Jack shared the news that a large corporation was planning to build a factory in Milltown, which could have severe consequences for the environment and the community. The family was devastated, but they knew they had to take a stand and fight against the construction of the factory.",
+   "As the family prepared for the town's meeting to discuss the factory, they realized that they had a powerful ally in their battle: the community they had worked so hard to unite. Together, the family and the people of Milltown stood up against the corporation, voicing their concerns and demanding a more sustainable future for their town.",
+   "The town's meeting was a turning point in the story, as the community members spoke passionately about the importance of protecting their environment and preserving their way of life. The corporation, sensing that they had underestimated the strength of the community, decided to abandon their plans for the factory.",
+   "In the end, the Anderson family had not only bridged the generation gap but had also brought their community together in the process. They had learned to appreciate each other's perspectives and values, and they had discovered the power of working together for a common cause.",
+   "And so, the story of the Anderson family and the people of Milltown serves as a reminder that we can overcome the challenges of the generation gap and work together for a better future. The bonds of family and community are stronger than any divide, and by understanding and appreciating one another, we can create a world where everyone has a voice and a chance to make a difference."
+  ]
+ },
+ {
+  "qid": "l0102_nn",
+  "kind": "no_name",
+  "question": "What unsettling truth, long hidden by earlier researchers, did the staff of a small computing startup find buried inside the algorithm that shadowy agencies were scrambling to seize?",
+  "paragraph": "As the team delved deeper into the mysteries of the quantum realm, they uncovered a dark and disturbing secret that lay at the heart of the Quantum Code, a secret that had been carefully concealed by those who had come before them, and that threatened to change everything they knew about the nature of reality and the limits of human knowledge."
+ },
+ {
+  "qid": "l0097_fp",
+  "kind": "false_premise",
+  "question": "How did John die when the killer's hidden trap made the warehouse collapse?",
+  "story_paragraphs": [
+   "The sun had set, leaving behind a blanket of darkness that engulfed the city. The streets were bathed in the cold hue of the street lamps, casting eerie shadows on the pavements. It was the kind of night that was perfect for a crime.",
+   "Detective John Anderson, a seasoned investigator with the New York Police Department, had seen many a night like this, but each one was different in its own way. This one, however, felt different. The kind of different that made the hair on the back of his neck stand up.",
+   "A gruesome murder had taken place earlier that evening, the fifth in a string of seemingly unrelated killings. The victims had been brutalized, drained of blood, and left with a cryptic message etched into their chests. The messages were the only connection between the victims, and they were written in a language that had never been seen before.",
+   "John and his partner, Detective Emily Thompson, had been working tirelessly to crack the case, but so far, they had hit a dead end. Their only lead was a mysterious figure who had been spotted near the crime scenes on each occasion. The figure was always dressed in black and wore a mask that concealed their identity.",
+   "As John and Emily sat in their office, going over the latest crime scene photos, John couldn't help but feel a sense of unease. He turned to Emily and said, \"I think we're missing something. There has to be a connection we haven't found yet.\"",
+   "Emily nodded in agreement, \"I know, but we've gone over every piece of evidence and every lead multiple times. We just need to find that one clue that will help us put this puzzle together.\"",
+   "John stood up, pacing the room as he tried to think of a new angle to approach the case. Suddenly, he stopped mid-stride and turned to Emily, \"What if the messages aren't the key to solving this case? What if they're just a distraction?\"",
+   "Emily raised an eyebrow, \"Then what do you think is the key? The messages don't make any sense. They're written in a language that doesn't exist.\"",
+   "John rubbed his temples, feeling the tension in his neck grow. \"I know, but there has to be a reason for them. Maybe we're looking at it from the wrong perspective. Maybe it's not about the language, but the symbols.\"",
+   "Emily furrowed her brow, \"The symbols? You mean like the shapes and patterns in the messages?\"",
+   "John nodded, \"Exactly. I think those symbols are the key to solving this case. I'm going to dive deeper into the meaning behind these symbols, and I think I might have a breakthrough.\"",
+   "Emily looked at John with a mix of skepticism and hope, \"Alright, John, let's do this.\"",
+   "Over the next few days, John and Emily spent countless hours researching the symbols found in the messages. They consulted with linguists, historians, and even codebreakers in an attempt to decipher their meaning.",
+   "As they delved deeper into the mystery, they discovered that the symbols were not only unique but also ancient. They traced the symbols back to an extinct civilization that had once thrived in the Middle East. This civilization was known for its advanced knowledge of astronomy, mathematics, and cryptography.",
+   "With this newfound information, John and Emily began to analyze the messages in a whole new light. They realized that the symbols were not only a language but also a complex code. As they slowly decoded the messages, they found that they were not just random words but a series of instructions that pointed to a hidden location.",
+   "As they unraveled the code, the pieces of the puzzle started to come together. The location pointed to an abandoned warehouse on the outskirts of the city. John and Emily wasted no time in heading to the location, their hearts pounding with anticipation.",
+   "As they approached the warehouse, they noticed that the door was ajar, as if someone had deliberately left it open. They cautiously entered the dark, abandoned building, their flashlights cutting through the darkness.",
+   "As they navigated through the warehouse, they found themselves in a large room that seemed to have been used as a workshop. The walls were covered in chalkboard-like surfaces, and there were various tools and scientific instruments scattered around the room.",
+   "In the center of the room, they discovered a large wooden table that was covered in a thick layer of dust. At the center of the table lay a small, leather-bound book. John carefully picked up the book and opened it, revealing a series of intricate diagrams and formulas.",
+   "As John flipped through the pages, he noticed that the diagrams and formulas were all connected to the symbols found in the messages. He quickly realized that the book contained the key to understanding the messages and the motive behind the killings.",
+   "As John and Emily studied the book, they discovered that it was an ancient manual on the art of alchemy. The book contained a series of experiments and rituals that were believed to have the power to transform the world.",
+   "The manual explained that the rituals required a specific set of ingredients, which included rare minerals, precious metals, and human blood. The manual also mentioned that the rituals could only be performed during a celestial alignment, which was due to occur in just a few days.",
+   "John and Emily realized that the killer was using the victims to gather the ingredients needed for the rituals and that the messages were simply instructions on how to obtain the necessary components. The fact that the killer had left the book at the warehouse was a clear indication that they wanted the police to find it and learn the truth behind their actions.",
+   "With the truth now revealed, John and Emily knew that they had to act quickly to stop the killer from performing the rituals. They immediately began working on a plan to apprehend the killer and put an end to the horrific killings.",
+   "As the celestial alignment approached, John and Emily worked tirelessly to identify the killer's identity and location. They finally managed to track down the person responsible for the murders, an accomplished scientist and alchemist who had been obsessed with unlocking the secrets of the universe.",
+   "As they confronted the killer, John and Emily demanded that they surrender and face the consequences of their actions. The killer, however, refused to give up without a fight. In a desperate attempt to complete the rituals, the killer activated a hidden trap within the warehouse, causing the building to collapse around them.",
+   "John and Emily were forced to use their wits and skills to navigate through the collapsing structure, all while battling the deranged killer. As the walls crumbled around them, they managed to corner the killer and subdue them, bringing an end to the nightmare that had gripped the city.",
+   "In the aftermath of the ordeal, John and Emily were hailed as heroes for their bravery and dedication to solving the case. The ancient manual was confiscated and stored in a secure location, ensuring that its secrets would never be used for evil again.",
+   "As the sun set on the city, John and Emily reflected on the events that had unfolded and the lives they had saved. They knew that they had faced their greatest challenge and emerged victorious, but they also understood that the fight against evil was never-ending.",
+   "And so, as darkness enveloped the city, Detectives John Anderson and Emily Thompson stood as guardians against the shadows, ready to face whatever challenges the future held. For they knew that as long as there were heroes, there would always be hope."
+  ]
+ },
+ {
+  "qid": "l0027_rw",
+  "kind": "reworded",
+  "question": "Why did Emily become so convinced she was called to a vital mission while among the ghostly souls in the other realm?",
+  "paragraph": "As she stood there, surrounded by the spirits of the dead and the entities of the supernatural world, she felt a sudden, overwhelming sense of purpose. She knew that she had been chosen to stand against the forces of darkness, to protect the living from the horrors that lay beyond the veil of the physical world."
+ },
+ {
+  "qid": "l0093_rw",
+  "kind": "reworded",
+  "question": "What spurred Evelyn to pour her energy into studying the strange blossoms that locals regarded warily?",
+  "paragraph": "Among the many inhabitants of Elmswood, there was a young woman named Evelyn. She was an intelligent, inquisitive, and compassionate soul, who had an insatiable curiosity for the world around her. Having grown up hearing the legends of the Chronoflora, she was driven by an unrelenting desire to uncover the truth behind these enigmatic plants."
+ },
+ {
+  "qid": "l0066_nn",
+  "kind": "no_name",
+  "question": "How did people come to regard a farmer's son who rose to lead his nation as its first working-class head of government and died of cancer, and what enduring impact did he have?",
+  "paragraph": "Jack Reynolds' story is a testament to the power of perseverance, the importance of standing up for one's principles, and the ability of one person to make a difference in the world. His life was marked by struggles and triumphs, but ultimately, he was remembered as a hero who fought tirelessly for social justice and left an indelible mark on his country and the world."
+ },
+ {
+  "qid": "l0004_rw",
+  "kind": "reworded",
+  "question": "What role does the Architect play in the string of cardiac murders that the two doctors are probing?",
+  "paragraph": "Their investigation led them to an enigmatic figure known only as \"The Architect,\" a mastermind who had orchestrated a series of heart-related assassinations in an attempt to control the world's most powerful and influential people. With each new revelation, they became entangled in a dangerous web of intrigue, betrayal, and deception."
+ },
+ {
+  "qid": "l0117_rw",
+  "kind": "reworded",
+  "question": "What did the rusty metal object that Alex came across in the woods give him access to?",
+  "paragraph": "According to the legend, the Invisible Realm was a dimension that existed parallel to their world, filled with wonders and mysteries. It was a place where magic and technology coexisted, where time and space were malleable, and where the line between reality and illusion was blurred. The key that Alex had found was an artifact that could unlock the portal to this realm, allowing him to explore its wonders and uncover its secrets."
+ },
+ {
+  "qid": "l0027_nn",
+  "kind": "no_name",
+  "question": "Why did the red-haired visitor, who bought an antique volume from a curio dealer and was pulled into a ghost-filled realm late one night, come to believe she was meant for a higher calling?",
+  "paragraph": "As she stood there, surrounded by the spirits of the dead and the entities of the supernatural world, she felt a sudden, overwhelming sense of purpose. She knew that she had been chosen to stand against the forces of darkness, to protect the living from the horrors that lay beyond the veil of the physical world."
+ },
+ {
+  "qid": "l0012_nn",
+  "kind": "no_name",
+  "question": "How does the warship's veteran skipper, who has tracked outpost raiders to a hidden asteroid fortress, beat their lab-grown ringleader, who thinks he is a legendary conqueror reborn, in a one-on-one fight?",
+  "paragraph": "As the battle raged on, Captain Hawkins infiltrated the enemy command center, where he discovered the Sons of Ares' true leader: a genetically-engineered super-soldier named Ares, who claimed to be the reincarnation of the ancient warlord. In a dramatic confrontation, Hawkins engaged Ares in a fierce duel, using his wit and cunning to outmaneuver the seemingly invincible foe."
+ }
+]

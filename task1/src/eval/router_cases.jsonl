@@ -1,0 +1,46 @@
+{"q": "What is the story with ID 523?", "route": "metadata", "wants": "missing_id", "why": "the brief's example; no such id"}
+{"q": "Tell me about story 457580", "route": "story", "wants": "summary", "story_ids": [457580]}
+{"q": "What happens in story #513427?", "route": "story", "wants": "summary", "story_ids": [513427]}
+{"q": "Who is Amelia in 457580?", "route": "detail", "story_ids": [457580], "why": "bare number that is a real id"}
+{"q": "What is story 308506 about?", "route": "metadata", "wants": "invalid_id", "why": "the leaked-prompt record"}
+{"q": "How many Fantasy stories are there?", "route": "metadata", "wants": "count", "genre": "Fantasy"}
+{"q": "How many stories are in the dataset?", "route": "metadata", "wants": "stats"}
+{"q": "What is the most common genre?", "session": 457580, "route": "metadata", "wants": "stats", "why": "not a follow-up to the last story"}
+{"q": "Which is the longest story?", "route": "metadata", "wants": "stats"}
+{"q": "List the Horror stories", "route": "metadata", "wants": "list", "genre": "Horror"}
+{"q": "Which stories mention Thorn?", "route": "metadata", "wants": "list"}
+{"q": "Which stories are about time travel?", "route": "metadata", "wants": "list", "genre": "Time Travel", "why": "Time Travel is a genre AND a topic: listing the genre (exact, all 10) and a topic search (closest stories) both answer it; accepted after the Kaggle run, 2026-11-27", "route_any": ["metadata", "theme"]}
+{"q": "Who is the Reaper?", "route": "detail", "prefer_includes": [513427], "why": "Reaper occurs in 3 stories: narrow softly"}
+{"q": "Who is Sarah?", "route": "clarify", "why": "Sarah is in 138 stories"}
+{"q": "Summarize The Voyage of the Sea Serpent", "route": "clarify", "story_ids": [623181, 735471], "why": "two stories share the title"}
+{"q": "What is The Shadows of St. Augustine about?", "route": "story", "wants": "summary", "story_ids": [513427], "why": "long title between 'what is' and 'about'"}
+{"q": "Give me a summary of The Chronicles of the Cosmic Rift", "route": "story", "wants": "summary", "story_ids": [457580]}
+{"q": "What genre is Eldoria's Enchanted Whispers?", "route": "metadata", "wants": "genre_of", "story_ids": [297904]}
+{"q": "What kind of story is \"Shadows of the Mind\"?", "route": "metadata", "wants": "genre_of", "story_ids": [800612]}
+{"q": "What happens in the year 2250 when the crew finds the rift?", "route": "detail", "why": "2250 is a year, not an id"}
+{"q": "What did Thorn's grandfather do in 'Eldoria's Enchanted Whispers'?", "route": "detail", "story_ids": [297904], "why": "apostrophes inside and around a quoted title; must not match Eldoria's Enchanted Tales"}
+{"q": "How many children do the Winstons have?", "route": "detail", "prefer_includes": [523790], "why": "counts children, not stories"}
+{"q": "Is there a story about a haunted house?", "route": "theme"}
+{"q": "Find me a story about betrayal and redemption", "route": "theme"}
+{"q": "Recommend a Fantasy story with dragons", "route": "theme", "genre": "Fantasy"}
+{"q": "What adventure did Percy go on?", "route": "detail", "genre": null, "prefer_includes": [266179], "why": "'adventure' is a word here, not a genre filter"}
+{"q": "Why did she do that?", "session": 457580, "route": "detail", "story_ids": [457580], "why": "pronoun follow-up"}
+{"q": "And how does it end?", "session": 513427, "route": "detail", "story_ids": [513427], "route_any": ["detail", "story"], "why": "follow-up: chunk search for the ending, or the whole last story (which surely contains the ending) both answer it; accepted after the Kaggle run, 2026-11-27"}
+{"q": "What happened to him at the end?", "session": 297904, "route": "detail", "story_ids": [297904]}
+{"q": "Compare stories 457580 and 513427", "route": "detail", "wants": "compare", "story_ids": [457580, 513427], "why": "two ids are a comparison, not a shared title"}
+{"q": "What is the name of the spaceship in the Science Fiction story about cosmic rifts?", "route": "detail", "genre": "Science Fiction"}
+{"q": "Who betrays the hero in the end?", "route": "detail", "why": "no anchor at all: search everything"}
+{"q": "What is the title of story 457580?", "route": "metadata", "wants": "title_of", "story_ids": [457580], "why": "found by the end-to-end set: went to the LLM path"}
+{"q": "What is story 513427 called?", "route": "metadata", "wants": "title_of", "story_ids": [513427]}
+{"q": "How many stories did the grandfather tell Thorn?", "route": "clarify", "why": "stories INSIDE a story, not a dataset count; Thorn is in 10 stories, so ask which"}
+{"q": "How many books did Amelia write?", "route": "clarify", "why": "not a dataset count. Ask back, or search: since 2026-11-27 a question with content beyond the name is searched (name_scope), so detail is now the designed behaviour", "route_any": ["clarify", "detail"]}
+{"q": "How many stories does Thorn appear in?", "route": "metadata", "wants": "count"}
+{"q": "How many stories mention Sarah?", "route": "metadata", "wants": "count"}
+{"q": "How many Horror stories?", "route": "metadata", "wants": "count", "genre": "Horror"}
+{"q": "What is the number of stories in the Horror genre?", "route": "metadata", "wants": "count", "genre": "Horror"}
+{"q": "What is the number of stories in the Romance genre?", "route": "metadata", "wants": "count", "genre": null, "why": "no genre is called exactly Romance: the answer lists related genres"}
+{"q": "How many stories are about dragons?", "route": "theme", "wants": "count_topic", "why": "no topic field: must not answer with the collection total"}
+{"q": "How many stories did the grandfather tell Thorn in 'Eldoria's Enchanted Whispers'?", "route": "detail", "story_ids": [297904], "why": "a count inside one story"}
+{"q": "Tell me about stories in the Science Fiction genre", "route": "metadata", "wants": "genre_overview", "genre": "Science Fiction", "why": "a set of stories: DETAIL would describe 2-3 of them as if they were the whole genre"}
+{"q": "What are the Horror stories about?", "route": "metadata", "wants": "genre_overview", "genre": "Horror"}
+{"q": "Describe the Fantasy stories", "route": "metadata", "wants": "genre_overview", "genre": "Fantasy"}

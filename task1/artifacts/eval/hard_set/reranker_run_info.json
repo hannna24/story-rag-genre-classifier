@@ -1,0 +1,45 @@
+{
+ "args": {
+  "pools": "artifacts/eval/hard_set/story_level_scores.jsonl",
+  "questions": [
+   "artifacts/eval/questions_hard.jsonl",
+   "artifacts/eval/questions_false_premise.jsonl"
+  ],
+  "index": "artifacts/index_shift",
+  "rerankers": [
+   "qwen3:Qwen/Qwen3-Reranker-0.6B",
+   "cross-encoder:BAAI/bge-reranker-v2-m3",
+   "cross-encoder:Alibaba-NLP/gte-reranker-modernbert-base"
+  ],
+  "out_dir": "artifacts/eval/hard_set",
+  "limit": 0,
+  "tag": ""
+ },
+ "rerankers": {
+  "Qwen3-Reranker-0.6B": {
+   "spec": "qwen3:Qwen/Qwen3-Reranker-0.6B",
+   "load_s": 18.0,
+   "peak_vram_gb": 1.68
+  },
+  "bge-reranker-v2-m3": {
+   "spec": "cross-encoder:BAAI/bge-reranker-v2-m3",
+   "load_s": 15.2,
+   "peak_vram_gb": 2.79
+  },
+  "gte-reranker-modernbert-base": {
+   "spec": "cross-encoder:Alibaba-NLP/gte-reranker-modernbert-base",
+   "load_s": 3.2,
+   "peak_vram_gb": 0.7
+  }
+ },
+ "wall_s_this_run": 1220.4,
+ "hardware": {
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4",
+  "peak_vram_gb": 0.7,
+  "transformers": "5.24.1",
+  "sentence_transformers": "6.3.0"
+ }
+}

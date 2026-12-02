@@ -1,0 +1,102 @@
+[
+  {
+    "item": "l0108",
+    "reworded": "At the decisive moment of the clash, how did the self-aware program that Whitman helped build incapacitate the rival firm's machine minds?",
+    "reworded_name": "Whitman",
+    "no_name": "How does the self-aware program that a lab's scientists created finally cripple the computers of the ruthless tycoon whose raiders were storming the lab?",
+    "false_premise": "How did Hawkins finally get his hands on the self-aware software and merge it into his firm's computers?",
+    "false_premise_name": "Hawkins",
+    "why_false": "Hawkins never gets hold of the software: his operatives' assault fails, the self-aware system disables his corporation's own AI systems, and the scientists complete and deploy it themselves.",
+    "note": "The original's 'to initiate Project Genesis' is not in the gold paragraph; the questions ask what it does say, namely how the AI neutralized the rival corporation."
+  },
+  {
+    "item": "l0110",
+    "reworded": "By what means does Alaric ultimately overcome the menacing entity that the villagers fear?",
+    "reworded_name": "Alaric",
+    "no_name": "How does the young dreamer from a mountain town, who learned to bend the flow of the hours from a leather-bound book, finally vanquish the demonic figure that the villagers dread?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0111",
+    "reworded": "While her two comrades beat back the hostile ghosts with improvised tools, how did Lucy keep them from harm?",
+    "reworded_name": "Lucy",
+    "no_name": "As three teenagers try to undo a long-vanished occultist's curse in an eerie estate, how does the clairvoyant one protect the other two while they fend off ghosts with crude implements?",
+    "false_premise": "Why did Jack leave his two friends behind and flee the mansion when the spirits attacked?",
+    "false_premise_name": "Jack",
+    "why_false": "Jack never flees: he stays with Sarah and Lucy, fights off the spirits with makeshift weapons, and all three friends leave the mansion together once the dark forces are vanquished.",
+    "note": ""
+  },
+  {
+    "item": "l0112",
+    "reworded": "What happens to the patrons who sample the house specialty that Luna cooks at her eatery?",
+    "reworded_name": "Luna",
+    "no_name": "What does the enchanted house specialty of the cheerful fifty-something proprietor of a lakeside coffeehouse do for the people who eat it?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0113",
+    "reworded": "What obstacles must Lysander and his fellow travelers get past to earn admission to the ancient storehouse of knowledge their ancestors left behind?",
+    "reworded_name": "Lysander",
+    "no_name": "In a futuristic utopia, what must the young elite guard who commands the elements and the comrades traveling with him go through to be allowed into the ancestral knowledge network?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0114",
+    "reworded": "How does the Anderson household's saga show that mutual comprehension can reconcile the old and the young?",
+    "reworded_name": "Anderson",
+    "no_name": "What does the saga of a seventy-something gardening enthusiast, a software developer and a teenage activist from one household, who rally their town against a planned factory, say about reconciling the old and the young?",
+    "false_premise": "Why did Luke refuse to take part in his family's tree-planting and rainwater project?",
+    "false_premise_name": "Luke",
+    "why_false": "Luke does not refuse: the whole family agrees to work on the community project, and he uses his social media influence to spread awareness about it.",
+    "note": ""
+  },
+  {
+    "item": "l0115",
+    "reworded": "Who makes up the crew of specialists that Alex recruited to counter the rising menace posed by elite digital criminals?",
+    "reworded_name": "Alex",
+    "no_name": "In a future where criminals abuse ultra-advanced computing, who are the specialists recruited by the scientist who left her mentor's company to launch a cyber-defense start-up?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0116",
+    "reworded": "Why did Samuel come to be seen as a beacon of optimism among settlers in the unruly frontier lands?",
+    "reworded_name": "Samuel",
+    "no_name": "Why was the taciturn bounty hunter who captured a cattle-rustling gang leader at his lair by a desert oasis later regarded as a ray of optimism by settlers across the unruly frontier?",
+    "false_premise": "Why did Samuel let the cattle-rustling gang leader walk free after their shootout at the desert hideout?",
+    "false_premise_name": "Samuel",
+    "why_false": "Samuel does not let the gang leader go: he disarms him in the gunfight at the hideout, ties his hands behind his back and brings him to justice.",
+    "note": ""
+  },
+  {
+    "item": "l0117",
+    "reworded": "What did the rusty metal object that Alex came across in the woods give him access to?",
+    "reworded_name": "Alex",
+    "no_name": "What does the rusty metal object that a curious village boy came across in the woods turn out to open once his parents recount an old folk tale about it?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": "The original asks which key; the gold paragraph only says that the key Alex found is an artifact that unlocks the portal to the parallel realm, so the questions ask what the found object gives access to."
+  },
+  {
+    "item": "l0118",
+    "reworded": "Years after the catastrophe, what drew Thompson and the electronics-shop owner into a second partnership?",
+    "reworded_name": "Thompson",
+    "no_name": "Years after a scientist and an electronics-store owner exposed a power-hungry research-lab director and disabled his blackout device, why did the pair launch another joint effort?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": "The gold paragraph gives the reason only as 'this new problem' (the world never again plunged into darkness); the problem itself is described in the previous paragraph."
+  }
+]

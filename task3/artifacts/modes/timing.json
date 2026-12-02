@@ -1,0 +1,188 @@
+{
+ "hardware": {
+  "cpu": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+  "physical_cores": 4,
+  "logical_cores": 8,
+  "ram_gb": 15.8,
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10"
+ },
+ "lookup": [
+  {
+   "input": "457580",
+   "kind": "lookup:id",
+   "median_ms": 0.13,
+   "p95_ms": 0.22,
+   "n_sources": 1,
+   "answer_start": "**The Chronicles of the Cosmic Rift** — id 457580 · Science Fiction · full story"
+  },
+  {
+   "input": "id 297904",
+   "kind": "lookup:id",
+   "median_ms": 0.09,
+   "p95_ms": 0.18,
+   "n_sources": 1,
+   "answer_start": "**Eldoria's Enchanted Whispers** — id 297904 · Fantasy · full story, 854 words\nO"
+  },
+  {
+   "input": "523",
+   "kind": "lookup:missing_id",
+   "median_ms": 0.03,
+   "p95_ms": 0.07,
+   "n_sources": 0,
+   "answer_start": "No story has id 523. Ids are not row numbers — they run from 1328 to 998783. Try"
+  },
+  {
+   "input": "308506",
+   "kind": "lookup:invalid_id",
+   "median_ms": 0.04,
+   "p95_ms": 0.07,
+   "n_sources": 0,
+   "answer_start": "Record 308506 is not a story: it is the instruction text that was used to genera"
+  },
+  {
+   "input": "Science Fiction",
+   "kind": "lookup:genre",
+   "median_ms": 5.02,
+   "p95_ms": 6.82,
+   "n_sources": 10,
+   "answer_start": "10 Science Fiction stories:\n  • Galactic Odyssey: The Battle for the Cosmos (331"
+  },
+  {
+   "input": "Romance",
+   "kind": "lookup:genres",
+   "median_ms": 10.04,
+   "p95_ms": 14.29,
+   "n_sources": 0,
+   "answer_start": "No genre is called exactly that. Genres containing it:\n  • Historical Romance (1"
+  },
+  {
+   "input": "Eldoria's Enchanted Whispers",
+   "kind": "lookup:titles",
+   "median_ms": 3.02,
+   "p95_ms": 4.45,
+   "n_sources": 1,
+   "answer_start": "**Eldoria's Enchanted Whispers** — id 297904 · Fantasy · full story, 854 words\nO"
+  },
+  {
+   "input": "cosmic rift",
+   "kind": "lookup:titles",
+   "median_ms": 4.64,
+   "p95_ms": 7.19,
+   "n_sources": 1,
+   "answer_start": "**The Chronicles of the Cosmic Rift** — id 457580 · Science Fiction · full story"
+  },
+  {
+   "input": "The Voyage of the Sea Serpent",
+   "kind": "lookup:titles",
+   "median_ms": 3.59,
+   "p95_ms": 4.95,
+   "n_sources": 2,
+   "answer_start": "Two different stories share the title “The Voyage of the Sea Serpent”:\n\n**The Vo"
+  },
+  {
+   "input": "qqqq zzzz",
+   "kind": "lookup:none",
+   "median_ms": 7.86,
+   "p95_ms": 9.84,
+   "n_sources": 0,
+   "answer_start": "Nothing matches “qqqq zzzz” — no story id, genre or title. Lookup needs an id (e"
+  }
+ ],
+ "summarize": [
+  {
+   "story_id": 764757,
+   "title": "The Mystery of the Missing Cake",
+   "tokens": 194,
+   "type": "flash_fiction",
+   "first": {
+    "total_s": 35.3,
+    "ttft_s": 15.86,
+    "from_cache": false,
+    "prompt_n": 462,
+    "cache_n": 0,
+    "prompt_ms": 15798.949,
+    "predicted_n": 65,
+    "predicted_ms": 19279.482
+   },
+   "summary": "In \"The Mystery of the Missing Cake,\" a giant cake prepared for a town festival mysteriously disappears, leading the mayor to investigate and discover it was hidden by a mischievous squirrel named Chip. The mystery is solved when Mr. Fuzz bakes another cake, bringing joy to the townspeople. (The Mystery of the Missing Cake, 764757)",
+   "repeat": {
+    "total_s": 0.0,
+    "ttft_s": 0.0,
+    "from_cache": true
+   }
+  },
+  {
+   "story_id": 108984,
+   "title": "Hollow Hill's Ghostly Whispers",
+   "tokens": 1220,
+   "type": "full_story",
+   "first": {
+    "total_s": 70.74,
+    "ttft_s": 40.39,
+    "from_cache": false,
+    "prompt_n": 1293,
+    "cache_n": 208,
+    "prompt_ms": 40363.972,
+    "predicted_n": 107,
+    "predicted_ms": 30217.588
+   },
+   "summary": "In \"Hollow Hill's Ghostly Whispers,\" the Harrington family moves into a haunted mansion in the small town of Hollow Hill, where they begin experiencing strange occurrences and ghostly encounters. After discovering the tragic history of the previous inhabitants, including the death of Isabella in a fire, the family works with an archaeologist to uncover the truth behind the events and bring peace to the restless spirits. (Hollow Hill's Ghostly Whispers, 108984) \"Hollow Hill's Ghostly Whispers\" (id 108984, Horror)",
+   "repeat": {
+    "total_s": 0.0,
+    "ttft_s": 0.0,
+    "from_cache": true
+   }
+  },
+  {
+   "story_id": 52346,
+   "title": "The World of Tomorrow",
+   "tokens": 2125,
+   "type": "full_story",
+   "first": {
+    "total_s": 89.86,
+    "ttft_s": 66.45,
+    "from_cache": false,
+    "prompt_n": 2418,
+    "cache_n": 0,
+    "prompt_ms": 66439.786,
+    "predicted_n": 103,
+    "predicted_ms": 23018.4
+   },
+   "summary": "In an alternate 1945 where the Axis Powers dominate Europe and Asia, inventor Thomas Edison races to develop an atomic superweapon to stop the German scientist Werner Heisenberg. After a daring mission led by soldier John Drake to destroy Heisenberg's laboratory, the Allies win the war, but a new threat called The Enclave emerges, requiring Edison and his allies to continue protecting the world. (The World of Tomorrow, 52346) \"The World of Tomorrow\" (id 52346, Alternate History)",
+   "repeat": {
+    "total_s": 0.0,
+    "ttft_s": 0.0,
+    "from_cache": true
+   }
+  },
+  {
+   "story_id": 800612,
+   "title": "Shadows of the Mind",
+   "tokens": 3630,
+   "type": "full_story",
+   "first": {
+    "total_s": 144.19,
+    "ttft_s": 111.81,
+    "from_cache": false,
+    "prompt_n": 3745,
+    "cache_n": 208,
+    "prompt_ms": 111750.159,
+    "predicted_n": 92,
+    "predicted_ms": 31804.357
+   },
+   "summary": "In the sleepy town of Elmswood, Dr. Vincent Reynolds, a renowned psychiatrist, becomes increasingly obsessed with a bedridden patient named Emily, leading to a psychological thriller involving his own hidden secrets and a recurring nightmare. The story ends with them overcoming their demons together, though the text breaks off mid-sentence at the conclusion.",
+   "repeat": {
+    "total_s": 0.0,
+    "ttft_s": 0.0,
+    "from_cache": true
+   }
+  }
+ ],
+ "lookup_loaded_models": {
+  "embedder": false,
+  "reranker": false
+ },
+ "server_load_s": 9.7,
+ "warmup_s": 1.3
+}

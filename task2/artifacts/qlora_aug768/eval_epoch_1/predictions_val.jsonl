@@ -1,0 +1,100 @@
+{"story_id": 51039, "gold": "Post-Apocalyptic", "pred": "Post-Apocalyptic", "correct": true, "logp": -0.5144, "prompt_tokens": 1689, "population": "full", "seconds": 7.7}
+{"story_id": 26503, "gold": "Political Drama", "pred": "Political Drama", "correct": true, "logp": -0.0094, "prompt_tokens": 1573, "population": "full", "seconds": 6.42}
+{"story_id": 101491, "gold": "Coming-of-Age", "pred": "Coming-of-Age", "correct": true, "logp": -0.4298, "prompt_tokens": 1158, "population": "full", "seconds": 5.27}
+{"story_id": 453868, "gold": "Sports", "pred": "Sports", "correct": true, "logp": -0.001, "prompt_tokens": 1519, "population": "full", "seconds": 6.28}
+{"story_id": 84334, "gold": "Humor", "pred": "Humor", "correct": true, "logp": -0.3033, "prompt_tokens": 1804, "population": "full", "seconds": 7.8}
+{"story_id": 664632, "gold": "Biographical", "pred": "Biographical", "correct": true, "logp": -0.2289, "prompt_tokens": 1665, "population": "full", "seconds": 7.41}
+{"story_id": 771483, "gold": "Experimental", "pred": "Anthology", "correct": false, "logp": -0.8355, "prompt_tokens": 1414, "population": "full", "seconds": 6.39}
+{"story_id": 418200, "gold": "Animal Fiction", "pred": "Animal Fiction", "correct": true, "logp": -0.5148, "prompt_tokens": 2650, "population": "full", "seconds": 11.57}
+{"story_id": 468507, "gold": "Utopian", "pred": "Utopian", "correct": true, "logp": -0.0346, "prompt_tokens": 2380, "population": "full", "seconds": 10.21}
+{"story_id": 152761, "gold": "Space Western", "pred": "Space Western", "correct": true, "logp": -0.0106, "prompt_tokens": 2042, "population": "full", "seconds": 8.36}
+{"story_id": 743319, "gold": "Hard Science Fiction", "pred": "Technological Thriller", "correct": false, "logp": -1.2158, "prompt_tokens": 1786, "population": "full", "seconds": 7.6}
+{"story_id": 735471, "gold": "Nautical Fiction", "pred": "Nautical Fiction", "correct": true, "logp": -0.0022, "prompt_tokens": 1836, "population": "full", "seconds": 7.76}
+{"story_id": 825043, "gold": "Domestic Fiction", "pred": "Family Drama", "correct": false, "logp": -0.8165, "prompt_tokens": 1491, "population": "full", "seconds": 6.34}
+{"story_id": 621732, "gold": "Quantum Fiction", "pred": "Hard Science Fiction", "correct": false, "logp": -0.7719, "prompt_tokens": 1723, "population": "full", "seconds": 7.41}
+{"story_id": 629422, "gold": "Space Thriller", "pred": "Space Thriller", "correct": true, "logp": -0.5037, "prompt_tokens": 1957, "population": "full", "seconds": 8.51}
+{"story_id": 5816, "gold": "Apocalyptic Comedy", "pred": "Apocalyptic Comedy", "correct": true, "logp": -0.0066, "prompt_tokens": 1820, "population": "full", "seconds": 7.99}
+{"story_id": 241635, "gold": "Fantasy", "pred": "Fantasy", "correct": true, "logp": -0.2304, "prompt_tokens": 1984, "population": "full", "seconds": 8.39}
+{"story_id": 610748, "gold": "Espionage", "pred": "Espionage", "correct": true, "logp": -0.2164, "prompt_tokens": 1570, "population": "full", "seconds": 6.7}
+{"story_id": 622281, "gold": "Space Opera", "pred": "Space Opera", "correct": true, "logp": -0.7079, "prompt_tokens": 2155, "population": "full", "seconds": 9.0}
+{"story_id": 574317, "gold": "Psychological Thriller", "pred": "Psychological Thriller", "correct": true, "logp": -0.4516, "prompt_tokens": 1538, "population": "full", "seconds": 6.85}
+{"story_id": 664413, "gold": "Artistic Drama", "pred": "Artistic Drama", "correct": true, "logp": -0.0326, "prompt_tokens": 1819, "population": "full", "seconds": 7.81}
+{"story_id": 191046, "gold": "Mystery Comedy", "pred": "Mystery Comedy", "correct": true, "logp": -0.2454, "prompt_tokens": 1447, "population": "full", "seconds": 6.27}
+{"story_id": 192020, "gold": "Philosophical Fiction", "pred": "Philosophical Comedy", "correct": false, "logp": -0.4367, "prompt_tokens": 1698, "population": "full", "seconds": 7.5}
+{"story_id": 365277, "gold": "Religious Fiction", "pred": "Religious Fiction", "correct": true, "logp": -0.0235, "prompt_tokens": 2080, "population": "full", "seconds": 8.96}
+{"story_id": 93842, "gold": "Romantic Fantasy", "pred": "Fantasy", "correct": false, "logp": -0.9437, "prompt_tokens": 2135, "population": "full", "seconds": 9.11}
+{"story_id": 873393, "gold": "Science Fiction", "pred": "Quantum Fiction", "correct": false, "logp": -0.7647, "prompt_tokens": 2063, "population": "full", "seconds": 9.02}
+{"story_id": 554360, "gold": "Thriller", "pred": "Thriller", "correct": true, "logp": -0.7101, "prompt_tokens": 1384, "population": "full", "seconds": 5.9}
+{"story_id": 307631, "gold": "Dystopian", "pred": "Dystopian", "correct": true, "logp": -0.1201, "prompt_tokens": 1828, "population": "full", "seconds": 7.92}
+{"story_id": 976193, "gold": "Fairy Tale", "pred": "Folklore", "correct": false, "logp": -0.4778, "prompt_tokens": 1743, "population": "full", "seconds": 7.58}
+{"story_id": 274256, "gold": "Time Travel", "pred": "Time Travel", "correct": true, "logp": -0.2305, "prompt_tokens": 2100, "population": "full", "seconds": 8.78}
+{"story_id": 513149, "gold": "Medical Drama", "pred": "Medical Drama", "correct": true, "logp": -0.0188, "prompt_tokens": 1830, "population": "full", "seconds": 7.7}
+{"story_id": 193408, "gold": "Medical Mystery", "pred": "Medical Mystery", "correct": true, "logp": -0.0099, "prompt_tokens": 2266, "population": "full", "seconds": 9.57}
+{"story_id": 363826, "gold": "Dreamlike", "pred": "Dreamlike", "correct": true, "logp": -0.1663, "prompt_tokens": 1218, "population": "full", "seconds": 5.37}
+{"story_id": 850997, "gold": "Magical Girl", "pred": "Magical Girl", "correct": true, "logp": -0.0015, "prompt_tokens": 1391, "population": "full", "seconds": 6.09}
+{"story_id": 611867, "gold": "Steampunk Fantasy", "pred": "Steampunk Fantasy", "correct": true, "logp": -0.0076, "prompt_tokens": 1647, "population": "full", "seconds": 7.29}
+{"story_id": 853891, "gold": "Historical Fiction", "pred": "Folklore", "correct": false, "logp": -1.2121, "prompt_tokens": 1841, "population": "full", "seconds": 7.91}
+{"story_id": 202320, "gold": "Adventure", "pred": "Disaster", "correct": false, "logp": -0.2181, "prompt_tokens": 1320, "population": "full", "seconds": 5.64}
+{"story_id": 824206, "gold": "Steampunk", "pred": "Steampunk", "correct": true, "logp": -0.0069, "prompt_tokens": 1549, "population": "full", "seconds": 6.79}
+{"story_id": 493737, "gold": "Paranormal", "pred": "Paranormal", "correct": true, "logp": -0.2752, "prompt_tokens": 2141, "population": "full", "seconds": 9.2}
+{"story_id": 548930, "gold": "Apocalyptic", "pred": "Apocalyptic", "correct": true, "logp": -0.0482, "prompt_tokens": 1038, "population": "full", "seconds": 4.56}
+{"story_id": 183359, "gold": "Disaster", "pred": "Disaster", "correct": true, "logp": -0.0022, "prompt_tokens": 1375, "population": "full", "seconds": 5.9}
+{"story_id": 511311, "gold": "Futuristic", "pred": "Science Fiction", "correct": false, "logp": -0.9308, "prompt_tokens": 1716, "population": "full", "seconds": 7.24}
+{"story_id": 301571, "gold": "Political Satire", "pred": "Political Satire", "correct": true, "logp": -0.1131, "prompt_tokens": 1759, "population": "full", "seconds": 7.63}
+{"story_id": 295944, "gold": "Philosophical Comedy", "pred": "Philosophical Comedy", "correct": true, "logp": -0.1174, "prompt_tokens": 1389, "population": "full", "seconds": 6.19}
+{"story_id": 206892, "gold": "Comedy", "pred": "Comedy", "correct": true, "logp": -0.411, "prompt_tokens": 1614, "population": "full", "seconds": 6.95}
+{"story_id": 616668, "gold": "Mythology", "pred": "Fantasy", "correct": false, "logp": -0.1614, "prompt_tokens": 1622, "population": "full", "seconds": 6.91}
+{"story_id": 905305, "gold": "Superhero", "pred": "Superhero", "correct": true, "logp": -0.0514, "prompt_tokens": 1522, "population": "full", "seconds": 6.44}
+{"story_id": 209642, "gold": "Slice of Life", "pred": "Suburban Drama", "correct": false, "logp": -1.5211, "prompt_tokens": 1360, "population": "full", "seconds": 6.04}
+{"story_id": 808229, "gold": "Urban Fantasy", "pred": "Urban Fantasy", "correct": true, "logp": -0.0004, "prompt_tokens": 1329, "population": "full", "seconds": 5.65}
+{"story_id": 825177, "gold": "Existential Drama", "pred": "Existential Drama", "correct": true, "logp": -0.2262, "prompt_tokens": 1665, "population": "full", "seconds": 7.29}
+{"story_id": 494042, "gold": "Generation Gap", "pred": "Generation Gap", "correct": true, "logp": -0.0022, "prompt_tokens": 1821, "population": "full", "seconds": 7.73}
+{"story_id": 837724, "gold": "Mythic Fiction", "pred": "Experimental", "correct": false, "logp": -1.2748, "prompt_tokens": 2048, "population": "full", "seconds": 8.41}
+{"story_id": 828690, "gold": "Evolutionary Fiction", "pred": "Experimental", "correct": false, "logp": -0.477, "prompt_tokens": 1752, "population": "full", "seconds": 7.34}
+{"story_id": 889582, "gold": "Mystery", "pred": "Mystery Thriller", "correct": false, "logp": -0.8608, "prompt_tokens": 1805, "population": "full", "seconds": 7.99}
+{"story_id": 879709, "gold": "Historical Adventure", "pred": "Historical Adventure", "correct": true, "logp": -0.3565, "prompt_tokens": 1327, "population": "full", "seconds": 5.81}
+{"story_id": 173156, "gold": "Alternate History", "pred": "Alternate History", "correct": true, "logp": -0.0025, "prompt_tokens": 1960, "population": "full", "seconds": 8.26}
+{"story_id": 15721, "gold": "Family Drama", "pred": "Family Drama", "correct": true, "logp": -0.3378, "prompt_tokens": 1280, "population": "full", "seconds": 5.4}
+{"story_id": 117194, "gold": "Inspirational", "pred": "Inspirational", "correct": true, "logp": -0.624, "prompt_tokens": 1320, "population": "full", "seconds": 5.85}
+{"story_id": 956463, "gold": "Environmental", "pred": "Environmental", "correct": true, "logp": -0.0044, "prompt_tokens": 1966, "population": "full", "seconds": 8.15}
+{"story_id": 318275, "gold": "Alternate Dimension", "pred": "Multiverse", "correct": false, "logp": -0.6844, "prompt_tokens": 1833, "population": "full", "seconds": 7.72}
+{"story_id": 579533, "gold": "Detective Fiction", "pred": "Noir", "correct": false, "logp": -0.3916, "prompt_tokens": 1821, "population": "full", "seconds": 7.71}
+{"story_id": 551089, "gold": "Technological Thriller", "pred": "Technological Thriller", "correct": true, "logp": -0.4344, "prompt_tokens": 1621, "population": "full", "seconds": 7.21}
+{"story_id": 215243, "gold": "Virtual Reality", "pred": "Virtual Reality", "correct": true, "logp": -0.0024, "prompt_tokens": 1234, "population": "full", "seconds": 5.34}
+{"story_id": 630450, "gold": "Noir Comedy", "pred": "Noir Comedy", "correct": true, "logp": -0.0977, "prompt_tokens": 1862, "population": "full", "seconds": 8.12}
+{"story_id": 785082, "gold": "Techno-Mystery", "pred": "Quantum Fiction", "correct": false, "logp": -0.8061, "prompt_tokens": 2834, "population": "full", "seconds": 12.15}
+{"story_id": 367786, "gold": "Western", "pred": "Western", "correct": true, "logp": -0.0036, "prompt_tokens": 1903, "population": "full", "seconds": 7.85}
+{"story_id": 859047, "gold": "Folklore", "pred": "Environmental", "correct": false, "logp": -0.9996, "prompt_tokens": 1793, "population": "full", "seconds": 7.58}
+{"story_id": 349093, "gold": "Military Fiction", "pred": "War", "correct": false, "logp": -0.2862, "prompt_tokens": 2229, "population": "full", "seconds": 9.22}
+{"story_id": 528326, "gold": "Spy Fiction", "pred": "Espionage", "correct": false, "logp": -0.4455, "prompt_tokens": 1588, "population": "full", "seconds": 6.7}
+{"story_id": 277755, "gold": "Supernatural Drama", "pred": "Supernatural Drama", "correct": true, "logp": -0.3451, "prompt_tokens": 1615, "population": "full", "seconds": 7.19}
+{"story_id": 937554, "gold": "Supernatural Comedy", "pred": "Urban Fantasy", "correct": false, "logp": -0.1531, "prompt_tokens": 1278, "population": "full", "seconds": 5.39}
+{"story_id": 147197, "gold": "Animal Fantasy", "pred": "Animal Fantasy", "correct": true, "logp": -0.5438, "prompt_tokens": 1553, "population": "full", "seconds": 6.63}
+{"story_id": 617904, "gold": "War Comedy", "pred": "War Comedy", "correct": true, "logp": -0.259, "prompt_tokens": 1753, "population": "full", "seconds": 7.45}
+{"story_id": 268128, "gold": "Social Commentary", "pred": "Social Commentary", "correct": true, "logp": -0.0692, "prompt_tokens": 1582, "population": "full", "seconds": 6.68}
+{"story_id": 647813, "gold": "Horror", "pred": "Horror", "correct": true, "logp": -0.6548, "prompt_tokens": 1495, "population": "full", "seconds": 6.44}
+{"story_id": 150289, "gold": "Legal Drama", "pred": "Legal Drama", "correct": true, "logp": -0.0037, "prompt_tokens": 1839, "population": "full", "seconds": 7.8}
+{"story_id": 705331, "gold": "Anthology", "pred": "Anthology", "correct": true, "logp": -0.0468, "prompt_tokens": 1964, "population": "full", "seconds": 8.27}
+{"story_id": 476006, "gold": "Psychological Horror", "pred": "Horror", "correct": false, "logp": -0.1001, "prompt_tokens": 1829, "population": "full", "seconds": 7.7}
+{"story_id": 428172, "gold": "Coming-of-Middle-Age", "pred": "Biographical", "correct": false, "logp": -0.7093, "prompt_tokens": 1672, "population": "full", "seconds": 7.16}
+{"story_id": 732016, "gold": "Time-Loop", "pred": "Time Travel", "correct": false, "logp": -0.3396, "prompt_tokens": 1979, "population": "full", "seconds": 8.27}
+{"story_id": 179081, "gold": "Crime", "pred": "Thriller", "correct": false, "logp": -0.67, "prompt_tokens": 1719, "population": "full", "seconds": 7.2}
+{"story_id": 56413, "gold": "War", "pred": "War", "correct": true, "logp": -0.1665, "prompt_tokens": 1468, "population": "full", "seconds": 6.04}
+{"story_id": 710247, "gold": "Magical Realism", "pred": "Magical Realism", "correct": true, "logp": -0.2843, "prompt_tokens": 2024, "population": "full", "seconds": 8.77}
+{"story_id": 845194, "gold": "Satire", "pred": "Folklore", "correct": false, "logp": -1.1479, "prompt_tokens": 1832, "population": "full", "seconds": 7.89}
+{"story_id": 299978, "gold": "Noir", "pred": "Noir", "correct": true, "logp": -0.2015, "prompt_tokens": 1637, "population": "full", "seconds": 6.97}
+{"story_id": 705478, "gold": "Gothic", "pred": "Gothic", "correct": true, "logp": -0.0185, "prompt_tokens": 1563, "population": "full", "seconds": 6.82}
+{"story_id": 975337, "gold": "Alternate Reality", "pred": "Survival", "correct": false, "logp": -0.4518, "prompt_tokens": 1271, "population": "full", "seconds": 5.39}
+{"story_id": 840991, "gold": "Historical Romance", "pred": "Historical Romance", "correct": true, "logp": -0.0941, "prompt_tokens": 1685, "population": "full", "seconds": 7.34}
+{"story_id": 89985, "gold": "Soft Science Fiction", "pred": "Soft Science Fiction", "correct": true, "logp": -0.94, "prompt_tokens": 1772, "population": "full", "seconds": 7.59}
+{"story_id": 638596, "gold": "Workplace Drama", "pred": "Workplace Drama", "correct": true, "logp": -0.0006, "prompt_tokens": 1248, "population": "full", "seconds": 5.49}
+{"story_id": 368668, "gold": "Multiverse", "pred": "Multiverse", "correct": true, "logp": -0.0349, "prompt_tokens": 1460, "population": "full", "seconds": 6.16}
+{"story_id": 891788, "gold": "Regency Romance", "pred": "Regency Romance", "correct": true, "logp": -0.0387, "prompt_tokens": 2998, "population": "full", "seconds": 12.83}
+{"story_id": 479352, "gold": "Suburban Drama", "pred": "Suburban Drama", "correct": true, "logp": -0.0062, "prompt_tokens": 1612, "population": "full", "seconds": 7.08}
+{"story_id": 606858, "gold": "Space Exploration", "pred": "Space Exploration", "correct": true, "logp": -1.1331, "prompt_tokens": 1604, "population": "full", "seconds": 6.94}
+{"story_id": 443109, "gold": "Cyberpunk", "pred": "Cyberpunk", "correct": true, "logp": -0.5576, "prompt_tokens": 625, "population": "flash", "seconds": 2.91}
+{"story_id": 783503, "gold": "Historical Adventure", "pred": "Historical Adventure", "correct": true, "logp": -0.0065, "prompt_tokens": 661, "population": "flash", "seconds": 3.16}
+{"story_id": 71620, "gold": "Techno-Thriller", "pred": "Technological Thriller", "correct": false, "logp": -1.0045, "prompt_tokens": 620, "population": "flash", "seconds": 3.04}
+{"story_id": 613059, "gold": "Survival", "pred": "Survival", "correct": true, "logp": -0.0006, "prompt_tokens": 637, "population": "flash", "seconds": 2.77}
+{"story_id": 891147, "gold": "Artificial Intelligence", "pred": "Artificial Intelligence", "correct": true, "logp": -0.0709, "prompt_tokens": 636, "population": "flash", "seconds": 2.84}
+{"story_id": 958073, "gold": "Mystery Thriller", "pred": "Artistic Drama", "correct": false, "logp": -0.0182, "prompt_tokens": 597, "population": "flash", "seconds": 2.81}

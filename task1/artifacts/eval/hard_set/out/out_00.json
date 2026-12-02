@@ -1,0 +1,102 @@
+[
+  {
+    "item": "l0000",
+    "reworded": "How did Isabella end up crossing paths with the man she would marry, and what sparked an instant bond between them?",
+    "reworded_name": "Isabella",
+    "no_name": "How did a ruined merchant's daughter end up in a young painter's workshop while wandering through the crowded stalls, and why did both feel an instant attraction?",
+    "false_premise": "Why did Giuseppe refuse to forgive his father-in-law after the man apologised for spreading rumours about him?",
+    "false_premise_name": "Giuseppe",
+    "why_false": "Antonio humbly asks Giuseppe for forgiveness and Giuseppe forgives him, then works with him to rebuild the family's fortune and honour.",
+    "note": ""
+  },
+  {
+    "item": "l0001",
+    "reworded": "Which wicked being is Lila confronting, the one bent on devouring all sorcery and burying the realm in endless night?",
+    "reworded_name": "Lila",
+    "no_name": "In the story about a young library worker who follows a riddling poem to a powerful relic beneath the streets, which evil being wants to devour all sorcery and leave everything in endless night?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0003",
+    "reworded": "How did the townsfolk react once they realised that the sculpture Percy put up was a self-serving ruse rather than a genuine tribute?",
+    "reworded_name": "Percy",
+    "no_name": "When a peacock mayor puts up a sculpture of his own image, supposedly to celebrate the rescuers of a lion-eagle beast, how do the townsfolk react once they realise the lie?",
+    "false_premise": "Why did Riley eventually agree to help the mayor build the wall meant to keep out a legendary beast?",
+    "false_premise_name": "Riley",
+    "why_false": "Riley never helps the mayor: he is unconvinced by the myth of the beast, opposes the wall and sets out to prove the mayor wrong.",
+    "note": ""
+  },
+  {
+    "item": "l0004",
+    "reworded": "What role does the Architect play in the string of cardiac murders that the two doctors are probing?",
+    "reworded_name": "Architect",
+    "no_name": "Who is the unseen schemer behind the engineered cardiac illness that a surgeon and her researcher partner discover is being used to murder high-profile individuals?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0005",
+    "reworded": "What kind of aid did Oculus propose to the advisors to get them ready for the looming showdown with their foe?",
+    "reworded_name": "Oculus",
+    "no_name": "When a vengeful fox who once planted speech-scrambling crystals starts plotting to seize the forest, what support does the newly arrived elderly owl promise the ruler's advisors to get them ready for the clash?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0006",
+    "reworded": "What was the highlight that the crowd was eagerly anticipating at the yearly village fair where Chip the squirrel later caused trouble?",
+    "reworded_name": "Chip",
+    "no_name": "In the comic whodunit where the new baker reports that something has vanished and a mischievous squirrel turns out to be the culprit, what part of the yearly village celebration had the crowd been eagerly anticipating?",
+    "false_premise": "Why did the town call off its festival after the squirrel Chip hid the cake?",
+    "false_premise_name": "Chip",
+    "why_false": "The festival is saved when Mr. Fuzz bakes another cake, and the relieved town enjoys it.",
+    "note": ""
+  },
+  {
+    "item": "l0007",
+    "reworded": "On what grounds does Samuel tell the gang leader hunting him that his years of seeking revenge have been pointless?",
+    "reworded_name": "Samuel",
+    "no_name": "In the showdown between the town's lawman, a former outlaw, and the gang leader whose younger brother he once shot, why does the lawman say the other man's years of seeking revenge were pointless?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0008",
+    "reworded": "How do people in later years regard the legend of the merchant Alaric, and what does his metropolis represent today compared with its former gloom?",
+    "reworded_name": "Alaric",
+    "no_name": "How is the humble merchant who overthrew a corrupt ruler with a golden amulet remembered in later years, and what does the formerly oppressed metropolis represent today?",
+    "false_premise": "Why did the rebels led by Elara turn against the merchant after he unleashed the amulet's energy in the throne room?",
+    "false_premise_name": "Elara",
+    "why_false": "The rebels are amazed and inspired by the merchant's new abilities and rush forward to defeat the remaining guards alongside him.",
+    "note": "original_question presumes the legend itself changed the city; the gold paragraph only says the tale became a symbol of hope and the city now stands as a beacon of freedom, so both questions ask about that main fact."
+  },
+  {
+    "item": "l0009",
+    "reworded": "For what accomplishment did the public celebrate Jack as civilisation recovered?",
+    "reworded_name": "Jack",
+    "no_name": "In the tale where an electromagnetic pulse caused by an experiment to tap the sun's energy collapsed civilisation, who ends up celebrated for finding a hidden portable device and switching electricity on again for mankind?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0010",
+    "reworded": "What shared motive did Michael discover among the people he interviewed about their relocation?",
+    "reworded_name": "Michael",
+    "no_name": "While looking into a library blaze, a fatal crash and a teacher's amnesia on one quiet street, what shared motive does the detective discover among the neighbours he interviews about their relocation?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": "original_question asks why the residents left; the gold paragraph only says they were all trying to escape their pasts and start anew and that the reason they had to move stayed unanswered (explained later), so both questions ask what the residents shared."
+  }
+]

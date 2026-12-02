@@ -1,0 +1,333 @@
+{"synth_id": 1, "gold": "Adventure", "pred": "Thriller", "correct": false, "logp": -0.1066, "prompt_tokens": 1601, "kind": "full", "title": "The Compass of Black Pine Mountain", "seconds": 6.31}
+{"synth_id": 2, "gold": "Adventure", "pred": "Adventure", "correct": true, "logp": -0.1814, "prompt_tokens": 1513, "kind": "full", "title": "The Waterfall That Was Not on Any Map", "seconds": 5.31}
+{"synth_id": 3, "gold": "Adventure", "pred": "Adventure", "correct": true, "logp": -0.201, "prompt_tokens": 644, "kind": "flash", "title": "The Eagle's Shelf", "seconds": 2.43}
+{"synth_id": 4, "gold": "Alternate Dimension", "pred": "Experimental", "correct": false, "logp": -0.839, "prompt_tokens": 1475, "kind": "full", "title": "The Door in Garage Number Nine", "seconds": 5.25}
+{"synth_id": 5, "gold": "Alternate Dimension", "pred": "Alternate Reality", "correct": false, "logp": -0.1514, "prompt_tokens": 1463, "kind": "full", "title": "The Folded Side", "seconds": 5.33}
+{"synth_id": 6, "gold": "Alternate Dimension", "pred": "Dreamlike", "correct": false, "logp": -0.8398, "prompt_tokens": 618, "kind": "flash", "title": "The Elevator to Floor Zero", "seconds": 2.4}
+{"synth_id": 7, "gold": "Alternate History", "pred": "Alternate History", "correct": true, "logp": -0.0051, "prompt_tokens": 1451, "kind": "full", "title": "The Keeper of the Great Library", "seconds": 5.26}
+{"synth_id": 8, "gold": "Alternate History", "pred": "Alternate History", "correct": true, "logp": -0.0125, "prompt_tokens": 1441, "kind": "full", "title": "Letters Across the Wall", "seconds": 5.34}
+{"synth_id": 9, "gold": "Alternate History", "pred": "Alternate History", "correct": true, "logp": -0.0066, "prompt_tokens": 630, "kind": "flash", "title": "The Clerk of French London", "seconds": 2.45}
+{"synth_id": 10, "gold": "Alternate Reality", "pred": "Alternate Reality", "correct": true, "logp": -0.0167, "prompt_tokens": 1478, "kind": "full", "title": "The Woman Who Was Never Born", "seconds": 5.58}
+{"synth_id": 11, "gold": "Alternate Reality", "pred": "Psychological Thriller", "correct": false, "logp": -0.0772, "prompt_tokens": 1409, "kind": "full", "title": "The Town Where Everyone Could Hear", "seconds": 5.71}
+{"synth_id": 12, "gold": "Alternate Reality", "pred": "Alternate Reality", "correct": true, "logp": -0.1705, "prompt_tokens": 1442, "kind": "full", "title": "Small Changes on Elm Road", "seconds": 5.52}
+{"synth_id": 13, "gold": "Alternate Reality", "pred": "Dystopian", "correct": false, "logp": -0.1839, "prompt_tokens": 1392, "kind": "full", "title": "The City With No Night", "seconds": 5.47}
+{"synth_id": 14, "gold": "Alternate Reality", "pred": "Techno-Thriller", "correct": false, "logp": -1.8966, "prompt_tokens": 637, "kind": "flash", "title": "When Lies Turn Blue", "seconds": 2.95}
+{"synth_id": 15, "gold": "Animal Fantasy", "pred": "Animal Fiction", "correct": false, "logp": -0.6649, "prompt_tokens": 1549, "kind": "full", "title": "The Hedgehog Who Mapped the Bramble Kingdom", "seconds": 6.04}
+{"synth_id": 16, "gold": "Animal Fantasy", "pred": "Animal Fiction", "correct": false, "logp": -0.4396, "prompt_tokens": 1472, "kind": "full", "title": "The Otter and the River Song", "seconds": 5.71}
+{"synth_id": 17, "gold": "Animal Fantasy", "pred": "Animal Fiction", "correct": false, "logp": -0.4407, "prompt_tokens": 641, "kind": "flash", "title": "Sir Bramblewhisk and the Crow King", "seconds": 2.84}
+{"synth_id": 18, "gold": "Animal Fiction", "pred": "Animal Fiction", "correct": true, "logp": -0.0018, "prompt_tokens": 1559, "kind": "full", "title": "Scout and the Night Visitors", "seconds": 6.17}
+{"synth_id": 19, "gold": "Animal Fiction", "pred": "Environmental", "correct": false, "logp": -0.3996, "prompt_tokens": 1507, "kind": "full", "title": "The Long Walk to the River", "seconds": 5.88}
+{"synth_id": 20, "gold": "Animal Fiction", "pred": "Humor", "correct": false, "logp": -0.1858, "prompt_tokens": 633, "kind": "flash", "title": "The Cat of the Fish Market", "seconds": 2.64}
+{"synth_id": 21, "gold": "Anthology", "pred": "Anthology", "correct": true, "logp": -0.0094, "prompt_tokens": 1413, "kind": "full", "title": "Three Things Sold at Crane's Pawnshop", "seconds": 5.83}
+{"synth_id": 22, "gold": "Anthology", "pred": "Anthology", "correct": true, "logp": -0.002, "prompt_tokens": 1422, "kind": "full", "title": "Three Nights at the Harbor Inn", "seconds": 5.91}
+{"synth_id": 23, "gold": "Anthology", "pred": "Anthology", "correct": true, "logp": -0.0339, "prompt_tokens": 609, "kind": "flash", "title": "Three Short Tales from Bell Street", "seconds": 2.68}
+{"synth_id": 24, "gold": "Apocalyptic", "pred": "Disaster", "correct": false, "logp": -0.3616, "prompt_tokens": 1450, "kind": "full", "title": "Eleven Days Before Impact", "seconds": 6.01}
+{"synth_id": 25, "gold": "Apocalyptic", "pred": "Environmental", "correct": false, "logp": -0.2373, "prompt_tokens": 1425, "kind": "full", "title": "The Gray Blight", "seconds": 5.97}
+{"synth_id": 26, "gold": "Apocalyptic", "pred": "Disaster", "correct": false, "logp": -0.0099, "prompt_tokens": 619, "kind": "flash", "title": "The Last Ferry", "seconds": 2.75}
+{"synth_id": 27, "gold": "Apocalyptic Comedy", "pred": "Humor", "correct": false, "logp": -0.6758, "prompt_tokens": 1483, "kind": "full", "title": "The World Ends at Three O'Clock", "seconds": 6.44}
+{"synth_id": 28, "gold": "Apocalyptic Comedy", "pred": "Apocalyptic Comedy", "correct": true, "logp": -0.0031, "prompt_tokens": 1457, "kind": "full", "title": "Bingo Night at the End of Everything", "seconds": 6.42}
+{"synth_id": 29, "gold": "Apocalyptic Comedy", "pred": "Apocalyptic Comedy", "correct": true, "logp": -0.0817, "prompt_tokens": 634, "kind": "flash", "title": "The Final Customer", "seconds": 2.99}
+{"synth_id": 30, "gold": "Artificial Intelligence", "pred": "Artificial Intelligence", "correct": true, "logp": -0.0646, "prompt_tokens": 1498, "kind": "full", "title": "The Night Shift of Juniper", "seconds": 6.54}
+{"synth_id": 31, "gold": "Artificial Intelligence", "pred": "Artificial Intelligence", "correct": true, "logp": -0.0239, "prompt_tokens": 1501, "kind": "full", "title": "Nora Learns to Lie", "seconds": 6.58}
+{"synth_id": 32, "gold": "Artificial Intelligence", "pred": "Artificial Intelligence", "correct": true, "logp": -0.164, "prompt_tokens": 626, "kind": "flash", "title": "What Echo Wanted", "seconds": 2.94}
+{"synth_id": 33, "gold": "Artistic Drama", "pred": "Artistic Drama", "correct": true, "logp": -0.0037, "prompt_tokens": 1500, "kind": "full", "title": "The Blue Window", "seconds": 6.46}
+{"synth_id": 34, "gold": "Artistic Drama", "pred": "Artistic Drama", "correct": true, "logp": -0.2697, "prompt_tokens": 1494, "kind": "full", "title": "The Stone That Would Not Speak", "seconds": 6.52}
+{"synth_id": 35, "gold": "Artistic Drama", "pred": "Social Commentary", "correct": false, "logp": -0.466, "prompt_tokens": 621, "kind": "flash", "title": "The Last Bowl", "seconds": 2.8}
+{"synth_id": 36, "gold": "Biographical", "pred": "Biographical", "correct": true, "logp": -0.0005, "prompt_tokens": 1572, "kind": "full", "title": "The Life of Agnes Moller, Builder of Bridges", "seconds": 6.61}
+{"synth_id": 37, "gold": "Biographical", "pred": "Biographical", "correct": true, "logp": -0.0106, "prompt_tokens": 1504, "kind": "full", "title": "Samuel Oduya: The Driver Who Built a School", "seconds": 6.43}
+{"synth_id": 38, "gold": "Biographical", "pred": "Biographical", "correct": true, "logp": -0.3904, "prompt_tokens": 637, "kind": "flash", "title": "The Short Life of Rosa Vey", "seconds": 2.84}
+{"synth_id": 39, "gold": "Comedy", "pred": "Humor", "correct": false, "logp": -0.2353, "prompt_tokens": 1621, "kind": "full", "title": "The Wrong Wedding", "seconds": 7.0}
+{"synth_id": 40, "gold": "Comedy", "pred": "Humor", "correct": false, "logp": -0.0681, "prompt_tokens": 1540, "kind": "full", "title": "Grandpa's Teeth and the Great Pie Contest", "seconds": 6.84}
+{"synth_id": 41, "gold": "Comedy", "pred": "Humor", "correct": false, "logp": -0.4348, "prompt_tokens": 1547, "kind": "full", "title": "Two Kevins and a Diamond", "seconds": 6.82}
+{"synth_id": 42, "gold": "Comedy", "pred": "Humor", "correct": false, "logp": -0.3947, "prompt_tokens": 1590, "kind": "full", "title": "The Moving Day Disaster", "seconds": 6.82}
+{"synth_id": 43, "gold": "Comedy", "pred": "Workplace Drama", "correct": false, "logp": -1.1033, "prompt_tokens": 634, "kind": "flash", "title": "Locked Out in a Towel", "seconds": 3.01}
+{"synth_id": 44, "gold": "Coming-of-Age", "pred": "Coming-of-Age", "correct": true, "logp": -0.1137, "prompt_tokens": 1504, "kind": "full", "title": "The Summer I Learned to Drive", "seconds": 6.71}
+{"synth_id": 45, "gold": "Coming-of-Age", "pred": "Coming-of-Age", "correct": true, "logp": -0.0073, "prompt_tokens": 1462, "kind": "full", "title": "The Year Eli Stopped Being Small", "seconds": 6.47}
+{"synth_id": 46, "gold": "Coming-of-Age", "pred": "Coming-of-Age", "correct": true, "logp": -0.0008, "prompt_tokens": 611, "kind": "flash", "title": "The Diving Board", "seconds": 3.12}
+{"synth_id": 47, "gold": "Coming-of-Middle-Age", "pred": "Coming-of-Middle-Age", "correct": true, "logp": -0.0032, "prompt_tokens": 1572, "kind": "full", "title": "Forty-Eight Candles", "seconds": 7.21}
+{"synth_id": 48, "gold": "Coming-of-Middle-Age", "pred": "Coming-of-Middle-Age", "correct": true, "logp": -0.0008, "prompt_tokens": 1479, "kind": "full", "title": "Helen's Second Oven", "seconds": 6.97}
+{"synth_id": 49, "gold": "Coming-of-Middle-Age", "pred": "Coming-of-Middle-Age", "correct": true, "logp": -0.0155, "prompt_tokens": 626, "kind": "flash", "title": "The Marathon at Fifty", "seconds": 3.39}
+{"synth_id": 50, "gold": "Crime", "pred": "Thriller", "correct": false, "logp": -0.2424, "prompt_tokens": 1536, "kind": "full", "title": "The Basement Under Sorrell's Bakery", "seconds": 6.47}
+{"synth_id": 51, "gold": "Crime", "pred": "Noir Comedy", "correct": false, "logp": -0.4232, "prompt_tokens": 1454, "kind": "full", "title": "Uncle Vic's Garage", "seconds": 6.45}
+{"synth_id": 52, "gold": "Crime", "pred": "Thriller", "correct": false, "logp": -0.3811, "prompt_tokens": 630, "kind": "flash", "title": "The Night Clerk", "seconds": 2.87}
+{"synth_id": 53, "gold": "Cyberpunk", "pred": "Dystopian", "correct": false, "logp": -0.0852, "prompt_tokens": 1624, "kind": "full", "title": "Chrome Lungs", "seconds": 7.17}
+{"synth_id": 54, "gold": "Cyberpunk", "pred": "Virtual Reality", "correct": false, "logp": -1.0667, "prompt_tokens": 1529, "kind": "full", "title": "The Memory Market", "seconds": 6.59}
+{"synth_id": 55, "gold": "Cyberpunk", "pred": "Cyberpunk", "correct": true, "logp": -0.0644, "prompt_tokens": 626, "kind": "flash", "title": "Eye for Rent", "seconds": 2.98}
+{"synth_id": 56, "gold": "Detective Fiction", "pred": "Mystery Comedy", "correct": false, "logp": -0.7437, "prompt_tokens": 1648, "kind": "full", "title": "The Poisoned Birthday Cake", "seconds": 7.15}
+{"synth_id": 57, "gold": "Detective Fiction", "pred": "Detective Fiction", "correct": true, "logp": -0.3177, "prompt_tokens": 1668, "kind": "full", "title": "The Groom Who Vanished from Hartwell Hall", "seconds": 7.45}
+{"synth_id": 58, "gold": "Detective Fiction", "pred": "Detective Fiction", "correct": true, "logp": -0.2692, "prompt_tokens": 644, "kind": "flash", "title": "The Clock That Was Wrong", "seconds": 3.2}
+{"synth_id": 59, "gold": "Disaster", "pred": "Disaster", "correct": true, "logp": -0.0192, "prompt_tokens": 1502, "kind": "full", "title": "The Night the Dam Broke", "seconds": 6.39}
+{"synth_id": 60, "gold": "Disaster", "pred": "Disaster", "correct": true, "logp": -0.0006, "prompt_tokens": 1567, "kind": "full", "title": "Four Minutes Under Harbor City", "seconds": 6.71}
+{"synth_id": 61, "gold": "Disaster", "pred": "Disaster", "correct": true, "logp": -0.0128, "prompt_tokens": 635, "kind": "flash", "title": "The Fire on Ridge Road", "seconds": 2.81}
+{"synth_id": 62, "gold": "Domestic Fiction", "pred": "Domestic Fiction", "correct": true, "logp": -0.0282, "prompt_tokens": 1498, "kind": "full", "title": "The Kitchen Ledger", "seconds": 6.56}
+{"synth_id": 63, "gold": "Domestic Fiction", "pred": "Thriller", "correct": false, "logp": -0.7974, "prompt_tokens": 1545, "kind": "full", "title": "The Lodger in the Back Room", "seconds": 6.71}
+{"synth_id": 64, "gold": "Domestic Fiction", "pred": "Domestic Fiction", "correct": true, "logp": -0.2322, "prompt_tokens": 1468, "kind": "full", "title": "Twelve Years of Tuesdays", "seconds": 6.38}
+{"synth_id": 65, "gold": "Domestic Fiction", "pred": "Domestic Fiction", "correct": true, "logp": -0.1975, "prompt_tokens": 1528, "kind": "full", "title": "Whose Kitchen Is It", "seconds": 6.67}
+{"synth_id": 66, "gold": "Domestic Fiction", "pred": "Domestic Fiction", "correct": true, "logp": -0.1695, "prompt_tokens": 639, "kind": "flash", "title": "The Dishes", "seconds": 2.99}
+{"synth_id": 67, "gold": "Dreamlike", "pred": "Dreamlike", "correct": true, "logp": -0.0028, "prompt_tokens": 1600, "kind": "full", "title": "The Night Train to Morning", "seconds": 6.78}
+{"synth_id": 68, "gold": "Dreamlike", "pred": "Dreamlike", "correct": true, "logp": -0.0231, "prompt_tokens": 1633, "kind": "full", "title": "The Stairs That Went Down Into the Sea", "seconds": 7.03}
+{"synth_id": 69, "gold": "Dreamlike", "pred": "Dreamlike", "correct": true, "logp": -0.0599, "prompt_tokens": 621, "kind": "flash", "title": "The House With No Last Room", "seconds": 2.75}
+{"synth_id": 70, "gold": "Dystopian", "pred": "Satire", "correct": false, "logp": -0.7747, "prompt_tokens": 1604, "kind": "full", "title": "The Smile Law", "seconds": 6.9}
+{"synth_id": 71, "gold": "Dystopian", "pred": "Dystopian", "correct": true, "logp": -0.1031, "prompt_tokens": 1552, "kind": "full", "title": "Ration Number 7714", "seconds": 6.81}
+{"synth_id": 72, "gold": "Dystopian", "pred": "Dystopian", "correct": true, "logp": -0.1144, "prompt_tokens": 635, "kind": "flash", "title": "The Last Library Card", "seconds": 2.97}
+{"synth_id": 73, "gold": "Environmental", "pred": "Environmental", "correct": true, "logp": -0.0551, "prompt_tokens": 1541, "kind": "full", "title": "The River That Changed Color", "seconds": 6.52}
+{"synth_id": 74, "gold": "Environmental", "pred": "Environmental", "correct": true, "logp": -0.1458, "prompt_tokens": 1529, "kind": "full", "title": "The Last Bees of Harlow Valley", "seconds": 6.37}
+{"synth_id": 75, "gold": "Environmental", "pred": "Social Commentary", "correct": false, "logp": -0.8525, "prompt_tokens": 631, "kind": "flash", "title": "The Old Oak on Fern Street", "seconds": 2.81}
+{"synth_id": 76, "gold": "Espionage", "pred": "Espionage", "correct": true, "logp": -0.2414, "prompt_tokens": 1447, "kind": "full", "title": "The Translator in Room Twelve", "seconds": 6.18}
+{"synth_id": 77, "gold": "Espionage", "pred": "Techno-Thriller", "correct": false, "logp": -0.711, "prompt_tokens": 1510, "kind": "full", "title": "Seventeen Pages", "seconds": 6.95}
+{"synth_id": 78, "gold": "Espionage", "pred": "Espionage", "correct": true, "logp": -0.2152, "prompt_tokens": 1605, "kind": "full", "title": "The Chess Club on Kessler Street", "seconds": 6.97}
+{"synth_id": 79, "gold": "Espionage", "pred": "Spy Fiction", "correct": false, "logp": -0.7215, "prompt_tokens": 1431, "kind": "full", "title": "The Ordinary Clerk", "seconds": 6.18}
+{"synth_id": 80, "gold": "Espionage", "pred": "Thriller", "correct": false, "logp": -0.3686, "prompt_tokens": 631, "kind": "flash", "title": "The Photocopier", "seconds": 2.79}
+{"synth_id": 81, "gold": "Evolutionary Fiction", "pred": "Evolutionary Fiction", "correct": true, "logp": -0.0007, "prompt_tokens": 1588, "kind": "full", "title": "The Island of Blue Lizards", "seconds": 6.98}
+{"synth_id": 82, "gold": "Evolutionary Fiction", "pred": "Evolutionary Fiction", "correct": true, "logp": -0.6919, "prompt_tokens": 1524, "kind": "full", "title": "The Children Who Could Breathe the Smoke", "seconds": 6.84}
+{"synth_id": 83, "gold": "Evolutionary Fiction", "pred": "Evolutionary Fiction", "correct": true, "logp": -0.0055, "prompt_tokens": 1596, "kind": "full", "title": "The People Under the Mountain", "seconds": 7.05}
+{"synth_id": 84, "gold": "Evolutionary Fiction", "pred": "Evolutionary Fiction", "correct": true, "logp": -0.0, "prompt_tokens": 1475, "kind": "full", "title": "The Fish That Crossed the Mud", "seconds": 6.73}
+{"synth_id": 85, "gold": "Evolutionary Fiction", "pred": "Medical Mystery", "correct": false, "logp": -0.1179, "prompt_tokens": 634, "kind": "flash", "title": "The Germ That Learned", "seconds": 2.85}
+{"synth_id": 86, "gold": "Existential Drama", "pred": "Existential Drama", "correct": true, "logp": -0.7303, "prompt_tokens": 1697, "kind": "full", "title": "The Night Watchman of Tower Nine", "seconds": 7.35}
+{"synth_id": 87, "gold": "Existential Drama", "pred": "Experimental", "correct": false, "logp": -1.1772, "prompt_tokens": 1597, "kind": "full", "title": "The Last Speaker of Velo", "seconds": 6.67}
+{"synth_id": 88, "gold": "Existential Drama", "pred": "Coming-of-Middle-Age", "correct": false, "logp": -0.1159, "prompt_tokens": 637, "kind": "flash", "title": "The Man Who Counted Days", "seconds": 3.43}
+{"synth_id": 89, "gold": "Experimental", "pred": "Thriller", "correct": false, "logp": -0.5808, "prompt_tokens": 1528, "kind": "full", "title": "Twelve Receipts From the Corner Shop", "seconds": 6.5}
+{"synth_id": 90, "gold": "Experimental", "pred": "Thriller", "correct": false, "logp": -0.096, "prompt_tokens": 1284, "kind": "full", "title": "Backward From the Fire", "seconds": 5.68}
+{"synth_id": 91, "gold": "Experimental", "pred": "Thriller", "correct": false, "logp": -0.508, "prompt_tokens": 1490, "kind": "full", "title": "You Are the Night Guard", "seconds": 6.45}
+{"synth_id": 92, "gold": "Experimental", "pred": "Thriller", "correct": false, "logp": -0.4987, "prompt_tokens": 1479, "kind": "full", "title": "Seven Voicemails for My Sister", "seconds": 6.43}
+{"synth_id": 93, "gold": "Experimental", "pred": "Coming-of-Age", "correct": false, "logp": -0.1302, "prompt_tokens": 641, "kind": "flash", "title": "Things To Do Today", "seconds": 3.35}
+{"synth_id": 94, "gold": "Fairy Tale", "pred": "Fairy Tale", "correct": true, "logp": -0.4089, "prompt_tokens": 1696, "kind": "full", "title": "The Miller's Daughter and the Glass Crow", "seconds": 7.35}
+{"synth_id": 95, "gold": "Fairy Tale", "pred": "Fairy Tale", "correct": true, "logp": -0.9991, "prompt_tokens": 1526, "kind": "full", "title": "The Shoemaker's Three Wishes", "seconds": 6.64}
+{"synth_id": 96, "gold": "Fairy Tale", "pred": "Fairy Tale", "correct": true, "logp": -0.6913, "prompt_tokens": 634, "kind": "flash", "title": "The Goose Girl and the Wolf in Silk", "seconds": 3.01}
+{"synth_id": 97, "gold": "Family Drama", "pred": "Coming-of-Middle-Age", "correct": false, "logp": -0.382, "prompt_tokens": 1690, "kind": "full", "title": "The Will Read on Sunday", "seconds": 7.82}
+{"synth_id": 98, "gold": "Family Drama", "pred": "Family Drama", "correct": true, "logp": -0.2301, "prompt_tokens": 1550, "kind": "full", "title": "The Father Who Came to the Wedding", "seconds": 6.7}
+{"synth_id": 99, "gold": "Family Drama", "pred": "Family Drama", "correct": true, "logp": -0.6781, "prompt_tokens": 1785, "kind": "full", "title": "Two Sisters and the Lotus Kitchen", "seconds": 7.55}
+{"synth_id": 100, "gold": "Family Drama", "pred": "Family Drama", "correct": true, "logp": -0.1849, "prompt_tokens": 1429, "kind": "full", "title": "The Reunion at Cedar Lake", "seconds": 6.24}
+{"synth_id": 101, "gold": "Family Drama", "pred": "Family Drama", "correct": true, "logp": -0.1558, "prompt_tokens": 636, "kind": "flash", "title": "The Empty Chair at Thanksgiving", "seconds": 2.88}
+{"synth_id": 102, "gold": "Fantasy", "pred": "Magical Realism", "correct": false, "logp": -0.554, "prompt_tokens": 1693, "kind": "full", "title": "The Salt Mage of Korrin", "seconds": 7.55}
+{"synth_id": 103, "gold": "Fantasy", "pred": "Fairy Tale", "correct": false, "logp": -0.9445, "prompt_tokens": 1707, "kind": "full", "title": "The Dragon Who Guarded the Bridge", "seconds": 7.44}
+{"synth_id": 104, "gold": "Fantasy", "pred": "Steampunk Fantasy", "correct": false, "logp": -1.0352, "prompt_tokens": 641, "kind": "flash", "title": "The Lantern Thief of Myrr", "seconds": 3.34}
+{"synth_id": 105, "gold": "Folklore", "pred": "Folklore", "correct": true, "logp": -0.0355, "prompt_tokens": 1634, "kind": "full", "title": "The Toll of the Green Mother", "seconds": 7.05}
+{"synth_id": 106, "gold": "Folklore", "pred": "Horror", "correct": false, "logp": -0.7609, "prompt_tokens": 1705, "kind": "full", "title": "The Lantern Man of Greywater Marsh", "seconds": 7.25}
+{"synth_id": 107, "gold": "Folklore", "pred": "Folklore", "correct": true, "logp": -0.0946, "prompt_tokens": 642, "kind": "flash", "title": "The Bread on the Doorstep", "seconds": 3.23}
+{"synth_id": 108, "gold": "Futuristic", "pred": "Futuristic", "correct": true, "logp": -0.3665, "prompt_tokens": 1632, "kind": "full", "title": "The Sky Tram to Sector Six", "seconds": 7.18}
+{"synth_id": 109, "gold": "Futuristic", "pred": "Dystopian", "correct": false, "logp": -0.6733, "prompt_tokens": 1596, "kind": "full", "title": "Water From the Air", "seconds": 7.04}
+{"synth_id": 110, "gold": "Futuristic", "pred": "Sports", "correct": false, "logp": -0.6716, "prompt_tokens": 1601, "kind": "full", "title": "Racing the Mag-Line", "seconds": 6.88}
+{"synth_id": 111, "gold": "Futuristic", "pred": "Futuristic", "correct": true, "logp": -0.1015, "prompt_tokens": 1640, "kind": "full", "title": "The Last Human Driver", "seconds": 7.18}
+{"synth_id": 112, "gold": "Futuristic", "pred": "Futuristic", "correct": true, "logp": -0.9861, "prompt_tokens": 639, "kind": "flash", "title": "Grandma and the Kitchen Robot", "seconds": 3.01}
+{"synth_id": 113, "gold": "Generation Gap", "pred": "Generation Gap", "correct": true, "logp": -0.3135, "prompt_tokens": 1665, "kind": "full", "title": "Grandpa's Radio Station", "seconds": 7.23}
+{"synth_id": 114, "gold": "Generation Gap", "pred": "Generation Gap", "correct": true, "logp": -0.1089, "prompt_tokens": 1692, "kind": "full", "title": "The Tailor and His Grandson", "seconds": 7.27}
+{"synth_id": 115, "gold": "Generation Gap", "pred": "Generation Gap", "correct": true, "logp": -0.0816, "prompt_tokens": 636, "kind": "flash", "title": "The Phone Lesson", "seconds": 2.76}
+{"synth_id": 116, "gold": "Gothic", "pred": "Gothic", "correct": true, "logp": -0.1085, "prompt_tokens": 1648, "kind": "full", "title": "The Governess of Blackmoor Hall", "seconds": 7.11}
+{"synth_id": 117, "gold": "Gothic", "pred": "Mystery Thriller", "correct": false, "logp": -0.8949, "prompt_tokens": 1690, "kind": "full", "title": "The Heir of Ravenscar", "seconds": 7.52}
+{"synth_id": 118, "gold": "Gothic", "pred": "Thriller", "correct": false, "logp": -0.6209, "prompt_tokens": 634, "kind": "flash", "title": "The Portrait in the Locked Room", "seconds": 2.85}
+{"synth_id": 119, "gold": "Hard Science Fiction", "pred": "Space Thriller", "correct": false, "logp": -0.3376, "prompt_tokens": 1675, "kind": "full", "title": "Ninety Minutes of Oxygen", "seconds": 7.36}
+{"synth_id": 120, "gold": "Hard Science Fiction", "pred": "Space Thriller", "correct": false, "logp": -1.4675, "prompt_tokens": 1613, "kind": "full", "title": "Under the Ice of Europa", "seconds": 7.1}
+{"synth_id": 121, "gold": "Hard Science Fiction", "pred": "Space Thriller", "correct": false, "logp": -0.7022, "prompt_tokens": 647, "kind": "flash", "title": "The Slingshot", "seconds": 3.26}
+{"synth_id": 122, "gold": "Historical Adventure", "pred": "Historical Adventure", "correct": true, "logp": -0.0487, "prompt_tokens": 1651, "kind": "full", "title": "The Salt Road to Timbuktu", "seconds": 7.2}
+{"synth_id": 123, "gold": "Historical Adventure", "pred": "Historical Adventure", "correct": true, "logp": -0.1014, "prompt_tokens": 1556, "kind": "full", "title": "The Cabin Boy of the Santa Clara", "seconds": 6.93}
+{"synth_id": 124, "gold": "Historical Adventure", "pred": "Historical Adventure", "correct": true, "logp": -0.1316, "prompt_tokens": 646, "kind": "flash", "title": "Gold Fever, 1849", "seconds": 3.21}
+{"synth_id": 125, "gold": "Historical Fiction", "pred": "Historical Fiction", "correct": true, "logp": -0.0031, "prompt_tokens": 1607, "kind": "full", "title": "The Mill Girls of Merrimack, 1846", "seconds": 7.13}
+{"synth_id": 126, "gold": "Historical Fiction", "pred": "Historical Fiction", "correct": true, "logp": -0.0741, "prompt_tokens": 1580, "kind": "full", "title": "The Bread Line on Halsted Street, 1932", "seconds": 6.88}
+{"synth_id": 127, "gold": "Historical Fiction", "pred": "Historical Fiction", "correct": true, "logp": -0.0146, "prompt_tokens": 637, "kind": "flash", "title": "The Closed Village, 1665", "seconds": 2.97}
+{"synth_id": 128, "gold": "Historical Romance", "pred": "Historical Romance", "correct": true, "logp": -0.1884, "prompt_tokens": 1612, "kind": "full", "title": "The Telegraph Operator of Prairie Rock", "seconds": 7.06}
+{"synth_id": 129, "gold": "Historical Romance", "pred": "Historical Fiction", "correct": false, "logp": -0.6286, "prompt_tokens": 1616, "kind": "full", "title": "Letters From Alexandria, 1924", "seconds": 7.16}
+{"synth_id": 130, "gold": "Historical Romance", "pred": "Historical Romance", "correct": true, "logp": -0.0995, "prompt_tokens": 640, "kind": "flash", "title": "The Nurse and the Soldier, 1918", "seconds": 3.03}
+{"synth_id": 131, "gold": "Horror", "pred": "Thriller", "correct": false, "logp": -0.6865, "prompt_tokens": 1659, "kind": "full", "title": "The Thing in Shaft Nine", "seconds": 7.0}
+{"synth_id": 132, "gold": "Horror", "pred": "Horror", "correct": true, "logp": -0.1066, "prompt_tokens": 1572, "kind": "full", "title": "Feeding Time at Holloway Farm", "seconds": 6.72}
+{"synth_id": 133, "gold": "Horror", "pred": "Thriller", "correct": false, "logp": -0.3668, "prompt_tokens": 636, "kind": "flash", "title": "The Lake Swimmer", "seconds": 2.87}
+{"synth_id": 134, "gold": "Humor", "pred": "Coming-of-Middle-Age", "correct": false, "logp": -0.308, "prompt_tokens": 1811, "kind": "full", "title": "My Uncle Bernard Goes on a Diet", "seconds": 8.31}
+{"synth_id": 135, "gold": "Humor", "pred": "Humor", "correct": true, "logp": -0.1205, "prompt_tokens": 1652, "kind": "full", "title": "The Worst Substitute Teacher in History", "seconds": 6.99}
+{"synth_id": 136, "gold": "Humor", "pred": "Noir Comedy", "correct": false, "logp": -1.223, "prompt_tokens": 1732, "kind": "full", "title": "How Grandma Won the Neighborhood Watch", "seconds": 7.61}
+{"synth_id": 137, "gold": "Humor", "pred": "Workplace Drama", "correct": false, "logp": -0.0159, "prompt_tokens": 1661, "kind": "full", "title": "The Great Office Fridge War", "seconds": 7.21}
+{"synth_id": 138, "gold": "Humor", "pred": "Humor", "correct": true, "logp": -0.2601, "prompt_tokens": 669, "kind": "flash", "title": "Instructions for Assembling the Bookshelf", "seconds": 3.13}
+{"synth_id": 139, "gold": "Inspirational", "pred": "Social Commentary", "correct": false, "logp": -0.5489, "prompt_tokens": 1726, "kind": "full", "title": "The Library on Wheels", "seconds": 7.32}
+{"synth_id": 140, "gold": "Inspirational", "pred": "Coming-of-Middle-Age", "correct": false, "logp": -0.6873, "prompt_tokens": 1668, "kind": "full", "title": "Learning to Read at Seventy", "seconds": 7.89}
+{"synth_id": 141, "gold": "Inspirational", "pred": "Inspirational", "correct": true, "logp": -0.1526, "prompt_tokens": 619, "kind": "flash", "title": "The Runner Who Couldn't See", "seconds": 2.99}
+{"synth_id": 142, "gold": "Legal Drama", "pred": "Legal Drama", "correct": true, "logp": -0.0008, "prompt_tokens": 1717, "kind": "full", "title": "The Case of the Broken Ladder", "seconds": 7.24}
+{"synth_id": 143, "gold": "Legal Drama", "pred": "Legal Drama", "correct": true, "logp": -0.5949, "prompt_tokens": 1615, "kind": "full", "title": "The Witness Who Was Never Called", "seconds": 6.93}
+{"synth_id": 144, "gold": "Legal Drama", "pred": "Legal Drama", "correct": true, "logp": -0.0944, "prompt_tokens": 651, "kind": "flash", "title": "The Last Question", "seconds": 3.07}
+{"synth_id": 145, "gold": "Magical Girl", "pred": "Magical Girl", "correct": true, "logp": -0.1053, "prompt_tokens": 1868, "kind": "full", "title": "Starlight Ribbon Hana", "seconds": 8.14}
+{"synth_id": 146, "gold": "Magical Girl", "pred": "Experimental", "correct": false, "logp": -1.5079, "prompt_tokens": 1708, "kind": "full", "title": "The Moonpetal Guardians", "seconds": 7.17}
+{"synth_id": 147, "gold": "Magical Girl", "pred": "Magical Girl", "correct": true, "logp": -0.4162, "prompt_tokens": 645, "kind": "flash", "title": "Sparkle Heart Rin", "seconds": 3.14}
+{"synth_id": 148, "gold": "Magical Realism", "pred": "Magical Realism", "correct": true, "logp": -0.1672, "prompt_tokens": 1626, "kind": "full", "title": "The Bakery Where Bread Remembered", "seconds": 7.3}
+{"synth_id": 149, "gold": "Magical Realism", "pred": "Magical Realism", "correct": true, "logp": -0.0328, "prompt_tokens": 1745, "kind": "full", "title": "When Grandmother Cried, Birds Flew", "seconds": 7.82}
+{"synth_id": 150, "gold": "Magical Realism", "pred": "Satire", "correct": false, "logp": -0.5209, "prompt_tokens": 639, "kind": "flash", "title": "The Town Where It Rained Letters", "seconds": 2.89}
+{"synth_id": 151, "gold": "Medical Drama", "pred": "Medical Drama", "correct": true, "logp": -0.0114, "prompt_tokens": 1678, "kind": "full", "title": "Night Shift at St. Brigid's", "seconds": 7.21}
+{"synth_id": 152, "gold": "Medical Drama", "pred": "Medical Drama", "correct": true, "logp": -0.0381, "prompt_tokens": 1664, "kind": "full", "title": "The Surgeon's Choice", "seconds": 7.03}
+{"synth_id": 153, "gold": "Medical Drama", "pred": "Medical Drama", "correct": true, "logp": -0.1603, "prompt_tokens": 628, "kind": "flash", "title": "The Intern's First Night", "seconds": 2.86}
+{"synth_id": 154, "gold": "Medical Mystery", "pred": "Medical Mystery", "correct": true, "logp": -0.0421, "prompt_tokens": 1677, "kind": "full", "title": "The Town That Stopped Sleeping", "seconds": 7.21}
+{"synth_id": 155, "gold": "Medical Mystery", "pred": "Medical Mystery", "correct": true, "logp": -0.0005, "prompt_tokens": 1600, "kind": "full", "title": "The Blue Children of Pine Ridge", "seconds": 6.78}
+{"synth_id": 156, "gold": "Medical Mystery", "pred": "Medical Mystery", "correct": true, "logp": -0.3319, "prompt_tokens": 658, "kind": "flash", "title": "The Patient Who Smelled of Almonds", "seconds": 3.07}
+{"synth_id": 157, "gold": "Military Fiction", "pred": "Military Fiction", "correct": true, "logp": -0.011, "prompt_tokens": 1583, "kind": "full", "title": "The Sergeant's Last Recruit", "seconds": 6.74}
+{"synth_id": 158, "gold": "Military Fiction", "pred": "Military Fiction", "correct": true, "logp": -0.1021, "prompt_tokens": 1687, "kind": "full", "title": "Outpost Seven", "seconds": 7.3}
+{"synth_id": 159, "gold": "Military Fiction", "pred": "War Comedy", "correct": false, "logp": -0.1455, "prompt_tokens": 621, "kind": "flash", "title": "The Cook of Company B", "seconds": 2.76}
+{"synth_id": 160, "gold": "Multiverse", "pred": "Multiverse", "correct": true, "logp": -0.1398, "prompt_tokens": 1669, "kind": "full", "title": "The Elevator With Too Many Floors", "seconds": 7.21}
+{"synth_id": 161, "gold": "Multiverse", "pred": "Alternate Reality", "correct": false, "logp": -0.7762, "prompt_tokens": 1692, "kind": "full", "title": "Theo and the Thousand Theos", "seconds": 7.31}
+{"synth_id": 162, "gold": "Multiverse", "pred": "Multiverse", "correct": true, "logp": -0.2075, "prompt_tokens": 630, "kind": "flash", "title": "The Coin That Landed on Its Edge", "seconds": 2.79}
+{"synth_id": 163, "gold": "Mystery", "pred": "Mystery Comedy", "correct": false, "logp": -0.1855, "prompt_tokens": 1724, "kind": "full", "title": "The Missing Bell of St. Wendell's", "seconds": 7.39}
+{"synth_id": 164, "gold": "Mystery", "pred": "Mystery Comedy", "correct": false, "logp": -0.0821, "prompt_tokens": 1740, "kind": "full", "title": "The Poisoned Orchid", "seconds": 7.61}
+{"synth_id": 165, "gold": "Mystery", "pred": "Mystery Comedy", "correct": false, "logp": -0.0704, "prompt_tokens": 636, "kind": "flash", "title": "The Cookie Jar Thief", "seconds": 3.0}
+{"synth_id": 166, "gold": "Mystery Comedy", "pred": "Humor", "correct": false, "logp": -1.1005, "prompt_tokens": 1814, "kind": "full", "title": "Inspector Pemberton and the Stolen Cheese", "seconds": 7.7}
+{"synth_id": 167, "gold": "Mystery Comedy", "pred": "Humor", "correct": false, "logp": -0.7402, "prompt_tokens": 1567, "kind": "full", "title": "The Case of the Haunted Hot Tub", "seconds": 6.72}
+{"synth_id": 168, "gold": "Mystery Comedy", "pred": "Noir Comedy", "correct": false, "logp": -0.4367, "prompt_tokens": 660, "kind": "flash", "title": "The Detective Who Was Allergic to Clues", "seconds": 3.22}
+{"synth_id": 169, "gold": "Mystery Thriller", "pred": "Thriller", "correct": false, "logp": -0.1451, "prompt_tokens": 1846, "kind": "full", "title": "The Fourth Name on the List", "seconds": 7.79}
+{"synth_id": 170, "gold": "Mystery Thriller", "pred": "Thriller", "correct": false, "logp": -0.1928, "prompt_tokens": 1777, "kind": "full", "title": "The Night Ferry", "seconds": 7.59}
+{"synth_id": 171, "gold": "Mystery Thriller", "pred": "Thriller", "correct": false, "logp": -0.0899, "prompt_tokens": 1873, "kind": "full", "title": "Room 417", "seconds": 8.07}
+{"synth_id": 172, "gold": "Mystery Thriller", "pred": "Thriller", "correct": false, "logp": -0.22, "prompt_tokens": 1882, "kind": "full", "title": "Seven Days of Silence", "seconds": 8.06}
+{"synth_id": 173, "gold": "Mystery Thriller", "pred": "Thriller", "correct": false, "logp": -0.2088, "prompt_tokens": 653, "kind": "flash", "title": "The Last Train Passenger", "seconds": 3.08}
+{"synth_id": 174, "gold": "Mythic Fiction", "pred": "Paranormal", "correct": false, "logp": -0.56, "prompt_tokens": 1751, "kind": "full", "title": "The Ferryman Drives a Taxi", "seconds": 7.62}
+{"synth_id": 175, "gold": "Mythic Fiction", "pred": "Folklore", "correct": false, "logp": -1.5987, "prompt_tokens": 1837, "kind": "full", "title": "The Three Sisters of Elm Street", "seconds": 7.93}
+{"synth_id": 176, "gold": "Mythic Fiction", "pred": "Supernatural Comedy", "correct": false, "logp": -0.2809, "prompt_tokens": 640, "kind": "flash", "title": "The Trickster at the Bus Stop", "seconds": 3.15}
+{"synth_id": 177, "gold": "Mythology", "pred": "Mythology", "correct": true, "logp": -0.1085, "prompt_tokens": 1725, "kind": "full", "title": "How the Moon Lost Her Light", "seconds": 7.41}
+{"synth_id": 178, "gold": "Mythology", "pred": "Mythology", "correct": true, "logp": -0.5185, "prompt_tokens": 1803, "kind": "full", "title": "The Man Who Stole Fire From the Mountain God", "seconds": 7.93}
+{"synth_id": 179, "gold": "Mythology", "pred": "Mythology", "correct": true, "logp": -0.3443, "prompt_tokens": 1620, "kind": "full", "title": "The Twin Rivers", "seconds": 7.13}
+{"synth_id": 180, "gold": "Mythology", "pred": "Nautical Fiction", "correct": false, "logp": -0.4522, "prompt_tokens": 1730, "kind": "full", "title": "Why the Sea Is Never Still", "seconds": 7.62}
+{"synth_id": 181, "gold": "Mythology", "pred": "Folklore", "correct": false, "logp": -0.5198, "prompt_tokens": 643, "kind": "flash", "title": "Why the Owl Watches at Night", "seconds": 3.22}
+{"synth_id": 182, "gold": "Nautical Fiction", "pred": "Historical Adventure", "correct": false, "logp": -1.0292, "prompt_tokens": 1685, "kind": "full", "title": "The Last Voyage of the Margaret Hale", "seconds": 7.35}
+{"synth_id": 183, "gold": "Nautical Fiction", "pred": "Historical Fiction", "correct": false, "logp": -0.6559, "prompt_tokens": 1738, "kind": "full", "title": "Fog on the Grand Banks", "seconds": 7.67}
+{"synth_id": 184, "gold": "Nautical Fiction", "pred": "Historical Fiction", "correct": false, "logp": -0.7543, "prompt_tokens": 657, "kind": "flash", "title": "The Lighthouse Keeper's Daughter", "seconds": 3.18}
+{"synth_id": 185, "gold": "Noir", "pred": "Noir", "correct": true, "logp": -0.1377, "prompt_tokens": 1783, "kind": "full", "title": "Rain on Calder Street", "seconds": 7.55}
+{"synth_id": 186, "gold": "Noir", "pred": "Noir", "correct": true, "logp": -0.1531, "prompt_tokens": 1858, "kind": "full", "title": "The Last Honest Cop in Port Sable", "seconds": 8.08}
+{"synth_id": 187, "gold": "Noir", "pred": "Noir", "correct": true, "logp": -0.6727, "prompt_tokens": 650, "kind": "flash", "title": "The Night Shift at the Paradise Hotel", "seconds": 3.08}
+{"synth_id": 188, "gold": "Noir Comedy", "pred": "Noir Comedy", "correct": true, "logp": -0.0009, "prompt_tokens": 1951, "kind": "full", "title": "The Case of the Missing Goldfish", "seconds": 8.47}
+{"synth_id": 189, "gold": "Noir Comedy", "pred": "Noir Comedy", "correct": true, "logp": -0.083, "prompt_tokens": 1806, "kind": "full", "title": "Two Bad Detectives and a Very Bad Night", "seconds": 7.92}
+{"synth_id": 190, "gold": "Noir Comedy", "pred": "Noir Comedy", "correct": true, "logp": -0.2999, "prompt_tokens": 638, "kind": "flash", "title": "The Cheapest Detective in Town", "seconds": 3.02}
+{"synth_id": 191, "gold": "Paranormal", "pred": "Paranormal", "correct": true, "logp": -0.6166, "prompt_tokens": 1720, "kind": "full", "title": "The House on Holloway Lane", "seconds": 7.4}
+{"synth_id": 192, "gold": "Paranormal", "pred": "Psychological Thriller", "correct": false, "logp": -0.6078, "prompt_tokens": 1785, "kind": "full", "title": "The Night Nurse of Ward Seven", "seconds": 7.85}
+{"synth_id": 193, "gold": "Paranormal", "pred": "Paranormal", "correct": true, "logp": -0.3905, "prompt_tokens": 643, "kind": "flash", "title": "The Voice on the Baby Monitor", "seconds": 3.2}
+{"synth_id": 194, "gold": "Philosophical Comedy", "pred": "Satire", "correct": false, "logp": -0.2959, "prompt_tokens": 1854, "kind": "full", "title": "The Man Who Asked Why", "seconds": 7.8}
+{"synth_id": 195, "gold": "Philosophical Comedy", "pred": "Philosophical Comedy", "correct": true, "logp": -0.0949, "prompt_tokens": 1807, "kind": "full", "title": "Socrates at the Supermarket", "seconds": 8.08}
+{"synth_id": 196, "gold": "Philosophical Comedy", "pred": "Philosophical Comedy", "correct": true, "logp": -0.0969, "prompt_tokens": 651, "kind": "flash", "title": "The Robot Who Wanted to Be Lazy", "seconds": 3.36}
+{"synth_id": 197, "gold": "Philosophical Fiction", "pred": "Slice of Life", "correct": false, "logp": -0.5266, "prompt_tokens": 1945, "kind": "full", "title": "The Lighthouse at the End of the Map", "seconds": 8.48}
+{"synth_id": 198, "gold": "Philosophical Fiction", "pred": "Existential Drama", "correct": false, "logp": -1.1401, "prompt_tokens": 1751, "kind": "full", "title": "The Collector of Last Words", "seconds": 7.68}
+{"synth_id": 199, "gold": "Philosophical Fiction", "pred": "Philosophical Comedy", "correct": false, "logp": -0.1267, "prompt_tokens": 652, "kind": "flash", "title": "The Clockmaker's Question", "seconds": 3.34}
+{"synth_id": 200, "gold": "Political Drama", "pred": "Political Satire", "correct": false, "logp": -0.6934, "prompt_tokens": 1660, "kind": "full", "title": "The Senator's Daughter", "seconds": 7.16}
+{"synth_id": 201, "gold": "Political Drama", "pred": "Political Drama", "correct": true, "logp": -0.113, "prompt_tokens": 1747, "kind": "full", "title": "Thirty Days in the Capital", "seconds": 7.54}
+{"synth_id": 202, "gold": "Political Drama", "pred": "Political Drama", "correct": true, "logp": -0.4324, "prompt_tokens": 636, "kind": "flash", "title": "The Last Vote", "seconds": 2.78}
+{"synth_id": 203, "gold": "Political Satire", "pred": "Political Satire", "correct": true, "logp": -0.144, "prompt_tokens": 1779, "kind": "full", "title": "The Minister of Very Important Things", "seconds": 7.65}
+{"synth_id": 204, "gold": "Political Satire", "pred": "Satire", "correct": false, "logp": -0.5794, "prompt_tokens": 1706, "kind": "full", "title": "The Great Election of Pickleton", "seconds": 7.32}
+{"synth_id": 205, "gold": "Political Satire", "pred": "Satire", "correct": false, "logp": -0.0686, "prompt_tokens": 648, "kind": "flash", "title": "The Ministry of Waiting", "seconds": 3.02}
+{"synth_id": 206, "gold": "Post-Apocalyptic", "pred": "Post-Apocalyptic", "correct": true, "logp": -0.0927, "prompt_tokens": 1849, "kind": "full", "title": "The Seed Keeper of Old Kansas", "seconds": 8.04}
+{"synth_id": 207, "gold": "Post-Apocalyptic", "pred": "Post-Apocalyptic", "correct": true, "logp": -0.3358, "prompt_tokens": 1752, "kind": "full", "title": "The Radio in the Ruins", "seconds": 7.82}
+{"synth_id": 208, "gold": "Post-Apocalyptic", "pred": "Post-Apocalyptic", "correct": true, "logp": -0.3331, "prompt_tokens": 660, "kind": "flash", "title": "The Last Bicycle Repairman", "seconds": 3.35}
+{"synth_id": 209, "gold": "Psychological Horror", "pred": "Psychological Thriller", "correct": false, "logp": -0.0976, "prompt_tokens": 1755, "kind": "full", "title": "The Voice in the Baby Monitor", "seconds": 7.81}
+{"synth_id": 210, "gold": "Psychological Horror", "pred": "Psychological Thriller", "correct": false, "logp": -0.0279, "prompt_tokens": 1645, "kind": "full", "title": "The Man Who Wasn't There", "seconds": 7.31}
+{"synth_id": 211, "gold": "Psychological Horror", "pred": "Paranormal", "correct": false, "logp": -1.0052, "prompt_tokens": 1672, "kind": "full", "title": "Room 9 Is Always Empty", "seconds": 7.39}
+{"synth_id": 212, "gold": "Psychological Horror", "pred": "Psychological Thriller", "correct": false, "logp": -0.9484, "prompt_tokens": 1650, "kind": "full", "title": "The Perfect Neighbors", "seconds": 7.3}
+{"synth_id": 213, "gold": "Psychological Horror", "pred": "Psychological Thriller", "correct": false, "logp": -0.2233, "prompt_tokens": 651, "kind": "flash", "title": "The Extra Step", "seconds": 3.32}
+{"synth_id": 214, "gold": "Psychological Thriller", "pred": "Psychological Thriller", "correct": true, "logp": -0.0471, "prompt_tokens": 1755, "kind": "full", "title": "The Woman in the Window Across the Street", "seconds": 7.8}
+{"synth_id": 215, "gold": "Psychological Thriller", "pred": "Psychological Thriller", "correct": true, "logp": -0.1254, "prompt_tokens": 1633, "kind": "full", "title": "The Therapist Who Knew Too Much", "seconds": 7.35}
+{"synth_id": 216, "gold": "Psychological Thriller", "pred": "Thriller", "correct": false, "logp": -0.219, "prompt_tokens": 662, "kind": "flash", "title": "The Babysitter's Rules", "seconds": 3.07}
+{"synth_id": 217, "gold": "Quantum Fiction", "pred": "Quantum Fiction", "correct": true, "logp": -0.0019, "prompt_tokens": 1820, "kind": "full", "title": "The Cat in Apartment 4B", "seconds": 7.95}
+{"synth_id": 218, "gold": "Quantum Fiction", "pred": "Quantum Fiction", "correct": true, "logp": -1.0778, "prompt_tokens": 1774, "kind": "full", "title": "The Choices of Thomas Bell", "seconds": 7.68}
+{"synth_id": 219, "gold": "Quantum Fiction", "pred": "Techno-Mystery", "correct": false, "logp": -1.1893, "prompt_tokens": 639, "kind": "flash", "title": "The Box on the Bus", "seconds": 3.11}
+{"synth_id": 220, "gold": "Regency Romance", "pred": "Regency Romance", "correct": true, "logp": -0.0096, "prompt_tokens": 1660, "kind": "full", "title": "The Governess and the Captain", "seconds": 7.15}
+{"synth_id": 221, "gold": "Regency Romance", "pred": "Regency Romance", "correct": true, "logp": -0.0003, "prompt_tokens": 1766, "kind": "full", "title": "A Season in Bath", "seconds": 7.67}
+{"synth_id": 222, "gold": "Regency Romance", "pred": "Historical Romance", "correct": false, "logp": -0.6408, "prompt_tokens": 651, "kind": "flash", "title": "The Wrong Letter", "seconds": 3.21}
+{"synth_id": 223, "gold": "Religious Fiction", "pred": "Religious Fiction", "correct": true, "logp": -0.0885, "prompt_tokens": 1509, "kind": "full", "title": "The Bell of Saint Brendan's", "seconds": 6.57}
+{"synth_id": 224, "gold": "Religious Fiction", "pred": "Social Commentary", "correct": false, "logp": -0.011, "prompt_tokens": 1641, "kind": "full", "title": "The Imam's Lantern", "seconds": 7.05}
+{"synth_id": 225, "gold": "Religious Fiction", "pred": "Religious Fiction", "correct": true, "logp": -0.2836, "prompt_tokens": 633, "kind": "flash", "title": "The Unlikely Pastor", "seconds": 3.0}
+{"synth_id": 226, "gold": "Romantic Fantasy", "pred": "Gothic", "correct": false, "logp": -0.3996, "prompt_tokens": 1864, "kind": "full", "title": "The Witch of the Thornwood", "seconds": 8.18}
+{"synth_id": 227, "gold": "Romantic Fantasy", "pred": "Dreamlike", "correct": false, "logp": -0.7006, "prompt_tokens": 1829, "kind": "full", "title": "The Starlight Weaver", "seconds": 7.82}
+{"synth_id": 228, "gold": "Romantic Fantasy", "pred": "Fairy Tale", "correct": false, "logp": -0.9192, "prompt_tokens": 667, "kind": "flash", "title": "The Dragon's Librarian", "seconds": 3.2}
+{"synth_id": 229, "gold": "Satire", "pred": "Political Satire", "correct": false, "logp": -0.3949, "prompt_tokens": 1572, "kind": "full", "title": "The Happiness Index", "seconds": 6.85}
+{"synth_id": 230, "gold": "Satire", "pred": "Workplace Drama", "correct": false, "logp": -0.0185, "prompt_tokens": 1563, "kind": "full", "title": "The Most Important Meeting in the World", "seconds": 6.89}
+{"synth_id": 231, "gold": "Satire", "pred": "Satire", "correct": true, "logp": -0.0471, "prompt_tokens": 1646, "kind": "full", "title": "The Royal Wedding of the Duke of Noodleborough", "seconds": 7.01}
+{"synth_id": 232, "gold": "Satire", "pred": "Political Satire", "correct": false, "logp": -0.2594, "prompt_tokens": 1667, "kind": "full", "title": "The Influencer Who Ran for President", "seconds": 7.39}
+{"synth_id": 233, "gold": "Satire", "pred": "Satire", "correct": true, "logp": -0.3176, "prompt_tokens": 621, "kind": "flash", "title": "The Committee to Study Committees", "seconds": 2.8}
+{"synth_id": 234, "gold": "Science Fiction", "pred": "Space Thriller", "correct": false, "logp": -0.4745, "prompt_tokens": 1563, "kind": "full", "title": "The Last Message From Proxima", "seconds": 6.86}
+{"synth_id": 235, "gold": "Science Fiction", "pred": "Dystopian", "correct": false, "logp": -1.4163, "prompt_tokens": 1752, "kind": "full", "title": "Memory Tax", "seconds": 7.62}
+{"synth_id": 236, "gold": "Science Fiction", "pred": "Alternate Reality", "correct": false, "logp": -0.2466, "prompt_tokens": 1699, "kind": "full", "title": "Second Earth", "seconds": 7.23}
+{"synth_id": 237, "gold": "Science Fiction", "pred": "Space Thriller", "correct": false, "logp": -0.4844, "prompt_tokens": 1763, "kind": "full", "title": "The Repair Robot of Kepler Station", "seconds": 7.67}
+{"synth_id": 238, "gold": "Science Fiction", "pred": "Artificial Intelligence", "correct": false, "logp": -0.171, "prompt_tokens": 646, "kind": "flash", "title": "The Robot That Learned to Lie", "seconds": 3.22}
+{"synth_id": 239, "gold": "Slice of Life", "pred": "Slice of Life", "correct": true, "logp": -0.0099, "prompt_tokens": 1633, "kind": "full", "title": "The Laundromat on Fourth Street", "seconds": 7.15}
+{"synth_id": 240, "gold": "Slice of Life", "pred": "Coming-of-Age", "correct": false, "logp": -0.0008, "prompt_tokens": 1859, "kind": "full", "title": "The Last Week Before Moving", "seconds": 8.38}
+{"synth_id": 241, "gold": "Slice of Life", "pred": "Slice of Life", "correct": true, "logp": -0.1171, "prompt_tokens": 669, "kind": "flash", "title": "Sunday at the Bus Stop", "seconds": 3.21}
+{"synth_id": 242, "gold": "Social Commentary", "pred": "Social Commentary", "correct": true, "logp": -0.0158, "prompt_tokens": 1724, "kind": "full", "title": "The Apartment Lottery", "seconds": 7.3}
+{"synth_id": 243, "gold": "Social Commentary", "pred": "Social Commentary", "correct": true, "logp": -0.1581, "prompt_tokens": 1739, "kind": "full", "title": "The Invisible Workers of Halcyon Tower", "seconds": 7.51}
+{"synth_id": 244, "gold": "Social Commentary", "pred": "Social Commentary", "correct": true, "logp": -0.0076, "prompt_tokens": 631, "kind": "flash", "title": "The Free Lunch Line", "seconds": 2.85}
+{"synth_id": 245, "gold": "Soft Science Fiction", "pred": "Techno-Thriller", "correct": false, "logp": -1.7169, "prompt_tokens": 1794, "kind": "full", "title": "The Empathy Chip", "seconds": 8.12}
+{"synth_id": 246, "gold": "Soft Science Fiction", "pred": "Dystopian", "correct": false, "logp": -0.7453, "prompt_tokens": 1826, "kind": "full", "title": "The Year of the Long Sleep", "seconds": 7.93}
+{"synth_id": 247, "gold": "Soft Science Fiction", "pred": "Psychological Thriller", "correct": false, "logp": -0.4429, "prompt_tokens": 1780, "kind": "full", "title": "The Town Where Nobody Forgets", "seconds": 7.86}
+{"synth_id": 248, "gold": "Soft Science Fiction", "pred": "Techno-Thriller", "correct": false, "logp": -1.4248, "prompt_tokens": 1661, "kind": "full", "title": "Granddad's Robot", "seconds": 7.5}
+{"synth_id": 249, "gold": "Soft Science Fiction", "pred": "Futuristic", "correct": false, "logp": -1.2391, "prompt_tokens": 625, "kind": "flash", "title": "The Weather Seller", "seconds": 3.03}
+{"synth_id": 250, "gold": "Space Exploration", "pred": "Space Exploration", "correct": true, "logp": -0.1496, "prompt_tokens": 1760, "kind": "full", "title": "The First Footprints on Europa", "seconds": 7.47}
+{"synth_id": 251, "gold": "Space Exploration", "pred": "Space Thriller", "correct": false, "logp": -0.5686, "prompt_tokens": 1834, "kind": "full", "title": "Lost Signal From Titan", "seconds": 7.99}
+{"synth_id": 252, "gold": "Space Exploration", "pred": "Space Thriller", "correct": false, "logp": -1.0699, "prompt_tokens": 633, "kind": "flash", "title": "The Comet Rider", "seconds": 2.97}
+{"synth_id": 253, "gold": "Space Opera", "pred": "Space Opera", "correct": true, "logp": -0.1377, "prompt_tokens": 1942, "kind": "full", "title": "The Last Queen of the Seven Suns", "seconds": 8.29}
+{"synth_id": 254, "gold": "Space Opera", "pred": "Space Western", "correct": false, "logp": -0.2198, "prompt_tokens": 1975, "kind": "full", "title": "The Starship Called Mercy", "seconds": 8.41}
+{"synth_id": 255, "gold": "Space Opera", "pred": "Space Thriller", "correct": false, "logp": -0.6429, "prompt_tokens": 644, "kind": "flash", "title": "The Pilot Who Wouldn't Fire", "seconds": 3.22}
+{"synth_id": 256, "gold": "Space Thriller", "pred": "Thriller", "correct": false, "logp": -0.7624, "prompt_tokens": 1865, "kind": "full", "title": "Oxygen Count", "seconds": 7.98}
+{"synth_id": 257, "gold": "Space Thriller", "pred": "Space Thriller", "correct": true, "logp": -0.1703, "prompt_tokens": 1802, "kind": "full", "title": "The Silent Passenger", "seconds": 7.94}
+{"synth_id": 258, "gold": "Space Thriller", "pred": "Space Thriller", "correct": true, "logp": -0.0226, "prompt_tokens": 664, "kind": "flash", "title": "Ninety Seconds", "seconds": 3.24}
+{"synth_id": 259, "gold": "Space Western", "pred": "Space Western", "correct": true, "logp": -0.5466, "prompt_tokens": 2003, "kind": "full", "title": "The Sheriff of Dust Moon", "seconds": 8.59}
+{"synth_id": 260, "gold": "Space Western", "pred": "Space Western", "correct": true, "logp": -0.0552, "prompt_tokens": 1833, "kind": "full", "title": "The Last Run of the Mule Train", "seconds": 7.83}
+{"synth_id": 261, "gold": "Space Western", "pred": "Space Western", "correct": true, "logp": -0.0194, "prompt_tokens": 633, "kind": "flash", "title": "The Bounty on Rusty Rocket", "seconds": 2.87}
+{"synth_id": 262, "gold": "Sports", "pred": "Sports", "correct": true, "logp": -0.2157, "prompt_tokens": 1780, "kind": "full", "title": "The Last Season of Coach Delgado", "seconds": 7.4}
+{"synth_id": 263, "gold": "Sports", "pred": "Sports", "correct": true, "logp": -0.0824, "prompt_tokens": 1821, "kind": "full", "title": "Running for Mira", "seconds": 7.71}
+{"synth_id": 264, "gold": "Sports", "pred": "Sports", "correct": true, "logp": -0.0083, "prompt_tokens": 643, "kind": "flash", "title": "The Underdog's Pitch", "seconds": 2.93}
+{"synth_id": 265, "gold": "Spy Fiction", "pred": "Espionage", "correct": false, "logp": -0.4592, "prompt_tokens": 1748, "kind": "full", "title": "The Diplomat's Daughter", "seconds": 7.48}
+{"synth_id": 266, "gold": "Spy Fiction", "pred": "Spy Fiction", "correct": true, "logp": -0.5855, "prompt_tokens": 1891, "kind": "full", "title": "Operation Nightingale", "seconds": 8.06}
+{"synth_id": 267, "gold": "Spy Fiction", "pred": "Historical Fiction", "correct": false, "logp": -0.9478, "prompt_tokens": 1829, "kind": "full", "title": "The Ice Cream Seller of Berlin", "seconds": 7.97}
+{"synth_id": 268, "gold": "Spy Fiction", "pred": "Espionage", "correct": false, "logp": -0.132, "prompt_tokens": 1819, "kind": "full", "title": "The Tea Merchant of Istanbul", "seconds": 7.8}
+{"synth_id": 269, "gold": "Spy Fiction", "pred": "Espionage", "correct": false, "logp": -0.9242, "prompt_tokens": 648, "kind": "flash", "title": "The Chess Player", "seconds": 3.04}
+{"synth_id": 270, "gold": "Steampunk", "pred": "Steampunk", "correct": true, "logp": -0.0142, "prompt_tokens": 1779, "kind": "full", "title": "The Clockwork Heart of Ironhaven", "seconds": 7.65}
+{"synth_id": 271, "gold": "Steampunk", "pred": "Steampunk", "correct": true, "logp": -0.0264, "prompt_tokens": 1949, "kind": "full", "title": "The Airship Racer", "seconds": 8.48}
+{"synth_id": 272, "gold": "Steampunk", "pred": "Steampunk", "correct": true, "logp": -0.0125, "prompt_tokens": 653, "kind": "flash", "title": "The Clockmaker's Apprentice", "seconds": 3.2}
+{"synth_id": 273, "gold": "Steampunk Fantasy", "pred": "Steampunk Fantasy", "correct": true, "logp": -0.043, "prompt_tokens": 1867, "kind": "full", "title": "The Dragon in the Boiler", "seconds": 8.31}
+{"synth_id": 274, "gold": "Steampunk Fantasy", "pred": "Steampunk Fantasy", "correct": true, "logp": -0.4741, "prompt_tokens": 1959, "kind": "full", "title": "The Clockwork Witch of Gearhaven", "seconds": 8.61}
+{"synth_id": 275, "gold": "Steampunk Fantasy", "pred": "Steampunk", "correct": false, "logp": -0.2892, "prompt_tokens": 645, "kind": "flash", "title": "The Ghost in the Steam Engine", "seconds": 3.17}
+{"synth_id": 276, "gold": "Suburban Drama", "pred": "Social Commentary", "correct": false, "logp": -0.5002, "prompt_tokens": 1965, "kind": "full", "title": "The Perfect Lawn on Maple Court", "seconds": 8.31}
+{"synth_id": 277, "gold": "Suburban Drama", "pred": "Satire", "correct": false, "logp": -0.6975, "prompt_tokens": 1793, "kind": "full", "title": "The Bake Sale Money", "seconds": 7.82}
+{"synth_id": 278, "gold": "Suburban Drama", "pred": "Social Commentary", "correct": false, "logp": -0.3557, "prompt_tokens": 647, "kind": "flash", "title": "The Neighbor's Fence", "seconds": 3.12}
+{"synth_id": 279, "gold": "Superhero", "pred": "Superhero", "correct": true, "logp": -0.2902, "prompt_tokens": 1535, "kind": "full", "title": "The Static Kid", "seconds": 6.48}
+{"synth_id": 280, "gold": "Superhero", "pred": "Coming-of-Middle-Age", "correct": false, "logp": -0.828, "prompt_tokens": 1578, "kind": "full", "title": "Captain Ordinary", "seconds": 7.32}
+{"synth_id": 281, "gold": "Superhero", "pred": "Coming-of-Age", "correct": false, "logp": -1.0975, "prompt_tokens": 660, "kind": "flash", "title": "The Invisible Girl", "seconds": 3.4}
+{"synth_id": 282, "gold": "Supernatural Comedy", "pred": "Supernatural Comedy", "correct": true, "logp": -0.1438, "prompt_tokens": 1461, "kind": "full", "title": "My Roommate Is a Victorian Ghost", "seconds": 6.48}
+{"synth_id": 283, "gold": "Supernatural Comedy", "pred": "Noir Comedy", "correct": false, "logp": -0.6359, "prompt_tokens": 1415, "kind": "full", "title": "The Vampire Who Couldn't Stand Blood", "seconds": 6.32}
+{"synth_id": 284, "gold": "Supernatural Comedy", "pred": "Supernatural Comedy", "correct": true, "logp": -0.4887, "prompt_tokens": 662, "kind": "flash", "title": "The Witch Who Couldn't Spell", "seconds": 3.36}
+{"synth_id": 285, "gold": "Supernatural Drama", "pred": "Psychological Thriller", "correct": false, "logp": -0.1614, "prompt_tokens": 1428, "kind": "full", "title": "The Letters My Mother Writes After Midnight", "seconds": 6.41}
+{"synth_id": 286, "gold": "Supernatural Drama", "pred": "Horror", "correct": false, "logp": -0.622, "prompt_tokens": 1521, "kind": "full", "title": "The House That Kept My Brother", "seconds": 6.46}
+{"synth_id": 287, "gold": "Supernatural Drama", "pred": "Supernatural Comedy", "correct": false, "logp": -1.8074, "prompt_tokens": 647, "kind": "flash", "title": "The Chair by the Window", "seconds": 3.36}
+{"synth_id": 288, "gold": "Survival", "pred": "Survival", "correct": true, "logp": -0.1645, "prompt_tokens": 1667, "kind": "full", "title": "Twelve Days in the Snow", "seconds": 7.25}
+{"synth_id": 289, "gold": "Survival", "pred": "Survival", "correct": true, "logp": -0.3146, "prompt_tokens": 1673, "kind": "full", "title": "Adrift", "seconds": 7.29}
+{"synth_id": 290, "gold": "Survival", "pred": "Survival", "correct": true, "logp": -0.1628, "prompt_tokens": 629, "kind": "flash", "title": "The Desert Road", "seconds": 2.85}
+{"synth_id": 291, "gold": "Techno-Mystery", "pred": "Techno-Thriller", "correct": false, "logp": -0.4364, "prompt_tokens": 1586, "kind": "full", "title": "The Missing Hour", "seconds": 7.22}
+{"synth_id": 292, "gold": "Techno-Mystery", "pred": "Techno-Thriller", "correct": false, "logp": -0.7352, "prompt_tokens": 1609, "kind": "full", "title": "What the House Remembered", "seconds": 7.49}
+{"synth_id": 293, "gold": "Techno-Mystery", "pred": "Techno-Mystery", "correct": true, "logp": -0.8169, "prompt_tokens": 1432, "kind": "full", "title": "The Ghost in the Game", "seconds": 6.45}
+{"synth_id": 294, "gold": "Techno-Mystery", "pred": "Thriller", "correct": false, "logp": -0.9041, "prompt_tokens": 1380, "kind": "full", "title": "The Alibi on Her Wrist", "seconds": 5.93}
+{"synth_id": 295, "gold": "Techno-Mystery", "pred": "Thriller", "correct": false, "logp": -0.5659, "prompt_tokens": 644, "kind": "flash", "title": "The Deleted Photo", "seconds": 3.03}
+{"synth_id": 296, "gold": "Techno-Thriller", "pred": "Techno-Thriller", "correct": true, "logp": -0.5165, "prompt_tokens": 1687, "kind": "full", "title": "Grid Down", "seconds": 7.67}
+{"synth_id": 297, "gold": "Techno-Thriller", "pred": "Techno-Thriller", "correct": true, "logp": -0.3445, "prompt_tokens": 1680, "kind": "full", "title": "The Swarm", "seconds": 7.78}
+{"synth_id": 298, "gold": "Techno-Thriller", "pred": "Techno-Thriller", "correct": true, "logp": -0.6892, "prompt_tokens": 633, "kind": "flash", "title": "The Satellite Lock", "seconds": 3.31}
+{"synth_id": 299, "gold": "Technological Thriller", "pred": "Technological Thriller", "correct": true, "logp": -0.6351, "prompt_tokens": 1447, "kind": "full", "title": "The Car That Wouldn't Stop", "seconds": 6.48}
+{"synth_id": 300, "gold": "Technological Thriller", "pred": "Artificial Intelligence", "correct": false, "logp": -0.2832, "prompt_tokens": 1588, "kind": "full", "title": "The House That Locked Its Doors", "seconds": 6.92}
+{"synth_id": 301, "gold": "Technological Thriller", "pred": "Techno-Thriller", "correct": false, "logp": -0.377, "prompt_tokens": 1657, "kind": "full", "title": "The Update", "seconds": 7.47}
+{"synth_id": 302, "gold": "Technological Thriller", "pred": "Techno-Thriller", "correct": false, "logp": -0.4035, "prompt_tokens": 1353, "kind": "full", "title": "The App That Knew", "seconds": 6.35}
+{"synth_id": 303, "gold": "Technological Thriller", "pred": "Techno-Thriller", "correct": false, "logp": -0.5611, "prompt_tokens": 647, "kind": "flash", "title": "The Voice Assistant", "seconds": 3.48}
+{"synth_id": 304, "gold": "Thriller", "pred": "Thriller", "correct": true, "logp": -0.0205, "prompt_tokens": 1627, "kind": "full", "title": "The Witness on Route 9", "seconds": 6.92}
+{"synth_id": 305, "gold": "Thriller", "pred": "Thriller", "correct": true, "logp": -0.0195, "prompt_tokens": 1697, "kind": "full", "title": "Six Hours", "seconds": 7.22}
+{"synth_id": 306, "gold": "Thriller", "pred": "Thriller", "correct": true, "logp": -0.0395, "prompt_tokens": 660, "kind": "flash", "title": "The Last Bus", "seconds": 3.1}
+{"synth_id": 307, "gold": "Time Travel", "pred": "Time Travel", "correct": true, "logp": -0.9529, "prompt_tokens": 1934, "kind": "full", "title": "The Watchmaker's Pocket Watch", "seconds": 8.32}
+{"synth_id": 308, "gold": "Time Travel", "pred": "Time Travel", "correct": true, "logp": -0.6067, "prompt_tokens": 1878, "kind": "full", "title": "The Man From 2025", "seconds": 8.11}
+{"synth_id": 309, "gold": "Time Travel", "pred": "Time-Loop", "correct": false, "logp": -0.0671, "prompt_tokens": 668, "kind": "flash", "title": "Five Minutes Back", "seconds": 3.25}
+{"synth_id": 310, "gold": "Time-Loop", "pred": "Time-Loop", "correct": true, "logp": -0.0008, "prompt_tokens": 1818, "kind": "full", "title": "The Wedding Day That Kept Happening", "seconds": 7.95}
+{"synth_id": 311, "gold": "Time-Loop", "pred": "Time-Loop", "correct": true, "logp": -0.0176, "prompt_tokens": 2011, "kind": "full", "title": "Tuesday, Again", "seconds": 8.78}
+{"synth_id": 312, "gold": "Time-Loop", "pred": "Time-Loop", "correct": true, "logp": -0.0011, "prompt_tokens": 667, "kind": "flash", "title": "The Same Coffee", "seconds": 3.22}
+{"synth_id": 313, "gold": "Urban Fantasy", "pred": "Urban Fantasy", "correct": true, "logp": -0.0072, "prompt_tokens": 1945, "kind": "full", "title": "The Lawyer for the Hidden Folk", "seconds": 8.31}
+{"synth_id": 314, "gold": "Urban Fantasy", "pred": "Supernatural Comedy", "correct": false, "logp": -0.9547, "prompt_tokens": 1975, "kind": "full", "title": "Night Shift on the Seven Line", "seconds": 8.57}
+{"synth_id": 315, "gold": "Urban Fantasy", "pred": "Paranormal", "correct": false, "logp": -0.0925, "prompt_tokens": 659, "kind": "flash", "title": "The Ghost Taxi", "seconds": 3.18}
+{"synth_id": 316, "gold": "Utopian", "pred": "Utopian", "correct": true, "logp": -0.2553, "prompt_tokens": 1856, "kind": "full", "title": "The City of Open Doors", "seconds": 7.91}
+{"synth_id": 317, "gold": "Utopian", "pred": "Political Satire", "correct": false, "logp": -0.4606, "prompt_tokens": 1885, "kind": "full", "title": "The Island Where Everyone Was Heard", "seconds": 8.28}
+{"synth_id": 318, "gold": "Utopian", "pred": "Social Commentary", "correct": false, "logp": -0.5423, "prompt_tokens": 650, "kind": "flash", "title": "The Garden City", "seconds": 3.1}
+{"synth_id": 319, "gold": "Virtual Reality", "pred": "Virtual Reality", "correct": true, "logp": -0.0001, "prompt_tokens": 1892, "kind": "full", "title": "Trapped in Evergreen", "seconds": 8.11}
+{"synth_id": 320, "gold": "Virtual Reality", "pred": "Virtual Reality", "correct": true, "logp": -0.0581, "prompt_tokens": 1944, "kind": "full", "title": "Visiting Grandma in the Garden", "seconds": 8.38}
+{"synth_id": 321, "gold": "Virtual Reality", "pred": "Virtual Reality", "correct": true, "logp": -0.0804, "prompt_tokens": 668, "kind": "flash", "title": "The Practice Room", "seconds": 3.1}
+{"synth_id": 322, "gold": "War", "pred": "War", "correct": true, "logp": -0.0041, "prompt_tokens": 1795, "kind": "full", "title": "The Bridge at Kalvina", "seconds": 7.54}
+{"synth_id": 323, "gold": "War", "pred": "War", "correct": true, "logp": -0.0008, "prompt_tokens": 1786, "kind": "full", "title": "Letters Through the Siege", "seconds": 7.38}
+{"synth_id": 324, "gold": "War", "pred": "War", "correct": true, "logp": -0.0514, "prompt_tokens": 664, "kind": "flash", "title": "The Boy in the Hayloft", "seconds": 2.84}
+{"synth_id": 325, "gold": "War Comedy", "pred": "War Comedy", "correct": true, "logp": -0.0068, "prompt_tokens": 1840, "kind": "full", "title": "The Goat Who Captured a General", "seconds": 7.76}
+{"synth_id": 326, "gold": "War Comedy", "pred": "War Comedy", "correct": true, "logp": -0.0085, "prompt_tokens": 1827, "kind": "full", "title": "Operation Pudding", "seconds": 7.79}
+{"synth_id": 327, "gold": "War Comedy", "pred": "War Comedy", "correct": true, "logp": -0.0024, "prompt_tokens": 670, "kind": "flash", "title": "The Password", "seconds": 3.11}
+{"synth_id": 328, "gold": "Western", "pred": "Historical Fiction", "correct": false, "logp": -0.0597, "prompt_tokens": 1847, "kind": "full", "title": "The Schoolteacher of Copper Creek", "seconds": 7.93}
+{"synth_id": 329, "gold": "Western", "pred": "Western", "correct": true, "logp": -0.0341, "prompt_tokens": 1795, "kind": "full", "title": "The Last Drive North", "seconds": 7.64}
+{"synth_id": 330, "gold": "Western", "pred": "Historical Fiction", "correct": false, "logp": -0.5288, "prompt_tokens": 656, "kind": "flash", "title": "The Widow's Well", "seconds": 3.13}
+{"synth_id": 331, "gold": "Workplace Drama", "pred": "Workplace Drama", "correct": true, "logp": -0.0, "prompt_tokens": 1824, "kind": "full", "title": "Credit Where It's Due", "seconds": 7.9}
+{"synth_id": 332, "gold": "Workplace Drama", "pred": "Workplace Drama", "correct": true, "logp": -0.0036, "prompt_tokens": 1875, "kind": "full", "title": "The Training Week", "seconds": 8.13}
+{"synth_id": 333, "gold": "Workplace Drama", "pred": "Workplace Drama", "correct": true, "logp": -0.0011, "prompt_tokens": 645, "kind": "flash", "title": "The Night Shift Supervisor", "seconds": 3.19}

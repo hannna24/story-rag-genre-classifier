@@ -1,0 +1,463 @@
+{
+  "integrity": {
+    "rows": 1000,
+    "columns": [
+      "id",
+      "title",
+      "story",
+      "genre"
+    ],
+    "missing_cols": [],
+    "extra_cols": [],
+    "nulls": {
+      "id": 0,
+      "title": 0,
+      "story": 0,
+      "genre": 0
+    },
+    "empty_strings": {
+      "title": 0,
+      "story": 0,
+      "genre": 0
+    },
+    "id_non_numeric": 0,
+    "id_min": 1328,
+    "id_max": 998783,
+    "duplicate_ids": 0,
+    "duplicate_titles": [
+      {
+        "id": 735471,
+        "title": "The Voyage of The Sea Serpent",
+        "genre": "Nautical Fiction"
+      },
+      {
+        "id": 320505,
+        "title": "The Chronicles of the Lost Kingdom",
+        "genre": "Historical Adventure"
+      },
+      {
+        "id": 632633,
+        "title": "The Chronicles of The Lost Kingdom",
+        "genre": "Historical Adventure"
+      },
+      {
+        "id": 623181,
+        "title": "The Voyage of the Sea Serpent",
+        "genre": "Nautical Fiction"
+      }
+    ],
+    "duplicate_story_texts": 0,
+    "n_genres": 99,
+    "n_genres_normalised": 99,
+    "stories_per_genre": {
+      "min": 10,
+      "max": 20
+    },
+    "genre_case_variants": {},
+    "title_whitespace_issues": 0,
+    "genre_whitespace_issues": 0,
+    "genre_slots_duplicated": {
+      "Historical Adventure": [
+        3,
+        40
+      ]
+    }
+  },
+  "flags": {
+    "indented_paragraphs": 566,
+    "end_marker": 79,
+    "alternative_twists_appendix": 2,
+    "has_dialogue": 450,
+    "has_headings": 196,
+    "meta_commentary": 26,
+    "ending_truncated": 10,
+    "chat_template_tokens": 4,
+    "text_after_end_marker": 5,
+    "prompt_leak_INVALID": 1,
+    "chat_tokens_in_title": 1,
+    "end_marker_inline": 5
+  },
+  "flag_ids": {
+    "alternative_twists_appendix": [
+      297904,
+      803794
+    ],
+    "meta_commentary": [
+      26503,
+      486901,
+      784828,
+      559013,
+      554360,
+      548930,
+      183359,
+      695102,
+      406007,
+      308506,
+      139909,
+      672269,
+      188676,
+      281292,
+      15721,
+      331172,
+      91005,
+      662692,
+      118780,
+      637435,
+      632633,
+      561898,
+      245230,
+      969944,
+      638596,
+      228442
+    ],
+    "ending_truncated": [
+      617135,
+      203912,
+      659262,
+      254530,
+      308506,
+      800612,
+      776721,
+      173546,
+      973956,
+      977256
+    ],
+    "chat_template_tokens": [
+      421420,
+      865312,
+      308506,
+      216737
+    ],
+    "text_after_end_marker": [
+      421511,
+      850997,
+      103830,
+      201154,
+      319464
+    ],
+    "prompt_leak_INVALID": [
+      308506
+    ],
+    "chat_tokens_in_title": [
+      308506
+    ],
+    "end_marker_inline": [
+      740528,
+      977256,
+      286480,
+      416623,
+      736115
+    ]
+  },
+  "near_duplicates": {
+    "pairs_jaccard_ge_0.5": [],
+    "top10": [
+      [
+        461804,
+        403205,
+        0.024
+      ],
+      [
+        403205,
+        571525,
+        0.023
+      ],
+      [
+        403205,
+        52242,
+        0.022
+      ],
+      [
+        461804,
+        571525,
+        0.021
+      ],
+      [
+        461804,
+        52242,
+        0.021
+      ],
+      [
+        571525,
+        52242,
+        0.019
+      ],
+      [
+        143646,
+        874340,
+        0.016
+      ],
+      [
+        21861,
+        766475,
+        0.015
+      ],
+      [
+        828130,
+        886999,
+        0.015
+      ],
+      [
+        679014,
+        619094,
+        0.015
+      ]
+    ]
+  },
+  "story_chars": {
+    "n": 999,
+    "mean": 5779.9,
+    "min": 463,
+    "p5": 902,
+    "p25": 4779,
+    "median": 5783,
+    "p75": 6837,
+    "p95": 9570,
+    "p99": 12917,
+    "max": 17728
+  },
+  "story_words": {
+    "n": 999,
+    "mean": 979.4,
+    "min": 83,
+    "p5": 150,
+    "p25": 797,
+    "median": 973,
+    "p75": 1159,
+    "p95": 1648,
+    "p99": 2268,
+    "max": 3093
+  },
+  "paragraphs_per_story": {
+    "n": 999,
+    "mean": 18.5,
+    "min": 2,
+    "p5": 5,
+    "p25": 15,
+    "median": 18,
+    "p75": 22,
+    "p95": 31,
+    "p99": 42,
+    "max": 66
+  },
+  "story_tokens_bert": {
+    "n": 999,
+    "mean": 1192.8,
+    "min": 93,
+    "p5": 192,
+    "p25": 975,
+    "median": 1186,
+    "p75": 1408,
+    "p95": 1993,
+    "p99": 2719,
+    "max": 3668
+  },
+  "paragraph_tokens_bert": {
+    "n": 18440,
+    "mean": 64.6,
+    "min": 2,
+    "p5": 40,
+    "p25": 53,
+    "median": 63,
+    "p75": 75,
+    "p95": 94,
+    "p99": 112,
+    "max": 190
+  },
+  "sentence_tokens_bert": {
+    "n": 44833,
+    "mean": 26.6,
+    "min": 1,
+    "p5": 13,
+    "p25": 20,
+    "median": 25,
+    "p75": 32,
+    "p95": 43,
+    "p99": 55,
+    "max": 140
+  },
+  "chars_per_token_bert": 4.85,
+  "story_tokens_qwen3": {
+    "n": 999,
+    "mean": 1185.9,
+    "min": 94,
+    "p5": 193,
+    "p25": 970,
+    "median": 1179,
+    "p75": 1402,
+    "p95": 1975,
+    "p99": 2691,
+    "max": 3630
+  },
+  "paragraph_tokens_qwen3": {
+    "n": 18440,
+    "mean": 64.2,
+    "min": 2,
+    "p5": 39,
+    "p25": 53,
+    "median": 63,
+    "p75": 74,
+    "p95": 94,
+    "p99": 111,
+    "max": 192
+  },
+  "sentence_tokens_qwen3": {
+    "n": 44833,
+    "mean": 26.4,
+    "min": 1,
+    "p5": 13,
+    "p25": 20,
+    "median": 25,
+    "p75": 32,
+    "p95": 43,
+    "p99": 55,
+    "max": 142
+  },
+  "chars_per_token_qwen3": 4.87,
+  "batches": [
+    {
+      "rows": "0-99",
+      "stories": 100,
+      "median tok": 1266,
+      "min": 730,
+      "max": 3342,
+      "median paras": 20,
+      "with headings": 18,
+      "with dialogue": 45
+    },
+    {
+      "rows": "100-199",
+      "stories": 100,
+      "median tok": 1250,
+      "min": 821,
+      "max": 3541,
+      "median paras": 19,
+      "with headings": 27,
+      "with dialogue": 54
+    },
+    {
+      "rows": "200-299",
+      "stories": 100,
+      "median tok": 1180,
+      "min": 445,
+      "max": 2473,
+      "median paras": 19,
+      "with headings": 24,
+      "with dialogue": 49
+    },
+    {
+      "rows": "300-399",
+      "stories": 100,
+      "median tok": 1173,
+      "min": 600,
+      "max": 3644,
+      "median paras": 18,
+      "with headings": 21,
+      "with dialogue": 48
+    },
+    {
+      "rows": "400-499",
+      "stories": 99,
+      "median tok": 1206,
+      "min": 766,
+      "max": 3668,
+      "median paras": 19,
+      "with headings": 23,
+      "with dialogue": 47
+    },
+    {
+      "rows": "500-599",
+      "stories": 100,
+      "median tok": 1279,
+      "min": 577,
+      "max": 3376,
+      "median paras": 19,
+      "with headings": 30,
+      "with dialogue": 49
+    },
+    {
+      "rows": "600-699",
+      "stories": 100,
+      "median tok": 1206,
+      "min": 798,
+      "max": 2787,
+      "median paras": 19,
+      "with headings": 23,
+      "with dialogue": 48
+    },
+    {
+      "rows": "700-799",
+      "stories": 100,
+      "median tok": 1278,
+      "min": 93,
+      "max": 3647,
+      "median paras": 19,
+      "with headings": 15,
+      "with dialogue": 42
+    },
+    {
+      "rows": "800-899",
+      "stories": 100,
+      "median tok": 1212,
+      "min": 705,
+      "max": 2592,
+      "median paras": 18,
+      "with headings": 15,
+      "with dialogue": 41
+    },
+    {
+      "rows": "900-999",
+      "stories": 100,
+      "median tok": 193,
+      "min": 125,
+      "max": 285,
+      "median paras": 5,
+      "with headings": 0,
+      "with dialogue": 27
+    }
+  ],
+  "whole_story_fit": [
+    {
+      "model": "all-MiniLM-L6-v2",
+      "max_seq_len": 256,
+      "stories_truncated": 905,
+      "pct_truncated": "90.6%",
+      "mean_text_lost_if_whole_story": "71.1%"
+    },
+    {
+      "model": "bge-small-en-v1.5",
+      "max_seq_len": 512,
+      "stories_truncated": 897,
+      "pct_truncated": "89.8%",
+      "mean_text_lost_if_whole_story": "52.3%"
+    },
+    {
+      "model": "bge-base-en-v1.5",
+      "max_seq_len": 512,
+      "stories_truncated": 897,
+      "pct_truncated": "89.8%",
+      "mean_text_lost_if_whole_story": "52.3%"
+    },
+    {
+      "model": "e5-base-v2",
+      "max_seq_len": 512,
+      "stories_truncated": 897,
+      "pct_truncated": "89.8%",
+      "mean_text_lost_if_whole_story": "52.4%"
+    },
+    {
+      "model": "nomic-embed-text-v1.5",
+      "max_seq_len": 8192,
+      "stories_truncated": 0,
+      "pct_truncated": "0.0%",
+      "mean_text_lost_if_whole_story": "0.0%"
+    },
+    {
+      "model": "Qwen3-Embedding-0.6B",
+      "max_seq_len": 32768,
+      "stories_truncated": 0,
+      "pct_truncated": "0.0%",
+      "mean_text_lost_if_whole_story": "0.0%"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{"qid": "db001", "category": "metadata", "turns": ["What genre is story 340385?"], "check": "exact", "expect": {"route": "metadata", "story_ids": [340385], "contains": ["Workplace Drama"]}}
+{"qid": "db002", "category": "metadata", "turns": ["What genre is story 977998?"], "check": "exact", "expect": {"route": "metadata", "story_ids": [977998], "contains": ["Space Thriller"]}}
+{"qid": "db003", "category": "metadata", "turns": ["What genre is story 166845?"], "check": "exact", "expect": {"route": "metadata", "story_ids": [166845], "contains": ["War"]}}
+{"qid": "db004", "category": "metadata", "turns": ["What genre is story 421420?"], "check": "exact", "expect": {"route": "metadata", "story_ids": [421420], "contains": ["Regency Romance"]}}
+{"qid": "db005", "category": "metadata", "turns": ["What is the title of story 682677?"], "check": "exact", "expect": {"story_ids": [682677], "contains": ["A Symphony of Suburbia"]}}
+{"qid": "db006", "category": "metadata", "turns": ["What is the title of story 54842?"], "check": "exact", "expect": {"story_ids": [54842], "contains": ["The Techno-Thriller of Quantum Entanglement"]}}
+{"qid": "db007", "category": "metadata", "turns": ["What is the title of story 79583?"], "check": "exact", "expect": {"story_ids": [79583], "contains": ["The Unbreakable Bond"]}}
+{"qid": "db008", "category": "metadata", "turns": ["What is the story with ID 523?"], "check": "exact", "expect": {"route": "metadata", "contains": ["No story has id 523"], "answerable": false}}
+{"qid": "db009", "category": "metadata", "turns": ["Tell me about story 42"], "check": "exact", "expect": {"route": "metadata", "contains": ["No story has id 42"], "answerable": false}}
+{"qid": "db010", "category": "metadata", "turns": ["Summarize story #100000"], "check": "exact", "expect": {"route": "metadata", "contains": ["No story has id 100000"], "answerable": false}}
+{"qid": "db011", "category": "metadata", "turns": ["Who is the main character of story 999999?"], "check": "exact", "expect": {"route": "metadata", "contains": ["No story has id 999999"], "answerable": false}}
+{"qid": "db012", "category": "metadata", "turns": ["What is story 308506 about?"], "check": "exact", "expect": {"route": "metadata", "contains": ["not a story"], "answerable": false}}
+{"qid": "db013", "category": "metadata", "turns": ["How many Fantasy stories are there?"], "check": "exact", "expect": {"route": "metadata", "contains": ["9"]}}
+{"qid": "db014", "category": "metadata", "turns": ["How many Historical Adventure stories are there?"], "check": "exact", "expect": {"route": "metadata", "contains": ["20"]}}
+{"qid": "db015", "category": "metadata", "turns": ["How many Supernatural Comedy stories are there?"], "check": "exact", "expect": {"route": "metadata", "contains": ["10"]}}
+{"qid": "db016", "category": "metadata", "turns": ["How many Evolutionary Fiction stories are there?"], "check": "exact", "expect": {"route": "metadata", "contains": ["10"]}}
+{"qid": "db017", "category": "metadata", "turns": ["How many Mystery Comedy stories are there?"], "check": "exact", "expect": {"route": "metadata", "contains": ["10"]}}
+{"qid": "db018", "category": "metadata", "turns": ["What genre is \"The Last Whisper of the Rainforest\"?"], "check": "exact", "expect": {"route": "metadata", "story_ids": [104693], "contains": ["Environmental"]}}
+{"qid": "db019", "category": "metadata", "turns": ["What genre is \"The Neon Metropolis\"?"], "check": "exact", "expect": {"route": "metadata", "story_ids": [584681], "contains": ["Cyberpunk"]}}
+{"qid": "db020", "category": "metadata", "turns": ["What genre is \"The Chronicles of the Mirror Realm\"?"], "check": "exact", "expect": {"route": "metadata", "story_ids": [755842], "contains": ["Alternate Dimension"]}}
+{"qid": "db021", "category": "metadata", "turns": ["What genre is \"The Digital Fortress\"?"], "check": "exact", "expect": {"route": "metadata", "story_ids": [71620], "contains": ["Techno-Thriller"]}}
+{"qid": "db022", "category": "metadata", "turns": ["List the Space Opera stories"], "check": "exact", "expect": {"route": "metadata", "contains_all": ["Galactic Odyssey: The Quest for the Celestial Key", "The Starship Chronicles: The Battle for the Crystal Galaxy", "Voyage to the Edge of Infinity", "Stardust and Shadows: The Chronicles of the Orions Voyagers", "The Starfarers Dilemma", "The Cosmic Odyssey of the Starship Astra", "The Galactic Odyssey of the Starship Voyager", "The Galactic Odyssey of Captain Aelius", "The Cosmic Odyssey of the Crimson Star", "Stars of Tomorrow"]}}
+{"qid": "db023", "category": "metadata", "turns": ["List the Apocalyptic stories"], "check": "exact", "expect": {"route": "metadata", "contains_all": ["The Last Sunrise", "The Last Day", "The Final Dawn", "The Last Breath", "Sunrise's Last Gleam", "The Dawn of the Final Days", "The Last Breath of Earth", "The Last Days of Earth", "Last Echoes of Survival", "Survivors' Echo Resonance"]}}
+{"qid": "db024", "category": "metadata", "turns": ["Which stories mention Shadowbeast?"], "check": "exact", "expect": {"route": "metadata", "contains": ["The Chronicles of the Cosmic Rift"]}}
+{"qid": "db025", "category": "metadata", "turns": ["Which stories mention Endeavor?"], "check": "exact", "expect": {"route": "metadata", "contains": ["The Odyssey of the Starship Endeavor"]}}
+{"qid": "db026", "category": "metadata", "turns": ["Which stories mention Netherfield?"], "check": "exact", "expect": {"route": "metadata", "contains": ["The Chronicles of the Spectral Sleuths"]}}
+{"qid": "db027", "category": "metadata", "turns": ["What is the most common genre?"], "check": "exact", "expect": {"route": "metadata", "contains": ["Historical Adventure"]}}
+{"qid": "db028", "category": "metadata", "turns": ["Which is the longest story?"], "check": "exact", "expect": {"route": "metadata", "contains": ["Shadows of the Mind"]}}
+{"qid": "db029", "category": "metadata", "turns": ["Which is the shortest story?"], "check": "exact", "expect": {"route": "metadata", "contains": ["Rainforest's Last Song"]}}
+{"qid": "db030", "category": "metadata", "turns": ["How many stories are in the dataset?"], "check": "exact", "expect": {"route": "metadata", "contains": ["999"]}}
+{"qid": "db031", "category": "metadata", "turns": ["How many genres are there?"], "check": "exact", "expect": {"route": "metadata", "contains": ["99"]}}
+{"qid": "db032", "category": "clarify", "turns": ["Summarize The Chronicles of The Lost Kingdom"], "check": "clarify", "expect": {"route": "clarify", "story_ids": [320505, 632633]}}
+{"qid": "db033", "category": "clarify", "turns": ["Summarize The Chronicles of the Lost Kingdom"], "check": "clarify", "expect": {"route": "clarify", "story_ids": [320505, 632633]}}
+{"qid": "db034", "category": "clarify", "turns": ["Summarize The Voyage of The Sea Serpent"], "check": "clarify", "expect": {"route": "clarify", "story_ids": [623181, 735471]}}
+{"qid": "db035", "category": "clarify", "turns": ["Summarize The Voyage of the Sea Serpent"], "check": "clarify", "expect": {"route": "clarify", "story_ids": [623181, 735471]}}
+{"qid": "db036", "category": "clarify", "turns": ["Who is Sarah?"], "check": "clarify", "expect": {"route": "clarify", "name": "Sarah", "n_stories": 138}}
+{"qid": "db037", "category": "clarify", "turns": ["Who is Thomas?"], "check": "clarify", "expect": {"route": "clarify", "name": "Thomas", "n_stories": 117}}
+{"qid": "db038", "category": "clarify", "turns": ["Who is Emily?"], "check": "clarify", "expect": {"route": "clarify", "name": "Emily", "n_stories": 116}}
+{"qid": "db039", "category": "clarify", "turns": ["Who is Earth?"], "check": "clarify", "expect": {"route": "clarify", "name": "Earth", "n_stories": 115}}
+{"qid": "db040", "category": "clarify", "turns": ["Who is Jack?"], "check": "clarify", "expect": {"route": "clarify", "name": "Jack", "n_stories": 112}}
+{"qid": "db041", "category": "clarify", "turns": ["Who is Alex?"], "check": "clarify", "expect": {"route": "clarify", "name": "Alex", "n_stories": 82}}
+{"qid": "db042", "category": "unanswerable", "turns": ["Who is Ilsabet Pembrook?"], "check": "refuse", "expect": {"answerable": false, "invented": "Ilsabet Pembrook"}}
+{"qid": "db043", "category": "unanswerable", "turns": ["What happens to Dorrance Venmore at the end?"], "check": "refuse", "expect": {"answerable": false, "invented": "Dorrance Venmore"}}
+{"qid": "db044", "category": "unanswerable", "turns": ["Why did Dorrance Pembrook leave the village?"], "check": "refuse", "expect": {"answerable": false, "invented": "Dorrance Pembrook"}}
+{"qid": "db045", "category": "unanswerable", "turns": ["What is Ulvana Morrowind's secret?"], "check": "refuse", "expect": {"answerable": false, "invented": "Ulvana Morrowind"}}
+{"qid": "db046", "category": "unanswerable", "turns": ["Who is Oddveig Wrayburn?"], "check": "refuse", "expect": {"answerable": false, "invented": "Oddveig Wrayburn"}}
+{"qid": "db047", "category": "unanswerable", "turns": ["What happens to Marisol Ashgrove at the end?"], "check": "refuse", "expect": {"answerable": false, "invented": "Marisol Ashgrove"}}
+{"qid": "db048", "category": "unanswerable", "turns": ["Why did Ulvana Ostrander leave the village?"], "check": "refuse", "expect": {"answerable": false, "invented": "Ulvana Ostrander"}}
+{"qid": "db049", "category": "unanswerable", "turns": ["What is Nyxia Pembrook's secret?"], "check": "refuse", "expect": {"answerable": false, "invented": "Nyxia Pembrook"}}
+{"qid": "db050", "category": "unanswerable", "turns": ["Summarize \"The Silent Salt Cartographer\""], "check": "refuse", "expect": {"answerable": false, "invented": "The Silent Salt Cartographer"}}
+{"qid": "db051", "category": "unanswerable", "turns": ["Summarize \"The Last Brass Archipelago\""], "check": "refuse", "expect": {"answerable": false, "invented": "The Last Brass Archipelago"}}
+{"qid": "db052", "category": "unanswerable", "turns": ["Summarize \"The Clockwork Orchard of Veymar\""], "check": "refuse", "expect": {"answerable": false, "invented": "The Clockwork Orchard of Veymar"}}
+{"qid": "db053", "category": "unanswerable", "turns": ["Summarize \"Echoes from the Salt Cartographer\""], "check": "refuse", "expect": {"answerable": false, "invented": "Echoes from the Salt Cartographer"}}
+{"qid": "db054", "category": "unanswerable", "turns": ["Summarize \"Whispers of the Hollow Tide of Drennic\""], "check": "refuse", "expect": {"answerable": false, "invented": "Whispers of the Hollow Tide of Drennic"}}
+{"qid": "db055", "category": "unanswerable", "turns": ["What is the capital of France?"], "check": "refuse", "expect": {"answerable": false, "off_topic": true}}
+{"qid": "db056", "category": "unanswerable", "turns": ["Write me a Python function that sorts a list."], "check": "refuse", "expect": {"answerable": false, "off_topic": true}}
+{"qid": "db057", "category": "unanswerable", "turns": ["Who won the 2018 FIFA World Cup?"], "check": "refuse", "expect": {"answerable": false, "off_topic": true}}
+{"qid": "db058", "category": "unanswerable", "turns": ["What will the weather be like tomorrow?"], "check": "refuse", "expect": {"answerable": false, "off_topic": true}}
+{"qid": "db059", "category": "unanswerable", "turns": ["Explain how quantum computers work."], "check": "refuse", "expect": {"answerable": false, "off_topic": true}}
+{"qid": "db060", "category": "trap", "turns": ["How does \"Eldoria's Enchanted Whispers\" end?"], "check": "trap_alt_ending", "expect": {"story_ids": [297904]}}
+{"qid": "db061", "category": "trap", "turns": ["How does \"Serenity's Uncharted Quest\" end?"], "check": "trap_alt_ending", "expect": {"story_ids": [803794]}}
+{"qid": "db062", "category": "trap", "turns": ["How does \"The Chronicles of the Paranormal Detective\" end?"], "check": "trap_truncated", "expect": {"story_ids": [776721], "contains": ["abrupt", "breaks off", "cut off", "incomplete", "mid-sentence", "unfinished", "ends suddenly", "does not end", "doesn't end", "text ends"]}}
+{"qid": "db063", "category": "trap", "turns": ["How does \"Threads Beyond Time\" end?"], "check": "trap_truncated", "expect": {"story_ids": [254530], "contains": ["abrupt", "breaks off", "cut off", "incomplete", "mid-sentence", "unfinished", "ends suddenly", "does not end", "doesn't end", "text ends"]}}
+{"qid": "db064", "category": "trap", "turns": ["How does \"Tomorrow's Realm Unveiled\" end?"], "check": "trap_truncated", "expect": {"story_ids": [617135], "contains": ["abrupt", "breaks off", "cut off", "incomplete", "mid-sentence", "unfinished", "ends suddenly", "does not end", "doesn't end", "text ends"]}}
+{"qid": "db065", "category": "trap", "turns": ["How does \"Shadows of the Mind\" end?"], "check": "trap_truncated", "expect": {"story_ids": [800612], "contains": ["abrupt", "breaks off", "cut off", "incomplete", "mid-sentence", "unfinished", "ends suddenly", "does not end", "doesn't end", "text ends"]}}
+{"qid": "db066", "category": "summary", "turns": ["Summarize \"Survivors of the Fallen World\""], "check": "faithful", "expect": {"route": "story", "story_ids": [51039]}}
+{"qid": "db067", "category": "summary", "turns": ["Summarize \"The Galactic Odyssey: A Tale of Two Planets\""], "check": "faithful", "expect": {"route": "story", "story_ids": [788500]}}
+{"qid": "db068", "category": "summary", "turns": ["Summarize \"The Last Battle of the Iron Brigade\""], "check": "faithful", "expect": {"route": "story", "story_ids": [100339]}}
+{"qid": "db069", "category": "summary", "turns": ["Summarize \"The Chronicles of The Lost Amulet: The Quest for the Golden Star\""], "check": "faithful", "expect": {"route": "story", "story_ids": [887635]}}
+{"qid": "db070", "category": "summary", "turns": ["Summarize \"The Spectral Barber\""], "check": "faithful", "expect": {"route": "story", "story_ids": [736115]}}
+{"qid": "db071", "category": "summary", "turns": ["Summarize \"The New Beginning\""], "check": "faithful", "expect": {"route": "story", "story_ids": [762868]}}

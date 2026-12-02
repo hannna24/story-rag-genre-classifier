@@ -1,0 +1,31 @@
+{
+ "hardware": {
+  "cpu": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+  "physical_cores": 4,
+  "logical_cores": 8,
+  "ram_gb": 15.8,
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10"
+ },
+ "threads": 8,
+ "model": "Qwen3.5-4B-Q4_K_M.gguf",
+ "lora": "genre-lora-qlora3ep-epoch3-f16.gguf",
+ "embed_threads": 4,
+ "rerank_threads": 8,
+ "rerank_depth": 20,
+ "power": "AC 35%",
+ "server_load_s": 58.9,
+ "bot_load_s": 1.2,
+ "warmup_s": 164.9,
+ "llm_peak_gb": 7.41,
+ "llm_private_gb": 5.42,
+ "embed_peak_gb": 0.74,
+ "embed_private_gb": 0.46,
+ "rerank_peak_gb": 0.31,
+ "rerank_private_gb": 0.24,
+ "app_peak_gb": 0.1,
+ "app_private_gb": 0.33,
+ "torch_imported": false,
+ "power_end": "AC 59%",
+ "wall_s": 1139.9439105000056
+}

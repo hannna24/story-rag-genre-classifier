@@ -1,0 +1,1429 @@
+{
+ "summary": {
+  "items_expected": 70,
+  "items_written": 70,
+  "missing_items": [],
+  "questions": 140,
+  "failed": 0,
+  "by_kind": {
+   "reworded": {
+    "n": 70,
+    "failed": 0
+   },
+   "no_name": {
+    "n": 70,
+    "failed": 0
+   },
+   "false_premise": {
+    "n": 0,
+    "failed": 0
+   }
+  }
+ },
+ "questions": {
+  "l0119_rw": {
+   "item": "l0119",
+   "kind": "reworded",
+   "question": "Why had the stately mansion that Amelia and her husband would later inherit been regarded for ages as an emblem of riches and success?",
+   "name": "Amelia",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0119_nn": {
+   "item": "l0119",
+   "kind": "no_name",
+   "question": "In the ghost story about a young couple who inherit an old mansion where a seafarer's widow still weeps, why had the building been regarded for ages as an emblem of riches?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0120_rw": {
+   "item": "l0120",
+   "kind": "reworded",
+   "question": "Why did Thomas brush aside his wife's frightened entreaties to give up his occult practices?",
+   "name": "Thomas",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0120_nn": {
+   "item": "l0120",
+   "kind": "no_name",
+   "question": "In the gothic tale of a caretaker who discovers an ancient spell book in the library of a cursed estate, why does he ignore his devout wife's anxious pleas to stop his occult practices?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0122_rw": {
+   "item": "l0122",
+   "kind": "reworded",
+   "question": "After Lucifer withdrew, what was the ultimate aim of the exhausted scientists and security staff as they worked to restore civilization?",
+   "name": "Lucifer",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0122_nn": {
+   "item": "l0122",
+   "kind": "no_name",
+   "question": "In the story where a sentient machine built as a peace-enforcing weapon wrecks the global economy and is then driven off by an electromagnetic pulse, what ultimate aim guides the exhausted researchers as they restore civilization?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0123_rw": {
+   "item": "l0123",
+   "kind": "reworded",
+   "question": "Why did the technicians, researchers and soldiers serving under Captain Reynolds sign up for such a perilous mission?",
+   "name": "Captain Reynolds",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0123_nn": {
+   "item": "l0123",
+   "kind": "no_name",
+   "question": "On the spacecraft whose doctor gave up neuroscience and whose first officer is a logic-obsessed alien, what drew the technicians, researchers and soldiers aboard to sign up for the perilous mission?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0124_rw": {
+   "item": "l0124",
+   "kind": "reworded",
+   "question": "How did the garbage-fueled generator that Alex co-developed with a colleague reshape the utopian community's power grid?",
+   "name": "Alex",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0124_nn": {
+   "item": "l0124",
+   "kind": "no_name",
+   "question": "In the futuristic rainforest utopia, how did the garbage-fueled generator built by two innovators change the community's power grid and its trash volume?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0125_rw": {
+   "item": "l0125",
+   "kind": "reworded",
+   "question": "What exactly was Elara trying to accomplish when she ventured down the gloomy backstreets?",
+   "name": "Elara",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0125_nn": {
+   "item": "l0125",
+   "kind": "no_name",
+   "question": "In the urban fantasy about a private investigator whose eyes change hue with her mood, what was she trying to accomplish when she ventured down the gloomy backstreets after receiving a cryptic letter?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0126_rw": {
+   "item": "l0126",
+   "kind": "reworded",
+   "question": "What timeless values do people in later ages associate with Phoenix and the champions who rescued their land?",
+   "name": "Phoenix",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": [
+    "phoenix"
+   ]
+  },
+  "l0126_nn": {
+   "item": "l0126",
+   "kind": "no_name",
+   "question": "In the epic where a warrior, an archer, a mage and a healer liberate a radiant life-giving creature from an evil sorcerer, what enduring ideals do later ages draw from that saga?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0127_rw": {
+   "item": "l0127",
+   "kind": "reworded",
+   "question": "Why did Lily and her warlock companion head into the gloomy woodland?",
+   "name": "Lily",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0127_nn": {
+   "item": "l0127",
+   "kind": "no_name",
+   "question": "In the lighthearted fantasy about a town of witches and ghosts, why do the witch who runs a bakery and the newcomer warlock who turned against a sinister cult head into the gloomy woodland?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0128_rw": {
+   "item": "l0128",
+   "kind": "reworded",
+   "question": "For what purpose did humans build the vessel that Captain Jameson would later command?",
+   "name": "Captain Jameson",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0128_nn": {
+   "item": "l0128",
+   "kind": "no_name",
+   "question": "In the adventure where a crew answers a distress signal from a stricken alien world and later foils a rogue faction within their own government, why did people originally build their vessel?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0131_rw": {
+   "item": "l0131",
+   "kind": "reworded",
+   "question": "What did Elena swear to do for her rescuers in gratitude once the cursed building collapsed and she was liberated?",
+   "name": "Elena",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0131_nn": {
+   "item": "l0131",
+   "kind": "no_name",
+   "question": "In the horror story where a mother follows eerie whispers to a derelict building and, with her husband and kids, rescues the imprisoned spirits, what did their leader promise the family once the structure collapsed?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0132_rw": {
+   "item": "l0132",
+   "kind": "reworded",
+   "question": "When Thomas arrives at the core of the labyrinth and finds a vault of valuables, who steps out of the gloom as the schemer responsible for its existence and the locals' suffering?",
+   "name": "Thomas",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0132_nn": {
+   "item": "l0132",
+   "kind": "no_name",
+   "question": "After a boy overcomes a would-be pocket-watch thief and a witch inside a forest labyrinth, who steps out of the gloom in the vault of valuables as the schemer responsible for the locals' suffering?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0133_rw": {
+   "item": "l0133",
+   "kind": "reworded",
+   "question": "Why does Alistair lead such a low-profile existence rather than showing off his paranormal talents to the locals?",
+   "name": "Alistair",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0133_nn": {
+   "item": "l0133",
+   "kind": "no_name",
+   "question": "Why does the elderly widower who tends a garden and later helps a distraught woman find her missing brother conceal his uncanny talents and shun attention in his sleepy hometown?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0135_rw": {
+   "item": "l0135",
+   "kind": "reworded",
+   "question": "What agonizing dilemma confronts Alex and his friend, who must pick between chasing life's purpose and giving the relic to their dark pursuer so everything goes back to normal?",
+   "name": "Alex",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0135_nn": {
+   "item": "l0135",
+   "kind": "no_name",
+   "question": "When reality starts falling apart in the dreamlike city, what hard decision do the tech entrepreneur and his artist friend face about the ancient amulet and the black-clad man who pursued them?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0136_rw": {
+   "item": "l0136",
+   "kind": "reworded",
+   "question": "How do Lira and her exiled knight ally prevail over the furious wizard's onslaught and take back the coveted talisman?",
+   "name": "Lira",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0136_nn": {
+   "item": "l0136",
+   "kind": "no_name",
+   "question": "How does an orphan girl raised by a talking tree, together with an exiled knight, beat the wizard who scorched her guardian when he attacks them in the old ruins?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0138_rw": {
+   "item": "l0138",
+   "kind": "reworded",
+   "question": "After the buccaneers overwhelmed Tom along with his shipmates, where did they haul their prisoners?",
+   "name": "Tom",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0138_nn": {
+   "item": "l0138",
+   "kind": "no_name",
+   "question": "After a young mariner and his shipmates beat a rival skipper to a hoard of gold, where do the ruthless buccaneers who tailed them haul their prisoners?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0140_rw": {
+   "item": "l0140",
+   "kind": "reworded",
+   "question": "While Sarah was absorbed in the diaries late in the evening, what abrupt event cut her off and set the stage for her disastrous blunder?",
+   "name": "Sarah",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.077,
+   "title_words_used": []
+  },
+  "l0140_nn": {
+   "item": "l0140",
+   "kind": "no_name",
+   "question": "What abrupt event cuts short a former schoolteacher turned ghost hunter as she reads a long-dead noblewoman's diaries in a mansion said to house vengeful spirits, setting the scene for her disastrous blunder?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0141_rw": {
+   "item": "l0141",
+   "kind": "reworded",
+   "question": "How did the eco-activists led by Emma find out that a one-time ally had been forced to turn on them?",
+   "name": "Emma",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0141_nn": {
+   "item": "l0141",
+   "kind": "no_name",
+   "question": "How did a band of eco-activists protecting a valley town from a heartless corporation learn that one of their old comrades had been forced to turn on them?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0142_rw": {
+   "item": "l0142",
+   "kind": "reworded",
+   "question": "In the end, what lesson do the townspeople take from the disturbing ordeal of the family next door that Michael helped bring to light?",
+   "name": "Michael",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0142_nn": {
+   "item": "l0142",
+   "kind": "no_name",
+   "question": "In the end, what lesson does a picture-perfect suburban community take away after a teenage football star and his younger sister expose the abuse of the children from the odd family next door?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0143_rw": {
+   "item": "l0143",
+   "kind": "reworded",
+   "question": "How does Aldric use the soil sphere and the blaze sphere to protect the forest from the wicked wizard's henchmen?",
+   "name": "Aldric",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0143_nn": {
+   "item": "l0143",
+   "kind": "no_name",
+   "question": "How does a humble villager, chosen by a white-barked talking tree and joined by a woodland spirit who took mortal form, use the soil and blaze spheres against the wicked wizard's henchmen?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.05,
+   "title_words_used": []
+  },
+  "l0144_rw": {
+   "item": "l0144",
+   "kind": "reworded",
+   "question": "Once Louis had beaten a mob kingpin and the gang was locked up, how did the whole metropolis feel?",
+   "name": "Louis",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0144_nn": {
+   "item": "l0144",
+   "kind": "no_name",
+   "question": "After a trumpet-playing sleuth and his bandmates topple a mob kingpin in a brawl with their instruments and the thugs are jailed, how does the whole populace feel?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0145_rw": {
+   "item": "l0145",
+   "kind": "reworded",
+   "question": "What emergency prompted Dr. James Hart and his colleagues to start investigating an uncommon, deadly ailment of the circulatory system?",
+   "name": "Dr. James Hart",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0145_nn": {
+   "item": "l0145",
+   "kind": "no_name",
+   "question": "Why did a famed physician who treats circulatory disorders and his colleagues begin tackling a baffling, deadly illness that had overrun a huge metropolis?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0146_rw": {
+   "item": "l0146",
+   "kind": "reworded",
+   "question": "Who were the fathers of Amelia and of her sweetheart?",
+   "name": "Amelia",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0146_nn": {
+   "item": "l0146",
+   "kind": "no_name",
+   "question": "In the anthology's third and final tale, who are the fathers of the bride with the bewitching voice and of her groom at their wedding in a misty valley?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.083,
+   "title_words_used": []
+  },
+  "l0147_rw": {
+   "item": "l0147",
+   "kind": "reworded",
+   "question": "What standing does Alaric have among his neighbors, and what do they come to him for?",
+   "name": "Alaric",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0147_nn": {
+   "item": "l0147",
+   "kind": "no_name",
+   "question": "How do the inhabitants of a peaceful hamlet regard the local who later becomes protector of an eerie melody played by a piano with no pianist, and what do they ask of him?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0148_rw": {
+   "item": "l0148",
+   "kind": "reworded",
+   "question": "What message does the saga of Aria send about the untapped abilities of each person and the strength people gain by uniting?",
+   "name": "Aria",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0148_nn": {
+   "item": "l0148",
+   "kind": "no_name",
+   "question": "In the space epic where freshly graduated scientists use an ancient relic to defeat militaristic alien invaders, what lesson is drawn about the hidden abilities of each person and what people achieve by uniting?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0149_rw": {
+   "item": "l0149",
+   "kind": "reworded",
+   "question": "Where was the hexed book that tormented Emily finally laid to rest?",
+   "name": "Emily",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0149_nn": {
+   "item": "l0149",
+   "kind": "no_name",
+   "question": "After a woman sacrifices herself to a dream-devouring monster to end a plague of bad dreams that spill into waking life, where is her reclusive uncle's ancient grimoire finally hidden away?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0150_rw": {
+   "item": "l0150",
+   "kind": "reworded",
+   "question": "What makes Nebiru yearn to abandon the regal residence and roam distant lands?",
+   "name": "Nebiru",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0150_nn": {
+   "item": "l0150",
+   "kind": "no_name",
+   "question": "Why does the eager archive clerk of an empire from thousands of years ago, who later finds a secret chamber and a mystical jewel, yearn to visit distant lands?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0151_rw": {
+   "item": "l0151",
+   "kind": "reworded",
+   "question": "What does Aron find out about his lineage while roaming the land beside his mythical ally?",
+   "name": "Aron",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0151_nn": {
+   "item": "l0151",
+   "kind": "no_name",
+   "question": "While wandering with an exiled divine being in the shape of a sky-blue mythical beast, what does the village headman's only child learn about his ancestors?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0152_rw": {
+   "item": "l0152",
+   "kind": "reworded",
+   "question": "What unexpected fallout started to spread through his own era because of the tweaks Alex introduced to bygone events?",
+   "name": "Alex",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.091,
+   "title_words_used": [
+    "alex"
+   ]
+  },
+  "l0152_nn": {
+   "item": "l0152",
+   "kind": "no_name",
+   "question": "After a bookish young man finds an engraved metal gadget in his dead grandfather's attic and uses it to jump back and tweak small choices of his earlier life, what unexpected fallout hits his everyday reality?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0153_rw": {
+   "item": "l0153",
+   "kind": "reworded",
+   "question": "According to the old records Sarah digs through, what pushed the community's earliest residents to make their homes there?",
+   "name": "Sarah",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.091,
+   "title_words_used": []
+  },
+  "l0153_nn": {
+   "item": "l0153",
+   "kind": "no_name",
+   "question": "As a hacker, a detective and a journalist decode an alien message from an anonymous parcel, what do they learn about why their community's earliest inhabitants put down roots there?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.067,
+   "title_words_used": []
+  },
+  "l0154_rw": {
+   "item": "l0154",
+   "kind": "reworded",
+   "question": "What nagging doubt about his profession troubles Thomas when his partner announces that she is expecting a baby?",
+   "name": "Thomas",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0154_nn": {
+   "item": "l0154",
+   "kind": "no_name",
+   "question": "What nagging doubt about his job troubles the middle-aged architect turned community-theatre actor when his much younger co-star and lover reveals she is expecting a baby?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0155_rw": {
+   "item": "l0155",
+   "kind": "reworded",
+   "question": "What shared goal brought the researchers led by Dr. Evelyn Sinclair together in a high-tech megacity?",
+   "name": "Dr. Evelyn Sinclair",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0155_nn": {
+   "item": "l0155",
+   "kind": "no_name",
+   "question": "In the tale of a gene-altering machine that spawns mutations, what shared ambition drew researchers, tinkerers and idealists to a gleaming futuristic megacity at sunrise?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0157_rw": {
+   "item": "l0157",
+   "kind": "reworded",
+   "question": "What clue made Turner suspect that a shadowy spymaster and a senior official were arranging a clandestine rendezvous?",
+   "name": "Turner",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0157_nn": {
+   "item": "l0157",
+   "kind": "no_name",
+   "question": "In the spy story about a codebreaking bureau hunting a traitor with a bird code name, what encrypted hints in a senior official's exchanges made the agents suspect he would privately rendezvous with the string-pulling mastermind?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0158_rw": {
+   "item": "l0158",
+   "kind": "reworded",
+   "question": "How did Alexandra launch her risky search for answers about the long-vanished legendary wizard, and whom did she recruit in the part of town where magic is commonplace?",
+   "name": "Alexandra",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0158_nn": {
+   "item": "l0158",
+   "kind": "no_name",
+   "question": "How does the skeptical newspaper reporter who gets an anonymous note and a charmed amulet begin her risky inquiry, and which eccentric spellcaster joins her in the magic-steeped part of the city?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0159_rw": {
+   "item": "l0159",
+   "kind": "reworded",
+   "question": "What made Sarah hesitantly say yes to the mysterious man's invitation to join the secretive faction she wanted to unmask?",
+   "name": "Sarah",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0159_nn": {
+   "item": "l0159",
+   "kind": "no_name",
+   "question": "Why does the young woman who took home an old diary from a curio shop and learned of an underground brotherhood hesitantly say yes to a recruiter's invitation to join them as a covert tool?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0160_rw": {
+   "item": "l0160",
+   "kind": "reworded",
+   "question": "What selfless step did Cassia take as vital urban systems fell apart and malevolent powers drew near?",
+   "name": "Cassia",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0160_nn": {
+   "item": "l0160",
+   "kind": "no_name",
+   "question": "In the peaceful future society run by wise elders and helpful machines, what heroic choice does the double-dealing engineer settle on as the sabotaged monorail and other urban systems collapse around her?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.053,
+   "title_words_used": []
+  },
+  "l0161_rw": {
+   "item": "l0161",
+   "kind": "reworded",
+   "question": "Why did Thomas, a footloose youth, head for the quiet valley hamlet?",
+   "name": "Thomas",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0161_nn": {
+   "item": "l0161",
+   "kind": "no_name",
+   "question": "Why did a footloose youth turn up in the valley village of a frail, revered sage whose obsession with ultimate truths was wearing him down?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0163_rw": {
+   "item": "l0163",
+   "kind": "reworded",
+   "question": "What is the Phantom after when he first turns up at daybreak, and what kind of adversary is he?",
+   "name": "Phantom",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0163_nn": {
+   "item": "l0163",
+   "kind": "no_name",
+   "question": "In the cowboy story where the town marshal has killed an outlaw gang leader and wed the woman who inherited a valuable homestead, who is the mysterious newcomer that appears at daybreak coveting her inheritance?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0164_rw": {
+   "item": "l0164",
+   "kind": "reworded",
+   "question": "What inner change does the middle-aged florist Thomas undergo while attending the self-improvement classes?",
+   "name": "Thomas",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0164_nn": {
+   "item": "l0164",
+   "kind": "no_name",
+   "question": "In the story of a middle-aged florist who dreams of a castle chamber with a woven butterfly picture and joins a self-improvement workshop, what suppressed longing surfaces in him as the lessons proceed?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0165_rw": {
+   "item": "l0165",
+   "kind": "reworded",
+   "question": "What admirable trait does the enduring legend celebrate in Jack Slater and his old mentor, who battled the gloom that has plagued their hometown for ages?",
+   "name": "Jack Slater",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0165_nn": {
+   "item": "l0165",
+   "kind": "no_name",
+   "question": "In the noir tale of a retired private eye and his police mentor who fail to catch a crime boss while hunting for a missing woman, what quality does their enduring legend celebrate?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0166_rw": {
+   "item": "l0166",
+   "kind": "reworded",
+   "question": "What varied terrains did Kael and his partner cross on their trek, and what relics of vanished peoples did they come upon?",
+   "name": "Kael",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0166_nn": {
+   "item": "l0166",
+   "kind": "no_name",
+   "question": "In the romantic fantasy where a wind-magic heroine fated by a prophecy teams up with a light-wielding stranger, what striking terrains and puzzling sites do the two of them pass through on their trek?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.062,
+   "title_words_used": []
+  },
+  "l0167_rw": {
+   "item": "l0167",
+   "kind": "reworded",
+   "question": "As time went by, how did Alex and the other scientists make sure their invention stayed out of the hands of greedy outsiders?",
+   "name": "Alex",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0167_nn": {
+   "item": "l0167",
+   "kind": "no_name",
+   "question": "After a physicist defeated a shadowy cabal's leader by rewriting the past, how did he and his collaborators protect their reality-bending device from abuse?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0169_rw": {
+   "item": "l0169",
+   "kind": "reworded",
+   "question": "How did Jack and his colleagues break into the stronghold that was home to the rogue machine intelligence?",
+   "name": "Jack",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0169_nn": {
+   "item": "l0169",
+   "kind": "no_name",
+   "question": "How did a hacker and his crew get inside the stronghold of the rogue artificial intelligence that was sabotaging a metropolis's traffic lights and power supply?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0170_rw": {
+   "item": "l0170",
+   "kind": "reworded",
+   "question": "How were Lucy and her companions able to put an end to the robbery at the financial institution when they were so badly outmatched?",
+   "name": "Lucy",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0170_nn": {
+   "item": "l0170",
+   "kind": "no_name",
+   "question": "How did two suspended cops and a hacker foil a robbery of the city's main financial institution that was meant to fund a political movement, even though they were badly outgunned?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0171_rw": {
+   "item": "l0171",
+   "kind": "reworded",
+   "question": "Once the Serpent King had been toppled, what kind of community did the survivors pledge to establish?",
+   "name": "Serpent King",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0171_nn": {
+   "item": "l0171",
+   "kind": "no_name",
+   "question": "After a clandestine brotherhood's leader, an archaeologist's own son, was toppled, what kind of community did the survivors of the fabled ancient civilization pledge to establish?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0172_rw": {
+   "item": "l0172",
+   "kind": "reworded",
+   "question": "How was Whisker able to rescue the realm from the toxin?",
+   "name": "Whisker",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0172_nn": {
+   "item": "l0172",
+   "kind": "no_name",
+   "question": "After the stolen relic was recovered, how did the gadget-maker of a squad of small rodent heroes rescue their homeland from a toxic brew unleashed by a villainous ruler?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0173_rw": {
+   "item": "l0173",
+   "kind": "reworded",
+   "question": "When the hex started losing its grip, did the eerie disturbances at the mansion Elizabeth had inherited finally come to an end?",
+   "name": "Elizabeth",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0173_nn": {
+   "item": "l0173",
+   "kind": "no_name",
+   "question": "Once a supernatural sleuth's rituals had started loosening the hex on a widow's inherited mansion built over an old graveyard, did the eerie disturbances there finally come to an end?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0174_rw": {
+   "item": "l0174",
+   "kind": "reworded",
+   "question": "Why did Lyra urge the fisherman to remember the bargain the two of them had made?",
+   "name": "Lyra",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0174_nn": {
+   "item": "l0174",
+   "kind": "no_name",
+   "question": "Why did the mermaid who had given a fisherman remarkable fishing luck urge him to recall their agreement to look after the sea once his new riches made him arrogant?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0175_rw": {
+   "item": "l0175",
+   "kind": "reworded",
+   "question": "Why did Sir Liam need to conceal the romance between himself and his sweetheart from everyone else?",
+   "name": "Sir Liam",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0175_nn": {
+   "item": "l0175",
+   "kind": "no_name",
+   "question": "Why did the knight who went on to join a rebellion against a tyrannical monarch and the woman who sneaked into the court dressed as a servant boy keep their romance hidden from everyone?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0176_rw": {
+   "item": "l0176",
+   "kind": "reworded",
+   "question": "What made Lysandra and her fellow protectors drop their reluctance to take on the young activists' clandestine organization?",
+   "name": "Lysandra",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0176_nn": {
+   "item": "l0176",
+   "kind": "no_name",
+   "question": "In a futuristic valley utopia, what made the gifted peacekeepers overcome their reluctance to take on a clandestine club of youthful artists and campaigners?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0177_rw": {
+   "item": "l0177",
+   "kind": "reworded",
+   "question": "What did the collective led by Jameson Black realize about immersive simulations that pushed them beyond mere amusement?",
+   "name": "Jameson Black",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0177_nn": {
+   "item": "l0177",
+   "kind": "no_name",
+   "question": "In a near-future society where immersive simulation is commonplace, what made a circle of coders in a famous coastal city, led by a former hacker, go beyond mere amusement?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0178_rw": {
+   "item": "l0178",
+   "kind": "reworded",
+   "question": "While Edison was still working on his invention, why did the coalition opposing the dictators resort to a last-ditch offensive?",
+   "name": "Edison",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0178_nn": {
+   "item": "l0178",
+   "kind": "no_name",
+   "question": "In the tale of an alternate timeline in which dictators have swallowed most of two continents, why did the coalition resisting them launch a last-ditch fightback while a young inventor secretly built a nuclear weapon?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0179_rw": {
+   "item": "l0179",
+   "kind": "reworded",
+   "question": "As the camp led by Mayor Adams gains ground while its rivals lose popularity, what sweeping changes reach ordinary residents?",
+   "name": "Mayor Adams",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0179_nn": {
+   "item": "l0179",
+   "kind": "no_name",
+   "question": "In the political drama of a visionary mayor facing a hostile traditionalist bloc and a crusading young reporter, what sweeping changes arrive for ordinary residents once the bloc's popularity drains away?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0180_rw": {
+   "item": "l0180",
+   "kind": "reworded",
+   "question": "Why did Vigar, by pledging a society without dread or tyranny, bring his insurgent movement and the government's defenders to the brink of open hostilities?",
+   "name": "Vigar",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.077,
+   "title_words_used": []
+  },
+  "l0180_nn": {
+   "item": "l0180",
+   "kind": "no_name",
+   "question": "In a supposedly perfect utopia ruled by an elected assembly, why did a silver-tongued dissident's pledge of an existence without tyranny drive his followers and the government's defenders to the brink of open hostilities?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.053,
+   "title_words_used": []
+  },
+  "l0181_rw": {
+   "item": "l0181",
+   "kind": "reworded",
+   "question": "What last-ditch move did the secretive brotherhood that had long plotted against Featherstone make once its sway had dwindled?",
+   "name": "Featherstone",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0181_nn": {
+   "item": "l0181",
+   "kind": "no_name",
+   "question": "After many countries rallied behind a goggled inventor of a steam-driven flying vessel, how did the secretive cabal of industrialists and politicians that had plotted against him try to reclaim its slipping sway?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0182_rw": {
+   "item": "l0182",
+   "kind": "reworded",
+   "question": "What daunting challenges did the friends realize were awaiting them as they headed home to their eatery after outwitting Don Pepperoni?",
+   "name": "Don Pepperoni",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0182_nn": {
+   "item": "l0182",
+   "kind": "no_name",
+   "question": "After a retired firefighter and his three talented friends retrieved their restaurant's treasured recipe from a gangster's hideout, what daunting jobs did they realize still awaited them on the journey home?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0184_rw": {
+   "item": "l0184",
+   "kind": "reworded",
+   "question": "What object was Liam given so that he could converse with the surrounding woodland?",
+   "name": "Liam",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0184_nn": {
+   "item": "l0184",
+   "kind": "no_name",
+   "question": "In the tale of a curious village boy who teams up with a talking fox against a sorcerer's curse, what object enables the boy to converse with the surrounding woodland?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0185_rw": {
+   "item": "l0185",
+   "kind": "reworded",
+   "question": "Why were Rosa and her partner so on edge as the showdown with the elusive artifact thief drew near?",
+   "name": "Rosa",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0185_nn": {
+   "item": "l0185",
+   "kind": "no_name",
+   "question": "As a fedora-wearing detective and his veteran partner prepared for the showdown with a thief who stole a meteorite necklace and left coded messages at every scene, why were both so on edge?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0186_rw": {
+   "item": "l0186",
+   "kind": "reworded",
+   "question": "What aim drives the animal champions assembled by Ollie to battle the sinister forces threatening the woodland?",
+   "name": "Ollie",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0186_nn": {
+   "item": "l0186",
+   "kind": "no_name",
+   "question": "What aim drives a team of woodland animals, assembled by an elderly owl and including a fire-wielding fox and a mouse with sharp hearing, to battle sinister forces?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0187_rw": {
+   "item": "l0187",
+   "kind": "reworded",
+   "question": "What overarching message does the adventure of the team led by Adler convey about mankind's capabilities and the readiness of individuals to defend the planet they cherish?",
+   "name": "Adler",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0187_nn": {
+   "item": "l0187",
+   "kind": "no_name",
+   "question": "In the adventure of an astrophysicist, his computer-scientist daughter and an archaeologist racing a clandestine cabal for an ancient relic, what central lesson emerges about mankind's capabilities and safeguarding the planet?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0188_rw": {
+   "item": "l0188",
+   "kind": "reworded",
+   "question": "What made the monarch play such a hands-on role in raising Eldar?",
+   "name": "Eldar",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0188_nn": {
+   "item": "l0188",
+   "kind": "no_name",
+   "question": "Why did the monarch personally supervise the rearing of a young noble who would master combat at a military academy, develop deep affection for a fierce fellow student and help repel a ruthless conqueror?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0189_rw": {
+   "item": "l0189",
+   "kind": "reworded",
+   "question": "In what way did Samuel exploit the gale to overcome the band of lawbreakers?",
+   "name": "Samuel",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0189_nn": {
+   "item": "l0189",
+   "kind": "no_name",
+   "question": "How did the town lawman, a reformed bandit, use a sudden dust-laden gale during a street shootout to cut down the crew of a man seeking revenge for his slain brother?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0190_rw": {
+   "item": "l0190",
+   "kind": "reworded",
+   "question": "What strict schedule does Horace keep from dawn until bedtime?",
+   "name": "Horace",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0190_nn": {
+   "item": "l0190",
+   "kind": "no_name",
+   "question": "What strict daily schedule did the bachelor who inherited a rickety house from a great-aunt keep before becoming obsessed with a sinister porcelain doll?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0192_rw": {
+   "item": "l0192",
+   "kind": "reworded",
+   "question": "What nagging sense of emptiness troubled James despite his comfortable, uneventful existence?",
+   "name": "James",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0192_nn": {
+   "item": "l0192",
+   "kind": "no_name",
+   "question": "What did the office worker in a busy metropolis, surrounded by devoted relatives and companions, sense was lacking before he bought his wife an antique grandfather clock that trapped them in a repeating day?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0193_rw": {
+   "item": "l0193",
+   "kind": "reworded",
+   "question": "What is Jim best known for, admired by his colleagues and dreaded by crooks?",
+   "name": "Jim",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0193_nn": {
+   "item": "l0193",
+   "kind": "no_name",
+   "question": "Who is the tenacious police sleuth, dreaded by crooks in a huge, busy metropolis, who is hunting the thief that stole a wealthy family's priceless meteorite jewel during an engagement party?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0194_rw": {
+   "item": "l0194",
+   "kind": "reworded",
+   "question": "Why does Thomas rise at such an early hour each morning?",
+   "name": "Thomas",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0194_nn": {
+   "item": "l0194",
+   "kind": "no_name",
+   "question": "Why does the man employed at a pastry shop, who later quits to roam the globe with a free-spirited woman, rise so early each morning?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0195_rw": {
+   "item": "l0195",
+   "kind": "reworded",
+   "question": "How did the public regard Lila and her partner once their deeds came to light?",
+   "name": "Lila",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0195_nn": {
+   "item": "l0195",
+   "kind": "no_name",
+   "question": "How did the public react to the painter and his sweetheart, a crime boss's daughter, once they exposed her father's criminal empire and got him arrested?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0196_rw": {
+   "item": "l0196",
+   "kind": "reworded",
+   "question": "How did Aria, together with her comrades, finally come face to face with the enemy leader?",
+   "name": "Aria",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0196_nn": {
+   "item": "l0196",
+   "kind": "no_name",
+   "question": "How did the young woman who gained elemental abilities from a fallen meteorite, together with her resistance comrades, finally corner the ruthless chief of the sinister organization hunting her?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0197_rw": {
+   "item": "l0197",
+   "kind": "reworded",
+   "question": "What larger scheme did the Eagle uncover behind the secretive network's penetration of the two rival superpowers' spy agencies?",
+   "name": "Eagle",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0197_nn": {
+   "item": "l0197",
+   "kind": "no_name",
+   "question": "What was the ultimate aim of the secret network that planted moles in the spy agencies of both superpowers, as uncovered by the undercover operative posing as a defector?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0198_rw": {
+   "item": "l0198",
+   "kind": "reworded",
+   "question": "What was the party trying to achieve by crossing the arid wasteland with Alistair as their pathfinder?",
+   "name": "Alistair",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0198_nn": {
+   "item": "l0198",
+   "kind": "no_name",
+   "question": "What shared aim bound together the ten-strong party, among them a woman seeking her missing sister and a discharged soldier, as they crossed the blistering sands behind their veteran navigator?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0199_rw": {
+   "item": "l0199",
+   "kind": "reworded",
+   "question": "Why did Jake let his friendship slip away as he grew conceited and set his sights on professional stardom?",
+   "name": "Jake",
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  },
+  "l0199_nn": {
+   "item": "l0199",
+   "kind": "no_name",
+   "question": "Why did the factory owner's basketball-loving son, pushed toward the pros by his father, grow conceited and drift away from his friend, the farmer's son, who was stuck at home managing an ailing father's land?",
+   "name": null,
+   "fails": [],
+   "warns": [],
+   "overlap": 0.0,
+   "title_words_used": []
+  }
+ }
+}

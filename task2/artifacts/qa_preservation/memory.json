@@ -1,0 +1,17 @@
+{
+  "A": {
+    "peak_vram_gb": 11.21,
+    "peak_ram_mb": 6107.4,
+    "gpus": 1
+  },
+  "B": {
+    "peak_vram_gb": 11.34,
+    "peak_ram_mb": 6107.4,
+    "gpus": 1
+  },
+  "C": {
+    "peak_vram_gb": 11.15,
+    "peak_ram_mb": 6107.4,
+    "gpus": 1
+  }
+}

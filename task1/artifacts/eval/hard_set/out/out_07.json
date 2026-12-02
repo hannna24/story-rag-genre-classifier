@@ -1,0 +1,102 @@
+[
+  {
+    "item": "l0085",
+    "reworded": "According to the Zephyrians, what made them want to boost mankind's progress with their superior inventions?",
+    "reworded_name": "Zephyrians",
+    "no_name": "When the extraterrestrial hosts tell the visiting multinational explorers that many similarly developed societies exist, both kindly and menacing ones, what motive do they give for passing their own inventions to mankind?",
+    "false_premise": "Why did Captain Li Wei secretly defect to the ruthless alien conquerors that the crew was fighting?",
+    "false_premise_name": "Captain Li Wei",
+    "why_false": "Captain Li Wei never changes sides: he is the one who proposes staying with the Zephyrians, and the whole crew fights the Nihilists until the Dark Star is defeated.",
+    "note": ""
+  },
+  {
+    "item": "l0086",
+    "reworded": "What motivated Mayor Monroe to devise a conspiracy for reclaiming his authority and ruining his adversary?",
+    "reworded_name": "Mayor Monroe",
+    "no_name": "Why does the manipulative politician who governs half of a divided metropolis, spurned by a mysterious man who could turn crowds with a gesture, start scheming to reclaim his influence and ruin his humble counterpart?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0087",
+    "reworded": "What sort of covert intimidation was aimed at Amelia concerning the wealth she inherited?",
+    "reworded_name": "Amelia",
+    "no_name": "While looking into the friends and foes of a missing wealthy young woman, what secret pressure over her inheritance does the veteran sleuth hired by her household uncover?",
+    "false_premise": "Why did Amelia choose to stage her own disappearance from the mansion?",
+    "false_premise_name": "Amelia",
+    "why_false": "Amelia did not stage anything: she was kidnapped and held bound and gagged in a forger's workshop in a scheme masterminded by Isabella.",
+    "note": ""
+  },
+  {
+    "item": "l0088",
+    "reworded": "Which annual party do Broccoli and the other residents throw to honor their vegan way of life and their care for the planet?",
+    "reworded_name": "Broccoli",
+    "no_name": "In the satire about a tiny vegan town whose beloved soybean-curd supply is later menaced by a city corporation, what is the name of the annual party its residents throw?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0089",
+    "reworded": "Why is Jack convinced that the despotic ruling faction will eventually stage a comeback and dominate the metropolis again?",
+    "reworded_name": "Jack",
+    "no_name": "Why does the hacker whose father was seized by the ruling regime expect it to bounce back someday, even after his team wrecked its thought-manipulating device and the metropolis began to thrive?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0091",
+    "reworded": "Just before Jake spots a spectral lady whose features are concealed, what frightening occurrence jolts him out of sleep?",
+    "reworded_name": "Jake",
+    "no_name": "In the story where a family inherits a derelict mansion, what eerie occurrence jolts the boy out of sleep just before he spots a female apparition whose cascading locks conceal her features?",
+    "false_premise": "How did Isabella manage to flee the blaze that tore through the mansion?",
+    "false_premise_name": "Isabella",
+    "why_false": "Isabella did not escape: she was trapped in the fire that engulfed the mansion and died, and her remains were later found in the charred ruins.",
+    "note": ""
+  },
+  {
+    "item": "l0093",
+    "reworded": "What spurred Evelyn to pour her energy into studying the strange blossoms that locals regarded warily?",
+    "reworded_name": "Evelyn",
+    "no_name": "In the village with fabled iridescent flowers rumored to twist past and future, what makes the sharp-witted local lady raised on those tales so determined to unravel their secret?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0094",
+    "reworded": "What strange ceremony did Professor Puzzle conduct when the troupe came across him in a public garden?",
+    "reworded_name": "Professor Puzzle",
+    "no_name": "Who is the elderly stranger that four joke-telling friends in a little town find in a public garden, conducting an odd ceremony while pondering a brain-teaser written on a scroll?",
+    "false_premise": "Why did Professor Puzzle secretly plot to use the magical orb for his own selfish gain?",
+    "false_premise_name": "Professor Puzzle",
+    "why_false": "Professor Puzzle is the orb's guardian who hid it to protect it from evil forces that wanted to use it for their own gain, and he later offers to teach the friends to spread joy without it.",
+    "note": ""
+  },
+  {
+    "item": "l0095",
+    "reworded": "What prompted Captain Jameson to bring his shipmates over to check out a faraway world?",
+    "reworded_name": "Captain Jameson",
+    "no_name": "Why does the four-person team of a resource-gathering spaceship, sent by a united peaceful humanity and led by a veteran commander, decide to look into a faraway world wracked by storms?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0096",
+    "reworded": "Who is the merciless, formidable chief of the dark-magic cabal whom Alex clashes with inside its stronghold?",
+    "reworded_name": "Alex",
+    "no_name": "Who is the remorseless chief of the dark-magic cabal that a young newcomer to a huge metropolis, a seasoned sleuth and a hunted sorceress confront in a lair beneath the streets?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  }
+]

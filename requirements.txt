@@ -1,0 +1,24 @@
+# --- data, indexing, keyword search (CPU; enough for steps 1-4, BM25 and `--llm none`) ---
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+tokenizers>=0.19
+safetensors>=0.4
+huggingface_hub>=0.23
+bm25s>=0.3.16
+PyStemmer>=3.1
+
+# --- models: embedder, reranker, answer LLM ---
+# Qwen3.5 is a 2026 architecture: use a current transformers (`pip install -U transformers`).
+# The code passes `dtype=` to from_pretrained, which needs transformers >= 4.56.
+# On a GPU machine, install the torch build that matches its CUDA (Kaggle / Colab ship one).
+torch>=2.4
+transformers>=4.56
+accelerate>=1.0              # device_map="auto": splits the LLM across GPUs (Kaggle 2x T4)
+sentence-transformers>=2.7   # Qwen3-Embedding-0.6B (query/document prompts) and bge-reranker-base
+peft>=0.13                   # Task 2: the LoRA adapter (load, switch on/off, train)
+bitsandbytes>=0.45           # Task 2 training only: 4-bit base for QLoRA (GPU)
+
+# --- UI and evaluation ---
+gradio>=5
+psutil>=5.9                  # peak RAM in eval_e2e.py on Windows

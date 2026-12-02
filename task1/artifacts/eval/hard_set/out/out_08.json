@@ -1,0 +1,102 @@
+[
+ {
+  "item": "l0097",
+  "reworded": "As a rare sky event drew near, who was revealed to be the mastermind behind the slayings that Emily and her colleague were probing?",
+  "reworded_name": "Emily",
+  "no_name": "As a rare sky event drew near, who did two big-city detectives expose as the mastermind behind a string of grisly slayings?",
+  "false_premise": "How did John die when the killer's hidden trap made the warehouse collapse?",
+  "false_premise_name": "John",
+  "why_false": "John does not die: he and Emily get through the collapsing warehouse, subdue the killer and are hailed as heroes.",
+  "note": ""
+ },
+ {
+  "item": "l0098",
+  "reworded": "What inner struggle must Thomas go through to beat his nemesis and put everything back in harmony?",
+  "reworded_name": "Thomas",
+  "no_name": "What inner struggle must a middle-aged florist go through to overcome the ancient entity feeding on his town's dread and put everything back in harmony?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0099",
+  "reworded": "How did Li Wei and his two companions cope with the barren wastelands, the wooded highlands and the hostile creatures lurking in them?",
+  "reworded_name": "Li Wei",
+  "no_name": "How did a scholar, a warrior and a thief hunting a mythical firebird for an imperial reward cope with the barren wastelands, the wooded highlands and the hostile creatures lurking in them?",
+  "false_premise": "Why did the emperor have Li Wei thrown into prison after he came back with the mythical firebird?",
+  "false_premise_name": "Li Wei",
+  "why_false": "The emperor is overjoyed when Li Wei returns with the Golden Phoenix and rewards him and his friends with titles of nobility and great wealth; nobody is imprisoned.",
+  "note": ""
+ },
+ {
+  "item": "l0100",
+  "reworded": "In the world where Elara lives, what difference did the arrival of a lightning-fast link between the stars make to how mankind investigates faraway places?",
+  "reworded_name": "Elara",
+  "no_name": "In a near-future world where cities have fused into one giant urban sprawl, what difference did the invention of a lightning-fast link between the stars make to how people investigate faraway places?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0101",
+  "reworded": "What motivated Sarah, a visual artist lured away from a competitor, to take a job at a marketing firm?",
+  "reworded_name": "Sarah",
+  "no_name": "What drove the visual artist lured away from a competing studio to take a job at a big-city marketing firm that later split into two feuding camps?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0102",
+  "reworded": "What alarming revelation, deliberately kept hidden by their predecessors, did Alex and his fellow researchers stumble upon deep inside the algorithm they were perfecting?",
+  "reworded_name": "Alex",
+  "no_name": "What unsettling truth, long hidden by earlier researchers, did the staff of a small computing startup find buried inside the algorithm that shadowy agencies were scrambling to seize?",
+  "false_premise": "Why did Dr. Hart turn down the charismatic computer scientist after interviewing him for a place on her team?",
+  "false_premise_name": "Dr. Hart",
+  "why_false": "Dr. Hart is struck by Alex Thompson's confidence at his interview, knows he is the perfect addition to her team and hires him.",
+  "note": ""
+ },
+ {
+  "item": "l0104",
+  "reworded": "Why is Richard overcome with amazement as daybreak spreads across his neighborhood?",
+  "reworded_name": "Richard",
+  "no_name": "Why is the father who left his dull teaching job for an elite private academy overcome with amazement at daybreak years later?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0105",
+  "reworded": "What sorts of damage did Leviathan, a machine intelligence fused from the networked systems of a huge urban area, inflict once it went on a rampage?",
+  "reworded_name": "Leviathan",
+  "no_name": "What kinds of chaos did the machine intelligence fused from a vast urban area's networked systems unleash before a cybersecurity expert and his team were sent to stop it?",
+  "false_premise": "Why did Jack fail to shut down the rogue program that hijacked emergency services across the metropolis?",
+  "false_premise_name": "Jack",
+  "why_false": "Jack succeeds: he and his team fight through the firewalls, reach the core, find the command center and dismantle the AI, and the city returns to normal.",
+  "note": ""
+ },
+ {
+  "item": "l0106",
+  "reworded": "How did Sophia get the better of the devious spellcaster who coveted the royal crown and bring tranquility back to the mystical land?",
+  "reworded_name": "Sophia",
+  "no_name": "How did the imaginative girl who slipped through a hidden portal get the better of a scheming spellcaster eyeing a kind ruler's crown and bring calm back to the world on the other side?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0107",
+  "reworded": "Even though the doctor's breakthrough greatly improved Emily's prospects, why is the patient's sight still not fully recovered?",
+  "reworded_name": "Emily",
+  "no_name": "Why could an eminent ophthalmologist, even after finding a promising remedy, still not fully restore the sight of a young woman poisoned by a rare jungle plant?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ }
+]

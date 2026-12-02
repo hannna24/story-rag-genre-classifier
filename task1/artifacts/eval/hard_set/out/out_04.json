@@ -1,0 +1,102 @@
+[
+ {
+  "item": "l0048",
+  "reworded": "Why did Carlos end up in a one-on-one showdown with the tyrannical commander at the end of his journey?",
+  "reworded_name": "Carlos",
+  "no_name": "Why does the young adventurer carrying nothing but a battered dagger end up in a decisive one-on-one showdown with a tyrant inside a secret stronghold?",
+  "false_premise": "Why did Carlos lose his final duel with the warlord and let him seize the legendary blade?",
+  "false_premise_name": "Carlos",
+  "why_false": "Carlos does not lose: he emerges victorious from the duel with the warlord Alistair, claims the Sword of Valor and returns it to the kingdom.",
+  "note": ""
+ },
+ {
+  "item": "l0049",
+  "reworded": "Once the fabled talisman is gone for good, how does Thomas fill his time?",
+  "reworded_name": "Thomas",
+  "no_name": "How does the orphan who beat his own father and destroyed a time-bending relic pass his remaining years?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0050",
+  "reworded": "What makes Dr. Harrington such a fearsome opponent for the two sleuths who tracked her down?",
+  "reworded_name": "Dr. Harrington",
+  "no_name": "Who is the dangerous rival that the inventor and the notorious thief he took on as an apprentice run into while hunting whoever sabotaged the city's public timepieces and power supply?",
+  "false_premise": "How did Victor and his mentor finally overpower the secret society that was trying to take control of the city?",
+  "false_premise_name": "Victor",
+  "why_false": "They never overpower the secret society (The Cogs): once they see that its vision has some merit, Archibald and Victor choose to join forces with it and form a new alliance.",
+  "note": "The original asks who the adversary is (the answer is her name), but the one allowed name must be Dr. Harrington, so the reworded question asks what makes her the formidable opponent (same sentences of the gold paragraph); no_name keeps the original who-question."
+ },
+ {
+  "item": "l0051",
+  "reworded": "What did Captain William's narrow escape come to mean for later seafarers crossing those stormy seas?",
+  "reworded_name": "Captain William",
+  "no_name": "What did the tale of a veteran mariner's last voyage, when a storm toppled an offshore signal tower and his ship was moored to a rocky islet, come to mean for other seafarers?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0053",
+  "reworded": "As the initial vote neared, what signs of the heated rivalry between Victoria and her opponent appeared around town and in the news?",
+  "reworded_name": "Victoria",
+  "no_name": "Before the initial ballot in a tight presidential race between a young senator championing social justice and a stoic incumbent chasing a third term, what signs of the rivalry showed up around town and in the news?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": "The original asks what the candidates compete for (the presidency, stated in paragraph 0), which the gold paragraph does not say; both questions ask about its main fact instead: banners and posters for either candidate in the streets, media debates and predictions, palpable tension before election day (the first vote, not the later runoff)."
+ },
+ {
+  "item": "l0054",
+  "reworded": "How did Amelia manage to wipe out the wicked wizard and his horde in the climactic showdown?",
+  "reworded_name": "Amelia",
+  "no_name": "After a dark sorcerer snatches a charm that bends time and space from the healer who found an ancient book about it, how does she obliterate him and his whole horde?",
+  "false_premise": "Why did Amelia turn against her companion and side with the dark sorcerer in the final clash?",
+  "false_premise_name": "Amelia",
+  "why_false": "Amelia never betrays anyone: she and Thomas fight together against the sorcerer Malachor, and she destroys him and his army with the power of the amulet.",
+  "note": ""
+ },
+ {
+  "item": "l0055",
+  "reworded": "What gave the people looking into Sarah's death their first glimpse of the vehicle that struck her?",
+  "reworded_name": "Sarah",
+  "no_name": "Which piece of evidence gave the attorney's sleuths their first lead on the vehicle in the hit-and-run that killed a young woman after a night out at an exclusive club?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": "The original asks how the driver was identified, but the gold paragraph only gives the breakthrough (store security footage showing a high-end car; the driver is still not identifiable), so both questions ask about that breakthrough."
+ },
+ {
+  "item": "l0056",
+  "reworded": "How did Jack's handpicked band of loyal followers get to the strongly defended base where the foe kept its provisions?",
+  "reworded_name": "Jack",
+  "no_name": "How did the rebel leader, a former soldier of the regime who deserted, get his small elite group to the regime's strongly defended storehouse of weapons and food?",
+  "false_premise": "Why did the explosives fail to go off when Jack's squad tried to blow up the enemy's main storehouse?",
+  "false_premise_name": "Jack",
+  "why_false": "The explosives do go off: the blast destroys the supply depot and collapses the compound, and the raid turns the tide of the war in favor of the freedom fighters.",
+  "note": ""
+ },
+ {
+  "item": "l0057",
+  "reworded": "What drove corporate magnates and right-wing lawmakers to try to blacken Jack's reputation?",
+  "reworded_name": "Jack",
+  "no_name": "Why did tycoons and right-wing lawmakers try to blacken the reputation of the nation's first working-class head of government, the reformer who built universal healthcare and public housing?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0058",
+  "reworded": "In what way did Thomas and his monk friend aid the villagers once the sorcerer had been vanquished?",
+  "reworded_name": "Thomas",
+  "no_name": "After the widowed carpenter and the wandering monk repelled an exiled sorcerer with a radiance born of prayer, how did the two friends support the villagers in the aftermath?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ }
+]

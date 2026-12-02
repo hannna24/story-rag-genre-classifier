@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+# downloaded at setup (see README, Task 3); our own GGUF conversions in task3/models/ are kept
+task3/runtime/
+task3/models/qwen3.5-4b-q4km/
+task3/models/qwen3-embedding-0.6b/
+task3/.venv-convert/
+# rebuilt only when re-running the indexing steps
+task1/artifacts/chunks_greedy/
+task1/artifacts/chunks_greedy_meta/
+
+# not published
+docs/

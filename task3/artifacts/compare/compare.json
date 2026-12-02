@@ -1,0 +1,756 @@
+{
+ "hardware": {
+  "cpu": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+  "physical_cores": 4,
+  "logical_cores": 8,
+  "ram_gb": 15.8,
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10"
+ },
+ "reps": 5,
+ "ppl_ctx": 512,
+ "ppl_chunks": 20,
+ "ppl_text": {
+  "stories": [
+   52346,
+   92139,
+   165514,
+   165933,
+   517729,
+   645479,
+   765655,
+   811674,
+   901534,
+   953242
+  ],
+  "chars": 69885
+ },
+ "probes": [
+  {
+   "qid": "l0000",
+   "question": "How did Isabella and Giuseppe first meet and fall in love?",
+   "chunk_id": "11542_01",
+   "excerpt": "Story: \"A Tale of Love and Legacy\"\n\nIsabella, being a proud and kind-hearted woman, was not ashamed of her family's misfortune. She believed in the strength of her character and her inner beauty.\n\nOne day, while walking through the city's bustling market, Isabella stumbled upon Giuseppe's studio. She was captivated by the breathtaking beauty of his paintings and was drawn to the artist himself. Giuseppe, on the other hand, was immediately smitten by Isabella's grace and elegance. Their eyes met, and it was love at first sight.\n\nOver the following weeks, Giuseppe and Isabella spent countless hours together, discussing art, life, and their dreams for the future. Their love blossomed, and they knew that they had found something truly special in each other.\n\nUnfortunately, the world outside their idyllic bubble was not as kind. Isabella's father, Antonio, was a proud man who could not accept his daughter's love for a mere painter. He believed that Isabella deserved a husband with wealth, status, and power. Antonio forbade her to see Giuseppe and threatened to disown her if she defied him."
+  },
+  {
+   "qid": "l0004",
+   "question": "Who is the mysterious mastermind behind the heart-related assassinations that the investigators are now trying to stop?",
+   "chunk_id": "26776_05",
+   "excerpt": "Story: \"The Hearts Resilience\"\n\nAs they delved deeper into the heart's complexities, they discovered that \"The Widowmaker\" was not an ordinary disease. It was a man-made concoction, designed to target and kill specific individuals with devastating efficiency.\n\nTheir investigation led them to an enigmatic figure known only as \"The Architect,\" a mastermind who had orchestrated a series of heart-related assassinations in an attempt to control the world's most powerful and influential people. With each new revelation, they became entangled in a dangerous web of intrigue, betrayal, and deception.\n\nIn a race against time, Dr. Thompson and Dr. Harris found themselves caught in a high-stakes game of cat and mouse with their elusive adversary. As they fought to protect their patients and uncover the truth behind \"The Widowmaker,\" they were forced to confront their own fears, doubts, and demons.\n\nAs the stakes grew higher and the danger became more apparent, Dr. Thompson and Dr. Harris's love for one another was tested like never before. They were pushed to the limits of their physical and emotional endurance, grappling with the knowledge that their lives, as well as the lives of their patients, hung in the balance."
+  },
+  {
+   "qid": "l0005",
+   "question": "What assistance did Oculus offer to the council to help them prepare for the upcoming conflict?",
+   "chunk_id": "418200_08",
+   "excerpt": "Story: \"The Chronicles of Whisker Woods\"\n\nIt was a wise old owl named Oculus, who had been watching the council's activities from afar. He had sensed the growing darkness within the woods and had come to offer his assistance in the fight against the forces of evil.\n\nOculus told the council about Vulpes and his plans to take control of the Whisker Woods. He offered to help them gather information about their enemy and to train them in the arts of war and diplomacy, so that they could be better equipped to face the challenges that lay ahead.\n\nThe council, grateful for Oculus's assistance, agreed to work with him in their quest to protect the Whisker Woods. They began to train rigorously, honing their skills in combat and diplomacy, while Oculus used his knowledge to gather intelligence about Vulpes and his followers.\n\nAs the days turned into weeks, and the weeks into months, the council grew stronger and more confident in their abilities. They knew that they would eventually have to face their enemies in a battle for the fate of the Whisker Woods, but they were determined to do whatever it took to protect their home and the creatures that lived within it."
+  },
+  {
+   "qid": "l0006",
+   "question": "What was the most anticipated event at the annual town festival?",
+   "chunk_id": "764757_00",
+   "excerpt": "Story: \"The Mystery of the Missing Cake\"\n\nOnce upon a time in a small town, the annual town festival was in full swing. The most awaited event of the festival was the grand cake cutting ceremony, where a giant cake was prepared for everyone to enjoy.\n\nThis year, a new baker named Mr. Fuzz had taken up the responsibility of baking the cake. As the clock struck midnight, the cake was ready. But when the big day came, Mr. Fuzz announced that the cake had mysteriously disappeared.\n\nThe entire town was shocked. The mayor, Mr. Peabody, formed a team to find the missing cake. After days of investigation, the team discovered that a mischievous squirrel named Chip had hidden the cake in his treehouse.\n\nThe festival was saved when Mr. Fuzz baked another cake. The town was relieved and grateful to the team, and they all enjoyed the new cake. The mystery of the missing cake was finally solved, bringing laughter and joy to the townspeople."
+  },
+  {
+   "qid": "l0008",
+   "question": "How did the legend of Alaric transform the city of Aeternum from a place of despair into a symbol of freedom?",
+   "chunk_id": "526249_07",
+   "excerpt": "Story: \"The Chronicles of the Enigmatic Wanderer\"\n\nThe city flourished under their rule, and its people lived in peace and harmony for many years to come.\n\nAs for Alaric, he continued to wear the golden amulet, a constant reminder of the sacrifices he had made and the power that had been bestowed upon him. He knew that he had been chosen by the amulet for a reason, and that he had a duty to protect and serve the people of Aeternum.\n\nAnd so, the story of Alaric, the Enigmatic Wanderer, was passed down through generations, becoming a symbol of hope and inspiration for all who heard it. The city of Aeternum, once shrouded in darkness and despair, now stood as a beacon of light and freedom, a testament to the power of heroes and the indomitable spirit of those who dare to stand up against tyranny."
+  }
+ ],
+ "models": [
+  {
+   "name": "Qwen3.5-4B-Q4_K_M",
+   "size_gb": 2.55,
+   "bench": [
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_K - Medium",
+     "model_size": 2729969664,
+     "model_n_params": 4205751296,
+     "n_threads": 2,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 34.580517,
+     "stddev_ts": 0.553146,
+     "samples_ts": [
+      35.5538,
+      34.2927,
+      34.5083,
+      34.289,
+      34.2588
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_K - Medium",
+     "model_size": 2729969664,
+     "model_n_params": 4205751296,
+     "n_threads": 2,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 4.51908,
+     "stddev_ts": 2.109319,
+     "samples_ts": [
+      5.74736,
+      0.790204,
+      4.91785,
+      5.48096,
+      5.65902
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_K - Medium",
+     "model_size": 2729969664,
+     "model_n_params": 4205751296,
+     "n_threads": 4,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 43.349669,
+     "stddev_ts": 2.071622,
+     "samples_ts": [
+      43.7225,
+      44.822,
+      43.6725,
+      44.7562,
+      39.7752
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_K - Medium",
+     "model_size": 2729969664,
+     "model_n_params": 4205751296,
+     "n_threads": 4,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 4.647225,
+     "stddev_ts": 0.560414,
+     "samples_ts": [
+      5.21835,
+      4.55273,
+      3.89501,
+      4.38668,
+      5.18335
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_K - Medium",
+     "model_size": 2729969664,
+     "model_n_params": 4205751296,
+     "n_threads": 8,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 47.081217,
+     "stddev_ts": 3.798702,
+     "samples_ts": [
+      41.8904,
+      44.1506,
+      49.8649,
+      49.4399,
+      50.0603
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_K - Medium",
+     "model_size": 2729969664,
+     "model_n_params": 4205751296,
+     "n_threads": 8,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 5.42955,
+     "stddev_ts": 0.189299,
+     "samples_ts": [
+      5.61859,
+      5.43972,
+      5.40093,
+      5.12963,
+      5.55888
+     ]
+    }
+   ],
+   "ppl": {
+    "ppl": 3.2987,
+    "ppl_se": 0.07811,
+    "tokens": 10240,
+    "wall_s": 248.9
+   },
+   "probes": {
+    "answers": [
+     {
+      "qid": "l0000",
+      "wall_s": 17.71,
+      "prompt_n": 284,
+      "predicted_n": 58,
+      "answer": "Isabella and Giuseppe first met when she stumbled upon his studio in the city's bustling market, where she was captivated by his paintings and he was smitten by her grace. Their love blossomed immediately upon their eyes meeting, leading to a period of discussing art and dreams together."
+     },
+     {
+      "qid": "l0004",
+      "wall_s": 12.38,
+      "prompt_n": 303,
+      "predicted_n": 23,
+      "answer": "The mysterious mastermind behind the heart-related assassinations is an enigmatic figure known only as \"The Architect.\""
+     },
+     {
+      "qid": "l0005",
+      "wall_s": 11.5,
+      "prompt_n": 296,
+      "predicted_n": 24,
+      "answer": "Oculus offered to help the council gather information about their enemy and train them in the arts of war and diplomacy."
+     },
+     {
+      "qid": "l0006",
+      "wall_s": 9.2,
+      "prompt_n": 254,
+      "predicted_n": 17,
+      "answer": "The most anticipated event at the annual town festival was the grand cake cutting ceremony."
+     },
+     {
+      "qid": "l0008",
+      "wall_s": 15.54,
+      "prompt_n": 250,
+      "predicted_n": 53,
+      "answer": "The legend transformed the city by turning it from a place of darkness into a beacon of light and freedom, serving as a symbol of hope for generations. This change was attributed to the power of heroes and the indomitable spirit of those who stood against tyranny."
+     }
+    ],
+    "load_s": 5.92,
+    "peak_wset_gb": 4.87
+   }
+  },
+  {
+   "name": "Qwen3.5-4B-Q4_0",
+   "size_gb": 2.41,
+   "bench": [
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_0",
+     "model_size": 2572253184,
+     "model_n_params": 4205751296,
+     "n_threads": 2,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 22.125828,
+     "stddev_ts": 1.352299,
+     "samples_ts": [
+      22.2979,
+      22.5332,
+      21.9425,
+      20.056,
+      23.7996
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_0",
+     "model_size": 2572253184,
+     "model_n_params": 4205751296,
+     "n_threads": 2,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 5.805377,
+     "stddev_ts": 0.453892,
+     "samples_ts": [
+      5.96726,
+      6.15156,
+      5.92788,
+      5.00832,
+      5.97188
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_0",
+     "model_size": 2572253184,
+     "model_n_params": 4205751296,
+     "n_threads": 4,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 30.399959,
+     "stddev_ts": 0.943522,
+     "samples_ts": [
+      30.1597,
+      28.8624,
+      30.7545,
+      31.125,
+      31.0982
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_0",
+     "model_size": 2572253184,
+     "model_n_params": 4205751296,
+     "n_threads": 4,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 6.138239,
+     "stddev_ts": 0.118933,
+     "samples_ts": [
+      6.23381,
+      6.13046,
+      5.94118,
+      6.22881,
+      6.15693
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_0",
+     "model_size": 2572253184,
+     "model_n_params": 4205751296,
+     "n_threads": 8,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 37.12595,
+     "stddev_ts": 0.698963,
+     "samples_ts": [
+      35.9629,
+      37.3079,
+      37.6355,
+      37.0473,
+      37.6761
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 4B Q4_0",
+     "model_size": 2572253184,
+     "model_n_params": 4205751296,
+     "n_threads": 8,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 5.932695,
+     "stddev_ts": 0.171521,
+     "samples_ts": [
+      5.84911,
+      5.67378,
+      6.05236,
+      6.09159,
+      5.99664
+     ]
+    }
+   ],
+   "ppl": {
+    "ppl": 3.3394,
+    "ppl_se": 0.07935,
+    "tokens": 10240,
+    "wall_s": 307.2
+   },
+   "probes": {
+    "answers": [
+     {
+      "qid": "l0000",
+      "wall_s": 18.99,
+      "prompt_n": 284,
+      "predicted_n": 58,
+      "answer": "Isabella and Giuseppe first met when she stumbled upon his studio in the bustling city market, where they instantly fell in love at first sight after exchanging captivated glances. Their romance blossomed over the following weeks as they spent countless hours discussing art, life, and their dreams together."
+     },
+     {
+      "qid": "l0004",
+      "wall_s": 14.19,
+      "prompt_n": 303,
+      "predicted_n": 23,
+      "answer": "The mysterious mastermind behind the heart-related assassinations is an enigmatic figure known only as \"The Architect.\""
+     },
+     {
+      "qid": "l0005",
+      "wall_s": 17.03,
+      "prompt_n": 296,
+      "predicted_n": 45,
+      "answer": "Oculus offered to help the council gather information about their enemy and train them in the arts of war and diplomacy. This preparation allowed the council to grow stronger and more confident in their abilities to protect Whisker Woods."
+     },
+     {
+      "qid": "l0006",
+      "wall_s": 11.59,
+      "prompt_n": 254,
+      "predicted_n": 17,
+      "answer": "The most anticipated event at the annual town festival was the grand cake cutting ceremony."
+     },
+     {
+      "qid": "l0008",
+      "wall_s": 18.44,
+      "prompt_n": 250,
+      "predicted_n": 58,
+      "answer": "The legend transformed the city by turning it from a place of darkness into a beacon of light and freedom, serving as a testament to the power of heroes and the indomitable spirit of those who stood against tyranny. This story became a symbol of hope and inspiration passed down through generations."
+     }
+    ],
+    "load_s": 6.18,
+    "peak_wset_gb": 5.03
+   }
+  },
+  {
+   "name": "Qwen3.5-2B-Q4_K_M",
+   "size_gb": 1.19,
+   "bench": [
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_K - Medium",
+     "model_size": 1269873920,
+     "model_n_params": 1881825088,
+     "n_threads": 2,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 90.826905,
+     "stddev_ts": 1.304181,
+     "samples_ts": [
+      89.9921,
+      93.1332,
+      90.3397,
+      90.5161,
+      90.1535
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_K - Medium",
+     "model_size": 1269873920,
+     "model_n_params": 1881825088,
+     "n_threads": 2,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 12.633377,
+     "stddev_ts": 0.540891,
+     "samples_ts": [
+      13.0048,
+      12.8769,
+      12.7559,
+      12.8504,
+      11.679
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_K - Medium",
+     "model_size": 1269873920,
+     "model_n_params": 1881825088,
+     "n_threads": 4,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 116.619992,
+     "stddev_ts": 6.702863,
+     "samples_ts": [
+      123.719,
+      117.955,
+      121.672,
+      112.231,
+      107.524
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_K - Medium",
+     "model_size": 1269873920,
+     "model_n_params": 1881825088,
+     "n_threads": 4,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 13.036203,
+     "stddev_ts": 0.236884,
+     "samples_ts": [
+      13.0301,
+      13.2092,
+      13.1574,
+      13.1551,
+      12.6292
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_K - Medium",
+     "model_size": 1269873920,
+     "model_n_params": 1881825088,
+     "n_threads": 8,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 126.717961,
+     "stddev_ts": 3.693028,
+     "samples_ts": [
+      123.516,
+      121.964,
+      128.743,
+      129.768,
+      129.599
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_K - Medium",
+     "model_size": 1269873920,
+     "model_n_params": 1881825088,
+     "n_threads": 8,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 12.413731,
+     "stddev_ts": 0.137139,
+     "samples_ts": [
+      12.3697,
+      12.2489,
+      12.3512,
+      12.4978,
+      12.6011
+     ]
+    }
+   ],
+   "ppl": {
+    "ppl": 4.174,
+    "ppl_se": 0.10864,
+    "tokens": 10240,
+    "wall_s": 98.0
+   },
+   "probes": {
+    "answers": [
+     {
+      "qid": "l0000",
+      "wall_s": 6.93,
+      "prompt_n": 284,
+      "predicted_n": 57,
+      "answer": "Isabella and Giuseppe first met in a bustling city market, where Isabella was captivated by Giuseppe's paintings and immediately fell in love with his grace. Their connection blossomed quickly, but Isabella's father, Antonio, forbade their relationship and threatened to disown her."
+     },
+     {
+      "qid": "l0004",
+      "wall_s": 5.11,
+      "prompt_n": 303,
+      "predicted_n": 33,
+      "answer": "The mysterious mastermind behind the heart-related assassinations is \"The Architect,\" a figure who orchestrated a series of killings to control the world's most powerful people."
+     },
+     {
+      "qid": "l0005",
+      "wall_s": 5.45,
+      "prompt_n": 296,
+      "predicted_n": 36,
+      "answer": "Oculus offered the council his assistance in gathering intelligence about their enemy Vulpes and provided training in the arts of war and diplomacy to better equip them for the upcoming conflict."
+     },
+     {
+      "qid": "l0006",
+      "wall_s": 4.5,
+      "prompt_n": 254,
+      "predicted_n": 28,
+      "answer": "The most anticipated event at the annual town festival was the grand cake cutting ceremony, where a giant cake was prepared for everyone to enjoy."
+     },
+     {
+      "qid": "l0008",
+      "wall_s": 7.96,
+      "prompt_n": 250,
+      "predicted_n": 65,
+      "answer": "Alaric's unwavering duty to protect and serve the people of Aeternum, symbolized by his golden amulet, inspired generations to stand against tyranny. His legacy transformed the city from a place of despair into a beacon of hope and freedom, serving as an enduring testament to the power of heroes."
+     }
+    ],
+    "load_s": 3.6,
+    "peak_wset_gb": 2.15
+   }
+  },
+  {
+   "name": "Qwen3.5-2B-Q4_0",
+   "size_gb": 1.13,
+   "bench": [
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_0",
+     "model_size": 1203911936,
+     "model_n_params": 1881825088,
+     "n_threads": 2,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 62.912978,
+     "stddev_ts": 1.758027,
+     "samples_ts": [
+      64.929,
+      63.6154,
+      63.001,
+      62.8989,
+      60.1207
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_0",
+     "model_size": 1203911936,
+     "model_n_params": 1881825088,
+     "n_threads": 2,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 13.59962,
+     "stddev_ts": 0.139367,
+     "samples_ts": [
+      13.4819,
+      13.7999,
+      13.6121,
+      13.6498,
+      13.4545
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_0",
+     "model_size": 1203911936,
+     "model_n_params": 1881825088,
+     "n_threads": 4,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 68.990371,
+     "stddev_ts": 8.839702,
+     "samples_ts": [
+      79.3894,
+      63.3164,
+      57.0461,
+      71.2765,
+      73.9234
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_0",
+     "model_size": 1203911936,
+     "model_n_params": 1881825088,
+     "n_threads": 4,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 11.458352,
+     "stddev_ts": 1.262886,
+     "samples_ts": [
+      11.9521,
+      12.0952,
+      11.902,
+      12.1365,
+      9.20593
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_0",
+     "model_size": 1203911936,
+     "model_n_params": 1881825088,
+     "n_threads": 8,
+     "n_prompt": 512,
+     "n_gen": 0,
+     "avg_ts": 92.96365,
+     "stddev_ts": 2.014871,
+     "samples_ts": [
+      89.8019,
+      93.0169,
+      92.6099,
+      94.9401,
+      94.4495
+     ]
+    },
+    {
+     "build_commit": "b80ec40d0",
+     "build_number": 12845,
+     "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+     "model_type": "qwen35 2B Q4_0",
+     "model_size": 1203911936,
+     "model_n_params": 1881825088,
+     "n_threads": 8,
+     "n_prompt": 0,
+     "n_gen": 64,
+     "avg_ts": 12.685055,
+     "stddev_ts": 0.362175,
+     "samples_ts": [
+      12.3135,
+      13.077,
+      12.9063,
+      12.2859,
+      12.8426
+     ]
+    }
+   ],
+   "ppl": {
+    "ppl": 4.3014,
+    "ppl_se": 0.11358,
+    "tokens": 10240,
+    "wall_s": 151.9
+   },
+   "probes": {
+    "answers": [
+     {
+      "qid": "l0000",
+      "wall_s": 7.37,
+      "prompt_n": 284,
+      "predicted_n": 47,
+      "answer": "Isabella and Giuseppe fell in love at first sight after Isabella stumbled upon Giuseppe's studio in the city's bustling market. Their connection was deepened by their shared passion for art and their subsequent hours discussing life and dreams together."
+     },
+     {
+      "qid": "l0004",
+      "wall_s": 5.91,
+      "prompt_n": 303,
+      "predicted_n": 24,
+      "answer": "The mysterious mastermind behind the heart-related assassinations is \"The Architect,\" a figure known only to the investigators."
+     },
+     {
+      "qid": "l0005",
+      "wall_s": 6.32,
+      "prompt_n": 296,
+      "predicted_n": 28,
+      "answer": "Oculus offered to assist the council by gathering intelligence about the enemy Vulpes and training them in the arts of war and diplomacy."
+     },
+     {
+      "qid": "l0006",
+      "wall_s": 4.96,
+      "prompt_n": 254,
+      "predicted_n": 23,
+      "answer": "The most anticipated event was the grand cake cutting ceremony, where a giant cake was prepared for everyone to enjoy."
+     },
+     {
+      "qid": "l0008",
+      "wall_s": 6.82,
+      "prompt_n": 250,
+      "predicted_n": 49,
+      "answer": "Alaric's unwavering duty to protect and serve the people of Aeternum, symbolized by his golden amulet, ignited a spirit of hope that transformed the city from a place of despair into a beacon of freedom."
+     }
+    ],
+    "load_s": 2.06,
+    "peak_wset_gb": 2.27
+   }
+  }
+ ],
+ "build": 12845,
+ "wall_s": 2473.371367600019
+}

@@ -1,0 +1,224 @@
+{
+  "shift/keyword": {
+    "per_question": [
+      {
+        "qid": "l0001",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 9,
+        "story_rank": 9,
+        "top_hit": "622247_06"
+      },
+      {
+        "qid": "l0009",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "758763_05"
+      },
+      {
+        "qid": "l0027",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "225075_09"
+      },
+      {
+        "qid": "l0050",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 10,
+        "story_rank": 10,
+        "top_hit": "629422_01"
+      },
+      {
+        "qid": "l0053",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": null,
+        "story_rank": 3,
+        "top_hit": "235750_01"
+      },
+      {
+        "qid": "l0083",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": null,
+        "story_rank": null,
+        "top_hit": "407058_10"
+      },
+      {
+        "qid": "l0094",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "206892_00"
+      },
+      {
+        "qid": "l0122",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": null,
+        "story_rank": null,
+        "top_hit": "584681_02"
+      },
+      {
+        "qid": "l0148",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 5,
+        "story_rank": 5,
+        "top_hit": "203378_11"
+      },
+      {
+        "qid": "l0173",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "776721_04"
+      },
+      {
+        "qid": "l0193",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "308378_00"
+      },
+      {
+        "qid": "l0194",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "366724_00"
+      }
+    ],
+    "latency_ms_median": 1.5,
+    "latency_ms_p95": 3.29,
+    "recall@1": 0.5,
+    "recall@5": 0.583,
+    "recall@10": 0.75,
+    "story_recall@5": 0.667,
+    "mrr@10": 0.534,
+    "n": 12,
+    "index": "artifacts/index_shift",
+    "embedder": "sentence-transformers:Qwen/Qwen3-Embedding-0.6B",
+    "dim": 1024
+  },
+  "shift/hybrid": {
+    "per_question": [
+      {
+        "qid": "l0001",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 9,
+        "story_rank": 9,
+        "top_hit": "622247_06"
+      },
+      {
+        "qid": "l0009",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "758763_05"
+      },
+      {
+        "qid": "l0027",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "225075_09"
+      },
+      {
+        "qid": "l0050",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 10,
+        "story_rank": 10,
+        "top_hit": "629422_01"
+      },
+      {
+        "qid": "l0053",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": null,
+        "story_rank": 3,
+        "top_hit": "235750_01"
+      },
+      {
+        "qid": "l0083",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": null,
+        "story_rank": null,
+        "top_hit": "407058_10"
+      },
+      {
+        "qid": "l0094",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "206892_00"
+      },
+      {
+        "qid": "l0122",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": null,
+        "story_rank": null,
+        "top_hit": "584681_02"
+      },
+      {
+        "qid": "l0148",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 5,
+        "story_rank": 5,
+        "top_hit": "203378_11"
+      },
+      {
+        "qid": "l0173",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "776721_04"
+      },
+      {
+        "qid": "l0193",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "308378_00"
+      },
+      {
+        "qid": "l0194",
+        "question_type": "llm",
+        "story_type": "full_story",
+        "chunk_rank": 1,
+        "story_rank": 1,
+        "top_hit": "366724_00"
+      }
+    ],
+    "latency_ms_median": 1.96,
+    "latency_ms_p95": 2.75,
+    "recall@1": 0.5,
+    "recall@5": 0.583,
+    "recall@10": 0.75,
+    "story_recall@5": 0.667,
+    "mrr@10": 0.534,
+    "n": 12,
+    "index": "artifacts/index_shift",
+    "embedder": "sentence-transformers:Qwen/Qwen3-Embedding-0.6B",
+    "dim": 1024
+  }
+}

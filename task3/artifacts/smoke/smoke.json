@@ -1,0 +1,257 @@
+{
+ "hardware": {
+  "cpu": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+  "physical_cores": 4,
+  "logical_cores": 8,
+  "ram_gb": 15.8,
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10"
+ },
+ "model": "Qwen3.5-4B-Q4_K_M.gguf",
+ "model_size_gb": 2.55,
+ "bench": [
+  {
+   "build_commit": "b80ec40d0",
+   "build_number": 12845,
+   "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+   "model_type": "qwen35 4B Q4_K - Medium",
+   "model_size": 2729969664,
+   "model_n_params": 4205751296,
+   "n_threads": 1,
+   "n_prompt": 512,
+   "n_gen": 0,
+   "avg_ts": 19.904008,
+   "stddev_ts": 0.125545,
+   "samples_ts": [
+    20.0489,
+    19.8286,
+    19.8345
+   ]
+  },
+  {
+   "build_commit": "b80ec40d0",
+   "build_number": 12845,
+   "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+   "model_type": "qwen35 4B Q4_K - Medium",
+   "model_size": 2729969664,
+   "model_n_params": 4205751296,
+   "n_threads": 1,
+   "n_prompt": 0,
+   "n_gen": 64,
+   "avg_ts": 4.375108,
+   "stddev_ts": 0.009797,
+   "samples_ts": [
+    4.36772,
+    4.38622,
+    4.37138
+   ]
+  },
+  {
+   "build_commit": "b80ec40d0",
+   "build_number": 12845,
+   "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+   "model_type": "qwen35 4B Q4_K - Medium",
+   "model_size": 2729969664,
+   "model_n_params": 4205751296,
+   "n_threads": 2,
+   "n_prompt": 512,
+   "n_gen": 0,
+   "avg_ts": 34.352669,
+   "stddev_ts": 0.235668,
+   "samples_ts": [
+    34.0823,
+    34.461,
+    34.5147
+   ]
+  },
+  {
+   "build_commit": "b80ec40d0",
+   "build_number": 12845,
+   "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+   "model_type": "qwen35 4B Q4_K - Medium",
+   "model_size": 2729969664,
+   "model_n_params": 4205751296,
+   "n_threads": 2,
+   "n_prompt": 0,
+   "n_gen": 64,
+   "avg_ts": 5.70192,
+   "stddev_ts": 0.038589,
+   "samples_ts": [
+    5.6574,
+    5.72258,
+    5.72578
+   ]
+  },
+  {
+   "build_commit": "b80ec40d0",
+   "build_number": 12845,
+   "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+   "model_type": "qwen35 4B Q4_K - Medium",
+   "model_size": 2729969664,
+   "model_n_params": 4205751296,
+   "n_threads": 4,
+   "n_prompt": 512,
+   "n_gen": 0,
+   "avg_ts": 34.993339,
+   "stddev_ts": 5.174523,
+   "samples_ts": [
+    40.8294,
+    30.9658,
+    33.1848
+   ]
+  },
+  {
+   "build_commit": "b80ec40d0",
+   "build_number": 12845,
+   "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+   "model_type": "qwen35 4B Q4_K - Medium",
+   "model_size": 2729969664,
+   "model_n_params": 4205751296,
+   "n_threads": 4,
+   "n_prompt": 0,
+   "n_gen": 64,
+   "avg_ts": 4.783416,
+   "stddev_ts": 0.501404,
+   "samples_ts": [
+    4.69013,
+    5.32491,
+    4.33521
+   ]
+  },
+  {
+   "build_commit": "b80ec40d0",
+   "build_number": 12845,
+   "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+   "model_type": "qwen35 4B Q4_K - Medium",
+   "model_size": 2729969664,
+   "model_n_params": 4205751296,
+   "n_threads": 8,
+   "n_prompt": 512,
+   "n_gen": 0,
+   "avg_ts": 45.697695,
+   "stddev_ts": 3.988421,
+   "samples_ts": [
+    46.9835,
+    48.8846,
+    41.225
+   ]
+  },
+  {
+   "build_commit": "b80ec40d0",
+   "build_number": 12845,
+   "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+   "model_type": "qwen35 4B Q4_K - Medium",
+   "model_size": 2729969664,
+   "model_n_params": 4205751296,
+   "n_threads": 8,
+   "n_prompt": 0,
+   "n_gen": 64,
+   "avg_ts": 4.939396,
+   "stddev_ts": 0.135918,
+   "samples_ts": [
+    5.08733,
+    4.91081,
+    4.82004
+   ]
+  },
+  {
+   "build_commit": "b80ec40d0",
+   "build_number": 12845,
+   "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+   "model_type": "qwen35 4B Q4_K - Medium",
+   "model_size": 2729969664,
+   "model_n_params": 4205751296,
+   "n_threads": 4,
+   "n_prompt": 2048,
+   "n_gen": 0,
+   "avg_ts": 38.384215,
+   "stddev_ts": 2.072302,
+   "samples_ts": [
+    38.2925,
+    40.5009,
+    36.3593
+   ]
+  },
+  {
+   "build_commit": "b80ec40d0",
+   "build_number": 12845,
+   "cpu_info": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+   "model_type": "qwen35 4B Q4_K - Medium",
+   "model_size": 2729969664,
+   "model_n_params": 4205751296,
+   "n_threads": 4,
+   "n_prompt": 0,
+   "n_gen": 128,
+   "avg_ts": 5.123456,
+   "stddev_ts": 0.683264,
+   "samples_ts": [
+    4.33986,
+    5.5948,
+    5.43571
+   ]
+  }
+ ],
+ "server": {
+  "threads": 4,
+  "ctx": 8192,
+  "load_s": 5.26,
+  "rss_after_load_gb": 4.23,
+  "requests": [
+   {
+    "name": "trivial",
+    "attempt": "cold",
+    "wall_s": 1.05,
+    "prompt_n": 21,
+    "prompt_ms": 825.167,
+    "prefill_tok_s": 25.449393880269085,
+    "predicted_n": 2,
+    "predicted_ms": 196.353,
+    "decode_tok_s": 5.092868456300642,
+    "cache_n": 0,
+    "answer": "Paris"
+   },
+   {
+    "name": "trivial",
+    "attempt": "warm",
+    "wall_s": 0.5,
+    "prompt_n": 4,
+    "prompt_ms": 296.222,
+    "prefill_tok_s": 13.50338597403299,
+    "predicted_n": 2,
+    "predicted_ms": 204.393,
+    "decode_tok_s": 4.892535458650737,
+    "cache_n": 17,
+    "answer": "Paris"
+   },
+   {
+    "name": "story_detail",
+    "attempt": "cold",
+    "wall_s": 16.39,
+    "prompt_n": 299,
+    "prompt_ms": 8199.776,
+    "prefill_tok_s": 36.46441073512252,
+    "predicted_n": 48,
+    "predicted_ms": 8162.292,
+    "decode_tok_s": 5.758186548582187,
+    "cache_n": 0,
+    "answer": "The Reaper is the organization's ruthless enforcer. He is defeated by the friends in a final battle, though he is not explicitly stated to die, only that the friends suffered grievous wounds and lost their friend Mark in the process."
+   },
+   {
+    "name": "story_detail",
+    "attempt": "warm",
+    "wall_s": 9.8,
+    "prompt_n": 4,
+    "prompt_ms": 273.16,
+    "prefill_tok_s": 14.643432420559378,
+    "predicted_n": 48,
+    "predicted_ms": 9499.556,
+    "decode_tok_s": 4.947599656236565,
+    "cache_n": 295,
+    "answer": "The Reaper is the organization's ruthless enforcer. He is defeated by the friends in a final battle, though he is not explicitly stated to die, only that the friends suffered grievous wounds and lost their friend Mark in the process."
+   }
+  ],
+  "rss_end_gb": 4.47,
+  "peak_wset_gb": 4.47
+ },
+ "wall_s": 766.2886686999991
+}

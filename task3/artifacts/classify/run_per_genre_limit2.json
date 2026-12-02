@@ -1,0 +1,18 @@
+{
+ "hardware": {
+  "cpu": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+  "physical_cores": 4,
+  "logical_cores": 8,
+  "ram_gb": 15.8,
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10"
+ },
+ "threads": 8,
+ "subset": "per_genre_limit2",
+ "bin": "llama-b12845",
+ "model": "Qwen3.5-4B-Q4_K_M.gguf",
+ "lora": "genre-lora-qlora3ep-epoch3-f16.gguf",
+ "load_s": 38.74,
+ "peak_wset_gb": 4.54,
+ "wall_s": 95.32431429999997
+}

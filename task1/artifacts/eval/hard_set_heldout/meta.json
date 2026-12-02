@@ -1,0 +1,14 @@
+{
+ "writer": "Claude Sonnet (Claude Code subagents)",
+ "verifier": "Claude Opus (Claude Code subagents)",
+ "items": 70,
+ "written": 140,
+ "rejected": 29,
+ "kept": {
+  "original": 70,
+  "reworded": 53,
+  "no_name": 58,
+  "false_premise": 0
+ },
+ "complete_triples": 50
+}

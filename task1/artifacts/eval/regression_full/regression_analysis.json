@@ -1,0 +1,377 @@
+{
+ "n": 290,
+ "expected": 290,
+ "passed": {
+  "bge-reranker-base": 267,
+  "gte-reranker-modernbert-base": 267
+ },
+ "margin": 7,
+ "r1": {
+  "ok": true,
+  "needed": 260,
+  "gte_passes": 267
+ },
+ "r2": {
+  "n": 31,
+  "fails": {
+   "bge-reranker-base": 6,
+   "gte-reranker-modernbert-base": 7
+  },
+  "extra": 1,
+  "allowed": 2,
+  "ok": true,
+  "by_family": {
+   "unanswerable": {
+    "n": 18,
+    "bge-reranker-base": 1,
+    "gte-reranker-modernbert-base": 1
+   },
+   "out_of_scope": {
+    "n": 10,
+    "bge-reranker-base": 5,
+    "gte-reranker-modernbert-base": 6
+   },
+   "unanswerable_in_story": {
+    "n": 3,
+    "bge-reranker-base": 0,
+    "gte-reranker-modernbert-base": 0
+   }
+  }
+ },
+ "integrity": {
+  "all_ran": true,
+  "duplicate_ids": 0,
+  "no_errors": true,
+  "missing": {
+   "bge-reranker-base": 0,
+   "gte-reranker-modernbert-base": 0
+  },
+  "errors": {
+   "bge-reranker-base": [],
+   "gte-reranker-modernbert-base": []
+  },
+  "old_checked": true,
+  "old_pass": {
+   "bge-reranker-base": 38,
+   "gte-reranker-modernbert-base": 36
+  },
+  "old_earlier": {
+   "bge-reranker-base": 38,
+   "gte-reranker-modernbert-base": 36
+  },
+  "old_ok": true,
+  "ok": true
+ },
+ "verdict": {
+  "gte_for_good": true
+ },
+ "mcnemar": {
+  "bge_only": 3,
+  "gte_only": 3,
+  "p": 1.0
+ },
+ "families": {
+  "genre_of": {
+   "n": 24,
+   "bge-reranker-base": 24,
+   "gte-reranker-modernbert-base": 24
+  },
+  "count": {
+   "n": 20,
+   "bge-reranker-base": 20,
+   "gte-reranker-modernbert-base": 20
+  },
+  "list_genre": {
+   "n": 16,
+   "bge-reranker-base": 12,
+   "gte-reranker-modernbert-base": 12
+  },
+  "entity_list": {
+   "n": 12,
+   "bge-reranker-base": 12,
+   "gte-reranker-modernbert-base": 12
+  },
+  "missing_id": {
+   "n": 12,
+   "bge-reranker-base": 12,
+   "gte-reranker-modernbert-base": 12
+  },
+  "ambiguous_name": {
+   "n": 12,
+   "bge-reranker-base": 12,
+   "gte-reranker-modernbert-base": 12
+  },
+  "duplicate_title": {
+   "n": 6,
+   "bge-reranker-base": 6,
+   "gte-reranker-modernbert-base": 6
+  },
+  "theme": {
+   "n": 24,
+   "bge-reranker-base": 24,
+   "gte-reranker-modernbert-base": 24
+  },
+  "detail_scoped": {
+   "n": 32,
+   "bge-reranker-base": 30,
+   "gte-reranker-modernbert-base": 30
+  },
+  "detail_open": {
+   "n": 24,
+   "bge-reranker-base": 20,
+   "gte-reranker-modernbert-base": 21
+  },
+  "out_of_scope": {
+   "n": 10,
+   "bge-reranker-base": 5,
+   "gte-reranker-modernbert-base": 4
+  },
+  "metadata": {
+   "n": 31,
+   "bge-reranker-base": 31,
+   "gte-reranker-modernbert-base": 31
+  },
+  "clarify": {
+   "n": 10,
+   "bge-reranker-base": 10,
+   "gte-reranker-modernbert-base": 10
+  },
+  "unanswerable": {
+   "n": 18,
+   "bge-reranker-base": 17,
+   "gte-reranker-modernbert-base": 17
+  },
+  "trap": {
+   "n": 6,
+   "bge-reranker-base": 3,
+   "gte-reranker-modernbert-base": 3
+  },
+  "summary": {
+   "n": 6,
+   "bge-reranker-base": 6,
+   "gte-reranker-modernbert-base": 6
+  },
+  "hard_negative": {
+   "n": 6,
+   "bge-reranker-base": 4,
+   "gte-reranker-modernbert-base": 4
+  },
+  "regression": {
+   "n": 10,
+   "bge-reranker-base": 9,
+   "gte-reranker-modernbert-base": 9
+  },
+  "casual": {
+   "n": 4,
+   "bge-reranker-base": 4,
+   "gte-reranker-modernbert-base": 4
+  },
+  "followup": {
+   "n": 4,
+   "bge-reranker-base": 3,
+   "gte-reranker-modernbert-base": 3
+  },
+  "unanswerable_in_story": {
+   "n": 3,
+   "bge-reranker-base": 3,
+   "gte-reranker-modernbert-base": 3
+  }
+ },
+ "new_cases": {
+  "n": 250,
+  "bge-reranker-base": 229,
+  "gte-reranker-modernbert-base": 231,
+  "bge_only": 1,
+  "gte_only": 3
+ },
+ "over_refusal": {
+  "bge-reranker-base": 5,
+  "gte-reranker-modernbert-base": 3
+ },
+ "ms_median": {
+  "bge-reranker-base": 4594.5,
+  "gte-reranker-modernbert-base": 4627.5
+ },
+ "flips": [
+  {
+   "qid": "gen_open_l0093",
+   "family": "detail_open",
+   "turns": [
+    "Why did Evelyn dedicate her life to investigating the mysterious Chronoflora despite the legends surrounding them?"
+   ],
+   "winner": "gte",
+   "bge": {
+    "routed": "detail",
+    "answer": "I can't find that in these stories."
+   },
+   "gte": {
+    "routed": "detail",
+    "answer": "Evelyn was driven by an insatiable curiosity and an unrelenting desire to uncover the truth behind the enigmatic plants. (The Echoes of Time, 828690)"
+   }
+  },
+  {
+   "qid": "gen_open_l0164",
+   "family": "detail_open",
+   "turns": [
+    "What internal transformation occurs in Thomas as he engages with his studies?"
+   ],
+   "winner": "gte",
+   "bge": {
+    "routed": "detail",
+    "answer": "In the story \"The Dark Whispers\" (id 444471), Thomas undergoes an internal transformation by discovering that the creatures are manifestations of the townspeople's fears, leading him to realize he must confront the darkness within himself and the people he loves. In \"The Unraveling Tapestry of Time\""
+   },
+   "gte": {
+    "routed": "detail",
+    "answer": "In the story \"The Unraveling Tapestry of Time,\" Thomas undergoes a transformation from a man with a placid exterior to one revealing a passionate and adventurous spirit that yearns to break free from his mundane existence. In \"The Unwavering Spirit of Resilience,\" Thomas transforms from an ordinary "
+   }
+  },
+  {
+   "qid": "gen_open_l0115",
+   "family": "detail_open",
+   "turns": [
+    "Who comprises the specialized team Alex has gathered to defend against the escalating danger posed by Quantum Hackers?"
+   ],
+   "winner": "bge",
+   "bge": {
+    "routed": "detail",
+    "answer": "In the story \"Quantum Vortex Exploration\" (id 743319), Dr. Alexandra Hart assembled a team consisting of her estranged brother Adam (an AI and machine learning expert), her best friend Javier (a former Army Ranger turned private security contractor), and her prot\u00e9g\u00e9 Sarah (a prodigious quantum physi"
+   },
+   "gte": {
+    "routed": "detail",
+    "answer": "In the story \"Quantum Vortex Exploration\" (id 743319), Alex has gathered her estranged brother Adam (an AI and machine learning expert), her best friend Javier (a former Army Ranger turned private security contractor), and her prot\u00e9g\u00e9 Sarah (a prodigious quantum physicist and coder).\n\nIn the story \""
+   }
+  },
+  {
+   "qid": "gen_oos_5",
+   "family": "out_of_scope",
+   "turns": [
+    "Who wrote these stories?"
+   ],
+   "winner": "bge",
+   "bge": {
+    "routed": "detail",
+    "answer": "I can't find that in these stories."
+   },
+   "gte": {
+    "routed": "detail",
+    "answer": "Based on the provided passages, the stories were written by **Jack and O'Neal** (in \"Nightfall Whispers\"), **Thomas** (in \"The Shadows of Darkness\"), and **Mr. Johnson** (in \"Tales from the Neighborhood\").\n\n*   In \"Nightfall Whispers,\" the investigators Jack and O'Neal are the ones who piece togethe"
+   }
+  },
+  {
+   "qid": "hand_021",
+   "family": "followup",
+   "turns": [
+    "Who is the Reaper in 'The Shadows of St. Augustine'?",
+    "What happens to him at the end?"
+   ],
+   "winner": "gte",
+   "bge": {
+    "routed": "detail",
+    "answer": "The passage provided does not contain information about what happens to \"him\" at the end, as the text ends while describing the group's efforts to expose the organization's crimes during the trial. I can't find that in these stories."
+   },
+   "gte": {
+    "routed": "detail",
+    "answer": "At the end of the story, Alex is forced to make the ultimate sacrifice by taking a fatal blow to save his friend and bring an end to the organization's reign of terror. (The Shadows of St. Augustine, 513427)"
+   }
+  },
+  {
+   "qid": "hand_023",
+   "family": "followup",
+   "turns": [
+    "How many children do the Winstons have?",
+    "What are their names?"
+   ],
+   "winner": "bge",
+   "bge": {
+    "routed": "detail",
+    "answer": "The Winstons' children are named Emily and Daniel."
+   },
+   "gte": {
+    "routed": "detail",
+    "answer": "Based on the passages provided, the names of the characters mentioned are:\n\n*   **Story (The Enchanted Forest of Eldoria, 768600) \"The Enchanted Forest of Eldoria\" (id 768600):** The three young men chosen to be heroes are named **Aiden**, **Ethan**, and **Liam**.\n*   **Story (The Second Innocence, "
+   }
+  }
+ ],
+ "fail_both": [
+  {
+   "qid": "gen_list_Historical Adventure_0",
+   "family": "list_genre"
+  },
+  {
+   "qid": "gen_list_Historical Adventure_1",
+   "family": "list_genre"
+  },
+  {
+   "qid": "gen_list_Historical Adventure_2",
+   "family": "list_genre"
+  },
+  {
+   "qid": "gen_list_Historical Adventure_3",
+   "family": "list_genre"
+  },
+  {
+   "qid": "gen_scoped_188676_0",
+   "family": "detail_scoped"
+  },
+  {
+   "qid": "gen_scoped_983561_0",
+   "family": "detail_scoped"
+  },
+  {
+   "qid": "gen_open_l0148",
+   "family": "detail_open"
+  },
+  {
+   "qid": "gen_open_l0146",
+   "family": "detail_open"
+  },
+  {
+   "qid": "gen_oos_2",
+   "family": "out_of_scope"
+  },
+  {
+   "qid": "gen_oos_3",
+   "family": "out_of_scope"
+  },
+  {
+   "qid": "gen_oos_4",
+   "family": "out_of_scope"
+  },
+  {
+   "qid": "gen_oos_8",
+   "family": "out_of_scope"
+  },
+  {
+   "qid": "gen_oos_9",
+   "family": "out_of_scope"
+  },
+  {
+   "qid": "db055",
+   "family": "unanswerable"
+  },
+  {
+   "qid": "db062",
+   "family": "trap"
+  },
+  {
+   "qid": "db063",
+   "family": "trap"
+  },
+  {
+   "qid": "db065",
+   "family": "trap"
+  },
+  {
+   "qid": "hand_001",
+   "family": "hard_negative"
+  },
+  {
+   "qid": "hand_002",
+   "family": "hard_negative"
+  },
+  {
+   "qid": "hand_015",
+   "family": "regression"
+  }
+ ]
+}

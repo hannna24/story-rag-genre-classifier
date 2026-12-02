@@ -1,0 +1,102 @@
+[
+ {
+  "item": "l0155",
+  "reworded": "What shared goal brought the researchers led by Dr. Evelyn Sinclair together in a high-tech megacity?",
+  "reworded_name": "Dr. Evelyn Sinclair",
+  "no_name": "In the tale of a gene-altering machine that spawns mutations, what shared ambition drew researchers, tinkerers and idealists to a gleaming futuristic megacity at sunrise?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0157",
+  "reworded": "What clue made Turner suspect that a shadowy spymaster and a senior official were arranging a clandestine rendezvous?",
+  "reworded_name": "Turner",
+  "no_name": "In the spy story about a codebreaking bureau hunting a traitor with a bird code name, what encrypted hints in a senior official's exchanges made the agents suspect he would privately rendezvous with the string-pulling mastermind?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0158",
+  "reworded": "How did Alexandra launch her risky search for answers about the long-vanished legendary wizard, and whom did she recruit in the part of town where magic is commonplace?",
+  "reworded_name": "Alexandra",
+  "no_name": "How does the skeptical newspaper reporter who gets an anonymous note and a charmed amulet begin her risky inquiry, and which eccentric spellcaster joins her in the magic-steeped part of the city?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0159",
+  "reworded": "What made Sarah hesitantly say yes to the mysterious man's invitation to join the secretive faction she wanted to unmask?",
+  "reworded_name": "Sarah",
+  "no_name": "Why does the young woman who took home an old diary from a curio shop and learned of an underground brotherhood hesitantly say yes to a recruiter's invitation to join them as a covert tool?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0160",
+  "reworded": "What selfless step did Cassia take as vital urban systems fell apart and malevolent powers drew near?",
+  "reworded_name": "Cassia",
+  "no_name": "In the peaceful future society run by wise elders and helpful machines, what heroic choice does the double-dealing engineer settle on as the sabotaged monorail and other urban systems collapse around her?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0161",
+  "reworded": "Why did Thomas, a footloose youth, head for the quiet valley hamlet?",
+  "reworded_name": "Thomas",
+  "no_name": "Why did a footloose youth turn up in the valley village of a frail, revered sage whose obsession with ultimate truths was wearing him down?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0163",
+  "reworded": "What is the Phantom after when he first turns up at daybreak, and what kind of adversary is he?",
+  "reworded_name": "Phantom",
+  "no_name": "In the cowboy story where the town marshal has killed an outlaw gang leader and wed the woman who inherited a valuable homestead, who is the mysterious newcomer that appears at daybreak coveting her inheritance?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": "The original asks who the dawn villain is, and the answer is his name, Phantom, which is the only character name in the gold paragraph and the one name the reworded question may use. The reworded question therefore asks what he is after and what kind of adversary he is (same paragraph, same event); the no_name question keeps the original 'who' form."
+ },
+ {
+  "item": "l0164",
+  "reworded": "What inner change does the middle-aged florist Thomas undergo while attending the self-improvement classes?",
+  "reworded_name": "Thomas",
+  "no_name": "In the story of a middle-aged florist who dreams of a castle chamber with a woven butterfly picture and joins a self-improvement workshop, what suppressed longing surfaces in him as the lessons proceed?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0165",
+  "reworded": "What admirable trait does the enduring legend celebrate in Jack Slater and his old mentor, who battled the gloom that has plagued their hometown for ages?",
+  "reworded_name": "Jack Slater",
+  "no_name": "In the noir tale of a retired private eye and his police mentor who fail to catch a crime boss while hunting for a missing woman, what quality does their enduring legend celebrate?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": "The original asks why the heroes keep fighting, but the gold paragraph gives no reason; it only says their story will live on as a testament to the indomitable spirit of the heroes who fought the darkness. Both questions therefore ask about the main fact of the paragraph: what quality their legend celebrates."
+ },
+ {
+  "item": "l0166",
+  "reworded": "What varied terrains did Kael and his partner cross on their trek, and what relics of vanished peoples did they come upon?",
+  "reworded_name": "Kael",
+  "no_name": "In the romantic fantasy where a wind-magic heroine fated by a prophecy teams up with a light-wielding stranger, what striking terrains and puzzling sites do the two of them pass through on their trek?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ }
+]

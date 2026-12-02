@@ -1,0 +1,102 @@
+[
+ {
+  "item": "l0145",
+  "reworded": "What emergency prompted Dr. James Hart and his colleagues to start investigating an uncommon, deadly ailment of the circulatory system?",
+  "reworded_name": "Dr. James Hart",
+  "no_name": "Why did a famed physician who treats circulatory disorders and his colleagues begin tackling a baffling, deadly illness that had overrun a huge metropolis?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0146",
+  "reworded": "Who were the fathers of Amelia and of her sweetheart?",
+  "reworded_name": "Amelia",
+  "no_name": "In the anthology's third and final tale, who are the fathers of the bride with the bewitching voice and of her groom at their wedding in a misty valley?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": "The paragraph names only the two fathers, not the mothers, so both questions ask about the fathers."
+ },
+ {
+  "item": "l0147",
+  "reworded": "What standing does Alaric have among his neighbors, and what do they come to him for?",
+  "reworded_name": "Alaric",
+  "no_name": "How do the inhabitants of a peaceful hamlet regard the local who later becomes protector of an eerie melody played by a piano with no pianist, and what do they ask of him?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0148",
+  "reworded": "What message does the saga of Aria send about the untapped abilities of each person and the strength people gain by uniting?",
+  "reworded_name": "Aria",
+  "no_name": "In the space epic where freshly graduated scientists use an ancient relic to defeat militaristic alien invaders, what lesson is drawn about the hidden abilities of each person and what people achieve by uniting?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0149",
+  "reworded": "Where was the hexed book that tormented Emily finally laid to rest?",
+  "reworded_name": "Emily",
+  "no_name": "After a woman sacrifices herself to a dream-devouring monster to end a plague of bad dreams that spill into waking life, where is her reclusive uncle's ancient grimoire finally hidden away?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": "The original asks who buried the tome, but the paragraph only says it was buried deep in the forest and names no one who did it, so both questions ask where the tome ended up (the paragraph's main fact). The paragraph names no character, so the reworded question uses Emily, the protagonist."
+ },
+ {
+  "item": "l0150",
+  "reworded": "What makes Nebiru yearn to abandon the regal residence and roam distant lands?",
+  "reworded_name": "Nebiru",
+  "no_name": "Why does the eager archive clerk of an empire from thousands of years ago, who later finds a secret chamber and a mystical jewel, yearn to visit distant lands?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0151",
+  "reworded": "What does Aron find out about his lineage while roaming the land beside his mythical ally?",
+  "reworded_name": "Aron",
+  "no_name": "While wandering with an exiled divine being in the shape of a sky-blue mythical beast, what does the village headman's only child learn about his ancestors?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0152",
+  "reworded": "What unexpected fallout started to spread through his own era because of the tweaks Alex introduced to bygone events?",
+  "reworded_name": "Alex",
+  "no_name": "After a bookish young man finds an engraved metal gadget in his dead grandfather's attic and uses it to jump back and tweak small choices of his earlier life, what unexpected fallout hits his everyday reality?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0153",
+  "reworded": "According to the old records Sarah digs through, what pushed the community's earliest residents to make their homes there?",
+  "reworded_name": "Sarah",
+  "no_name": "As a hacker, a detective and a journalist decode an alien message from an anonymous parcel, what do they learn about why their community's earliest inhabitants put down roots there?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": "The original asks why that specific location, but the paragraph only says the town was founded by settlers fleeing a great disaster (who were tasked with guarding the world), so both questions ask what drove the founders to settle there (the paragraph's main fact). The paragraph names no character, so the reworded question uses Sarah, one of the three friends."
+ },
+ {
+  "item": "l0154",
+  "reworded": "What nagging doubt about his profession troubles Thomas when his partner announces that she is expecting a baby?",
+  "reworded_name": "Thomas",
+  "no_name": "What nagging doubt about his job troubles the middle-aged architect turned community-theatre actor when his much younger co-star and lover reveals she is expecting a baby?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "story_id": 26550,
+  "verdict": "minor_issue",
+  "issues": [
+   "Attributes the prophesied cataclysm to Morgana; text says Morgana seeks to overthrow the Archmage, the cataclysm comes from a prophecy"
+  ]
+ },
+ {
+  "story_id": 31953,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 34122,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 41405,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 92139,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 101023,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 111554,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 118848,
+  "verdict": "faithful",
+  "issues": []
+ },
+ {
+  "story_id": 154576,
+  "verdict": "minor_issue",
+  "issues": [
+   "Says Elysia and Archimedes \"face\" Alistair; text only says they encounter him, never a confrontation or outcome"
+  ]
+ },
+ {
+  "story_id": 203912,
+  "verdict": "faithful",
+  "issues": []
+ }
+]

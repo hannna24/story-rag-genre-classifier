@@ -1,0 +1,25 @@
+{
+ "n": 157,
+ "exact_label_agreement": 0.949,
+ "good_vs_not_agreement": 0.962,
+ "kappa_good_vs_not": 0.918,
+ "unsupported_agreement": 0.994,
+ "by_type": {
+  "false_premise": {
+   "n": 12,
+   "exact": 1.0
+  },
+  "no_name": {
+   "n": 50,
+   "exact": 0.98
+  },
+  "original": {
+   "n": 46,
+   "exact": 0.913
+  },
+  "reworded": {
+   "n": 49,
+   "exact": 0.939
+  }
+ }
+}

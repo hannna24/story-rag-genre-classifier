@@ -1,0 +1,331 @@
+[
+ {
+  "qid": "l0170_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "they infiltrated the bank and thwarted the heist"
+ },
+ {
+  "qid": "l0157_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "coded messages pointing to a secret meeting"
+ },
+ {
+  "qid": "l0178_nn",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "counterattack stated, reason not given"
+ },
+ {
+  "qid": "l0119_nn",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "says it was a symbol of wealth, not why"
+ },
+ {
+  "qid": "l0193_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "Detective Jameson 'Jim' Hardy"
+ },
+ {
+  "qid": "l0186_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "bring light and hope against darkness"
+ },
+ {
+  "qid": "l0158_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "enters Enchanted Quarter, enlists sorceress Amara"
+ },
+ {
+  "qid": "l0194_nn",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "wakes at 5 am as routine; reason not stated"
+ },
+ {
+  "qid": "l0151_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "last descendant of Guardians of the Celestial Realm"
+ },
+ {
+  "qid": "l0190_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "roses mornings, books afternoons, tea and gramophone evenings"
+ },
+ {
+  "qid": "l0189_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "used wind and chaos to flank Cutter's gang"
+ },
+ {
+  "qid": "l0153_rw",
+  "answerable": "yes",
+  "specific": "no",
+  "premise": null,
+  "reason": "answer present (fleeing disaster) but question too generic"
+ },
+ {
+  "qid": "l0186_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "bring light and hope against darkness"
+ },
+ {
+  "qid": "l0190_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "daily routine given in full"
+ },
+ {
+  "qid": "l0187_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "human ingenuity/potential, protecting the world"
+ },
+ {
+  "qid": "l0155_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "unlock secrets of evolution, reshape existence"
+ },
+ {
+  "qid": "l0187_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "human ingenuity/potential, protecting the world"
+ },
+ {
+  "qid": "l0142_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "cautionary tale; heroes and villains even in idyllic places"
+ },
+ {
+  "qid": "l0144_rw",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "city 'free' but its feelings are not described"
+ },
+ {
+  "qid": "l0177_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "discovered VR's hidden potential beyond entertainment"
+ },
+ {
+  "qid": "l0128_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "built to explore space and bring back resources"
+ },
+ {
+  "qid": "l0175_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "families were bitter enemies"
+ },
+ {
+  "qid": "l0169_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "battled through layers of encrypted firewalls"
+ },
+ {
+  "qid": "l0171_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "united society free of power-hungry influence"
+ },
+ {
+  "qid": "l0170_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "infiltrated the bank and thwarted the heist"
+ },
+ {
+  "qid": "l0173_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "phenomena subsided, apparitions no longer seen"
+ },
+ {
+  "qid": "l0163_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "the Phantom"
+ },
+ {
+  "qid": "l0167_rw",
+  "answerable": "yes",
+  "specific": "no",
+  "premise": null,
+  "reason": "vague answer; Alex + invention fits many stories"
+ },
+ {
+  "qid": "l0125_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "uncover truth about Alexander's disappearance"
+ },
+ {
+  "qid": "l0160_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "sacrificed her own safety for the city"
+ },
+ {
+  "qid": "l0141_nn",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "says they discovered the mole, not how"
+ },
+ {
+  "qid": "l0147_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "respected philosopher; they seek his counsel"
+ },
+ {
+  "qid": "l0125_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "uncover truth about Alexander's disappearance"
+ },
+ {
+  "qid": "l0182_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "restore reputation, rebuild trust, catch Don Pepperoni"
+ },
+ {
+  "qid": "l0185_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "final chance to catch the Phantom Pharaoh"
+ },
+ {
+  "qid": "l0188_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "king saw potential for him to be a great king"
+ },
+ {
+  "qid": "l0176_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "Free Spirits infiltrated by the Discordians"
+ },
+ {
+  "qid": "l0197_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "provoke US-USSR war to fill power vacuum"
+ },
+ {
+  "qid": "l0199_nn",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "describes arrogance, gives no cause"
+ },
+ {
+  "qid": "l0172_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "Whisker devised an antidote"
+ },
+ {
+  "qid": "l0135_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "continue quest or surrender artifact to the Shadow"
+ },
+ {
+  "qid": "l0165_nn",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "indomitable spirit of the heroes"
+ },
+ {
+  "qid": "l0152_nn",
+  "answerable": "no",
+  "specific": "yes",
+  "premise": null,
+  "reason": "only vague 'ripples'; concrete everyday fallout not given"
+ },
+ {
+  "qid": "l0124_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "integral to Elysium's energy infrastructure, less waste"
+ },
+ {
+  "qid": "l0136_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "friendship and Grandmother Willow's wisdom"
+ },
+ {
+  "qid": "l0157_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "coded messages pointing to a secret meeting"
+ },
+ {
+  "qid": "l0138_rw",
+  "answerable": "yes",
+  "specific": "yes",
+  "premise": null,
+  "reason": "lair in a fortress hidden in caves"
+ }
+]

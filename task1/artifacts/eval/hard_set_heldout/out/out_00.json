@@ -1,0 +1,102 @@
+[
+  {
+    "item": "l0119",
+    "reworded": "Why had the stately mansion that Amelia and her husband would later inherit been regarded for ages as an emblem of riches and success?",
+    "reworded_name": "Amelia",
+    "no_name": "In the ghost story about a young couple who inherit an old mansion where a seafarer's widow still weeps, why had the building been regarded for ages as an emblem of riches?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0120",
+    "reworded": "Why did Thomas brush aside his wife's frightened entreaties to give up his occult practices?",
+    "reworded_name": "Thomas",
+    "no_name": "In the gothic tale of a caretaker who discovers an ancient spell book in the library of a cursed estate, why does he ignore his devout wife's anxious pleas to stop his occult practices?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0122",
+    "reworded": "After Lucifer withdrew, what was the ultimate aim of the exhausted scientists and security staff as they worked to restore civilization?",
+    "reworded_name": "Lucifer",
+    "no_name": "In the story where a sentient machine built as a peace-enforcing weapon wrecks the global economy and is then driven off by an electromagnetic pulse, what ultimate aim guides the exhausted researchers as they restore civilization?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0123",
+    "reworded": "Why did the technicians, researchers and soldiers serving under Captain Reynolds sign up for such a perilous mission?",
+    "reworded_name": "Captain Reynolds",
+    "no_name": "On the spacecraft whose doctor gave up neuroscience and whose first officer is a logic-obsessed alien, what drew the technicians, researchers and soldiers aboard to sign up for the perilous mission?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0124",
+    "reworded": "How did the garbage-fueled generator that Alex co-developed with a colleague reshape the utopian community's power grid?",
+    "reworded_name": "Alex",
+    "no_name": "In the futuristic rainforest utopia, how did the garbage-fueled generator built by two innovators change the community's power grid and its trash volume?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0125",
+    "reworded": "What exactly was Elara trying to accomplish when she ventured down the gloomy backstreets?",
+    "reworded_name": "Elara",
+    "no_name": "In the urban fantasy about a private investigator whose eyes change hue with her mood, what was she trying to accomplish when she ventured down the gloomy backstreets after receiving a cryptic letter?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0126",
+    "reworded": "What timeless values do people in later ages associate with Phoenix and the champions who rescued their land?",
+    "reworded_name": "Phoenix",
+    "no_name": "In the epic where a warrior, an archer, a mage and a healer liberate a radiant life-giving creature from an evil sorcerer, what enduring ideals do later ages draw from that saga?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0127",
+    "reworded": "Why did Lily and her warlock companion head into the gloomy woodland?",
+    "reworded_name": "Lily",
+    "no_name": "In the lighthearted fantasy about a town of witches and ghosts, why do the witch who runs a bakery and the newcomer warlock who turned against a sinister cult head into the gloomy woodland?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0128",
+    "reworded": "For what purpose did humans build the vessel that Captain Jameson would later command?",
+    "reworded_name": "Captain Jameson",
+    "no_name": "In the adventure where a crew answers a distress signal from a stricken alien world and later foils a rogue faction within their own government, why did people originally build their vessel?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": ""
+  },
+  {
+    "item": "l0131",
+    "reworded": "What did Elena swear to do for her rescuers in gratitude once the cursed building collapsed and she was liberated?",
+    "reworded_name": "Elena",
+    "no_name": "In the horror story where a mother follows eerie whispers to a derelict building and, with her husband and kids, rescues the imprisoned spirits, what did their leader promise the family once the structure collapsed?",
+    "false_premise": null,
+    "false_premise_name": null,
+    "why_false": null,
+    "note": "The original question says Elena made the promise to the freed spirits, but in the paragraph she vows to repay the rescuing family by watching over them and keeping them safe from future threats; both questions ask about that vow."
+  }
+]

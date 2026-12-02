@@ -1,0 +1,39 @@
+{
+  "chunks_file": "artifacts/chunks_shift_meta/chunks_meta.jsonl",
+  "stories_file": "artifacts/dataset/stories_clean.jsonl",
+  "n_chunks": 7037,
+  "n_stories": 1000,
+  "n_valid_stories": 999,
+  "sqlite_rows": {
+    "stories": 1000,
+    "chunks": 7037,
+    "entities": 9448,
+    "chunk_entities": 27587
+  },
+  "sqlite_seconds": 0.48,
+  "bm25_documents": 7037,
+  "bm25_seconds": 3.26,
+  "story_vectors_source": {
+    "cards": 0,
+    "full_text": 999
+  },
+  "cards_file": null,
+  "embed_chunks_seconds": 139.1,
+  "embed_stories_seconds": 160.88,
+  "embed_seconds": 299.98,
+  "embed_device": "Tesla T4",
+  "embed_peak_vram_gb": 1.51,
+  "embed_fp16": true,
+  "embedder": "sentence-transformers:Qwen/Qwen3-Embedding-0.6B",
+  "dim": 1024,
+  "query_instruction": "Instruct: Given a question about a short story, retrieve the passage of the story that answers it\nQuery: ",
+  "chunk_vectors": [
+    7037,
+    1024
+  ],
+  "story_vectors": [
+    999,
+    1024
+  ],
+  "vectors_mb": 32.9
+}

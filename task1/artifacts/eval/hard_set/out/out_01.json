@@ -1,0 +1,102 @@
+[
+ {
+  "item": "l0011",
+  "reworded": "Why is the long expedition headed by Captain Sinclair seen as proof of mankind's resilience and of the promise in working alongside aliens?",
+  "reworded_name": "Captain Sinclair",
+  "no_name": "After a flagship sent from an overcrowded homeworld befriends an ancient alien race and saves its sabotaged power plants, why is the ensuing legend held up as proof of mankind's resilience and of alliances with extraterrestrials?",
+  "false_premise": "Why did Captain Sinclair turn down the ancient aliens' offer to share their technology in return for help fixing their damaged power plants?",
+  "false_premise_name": "Captain Sinclair",
+  "why_false": "Captain Sinclair does not turn the offer down: seeing the benefits for humanity, he agrees to the ancient aliens' terms and the crew goes on to work alongside them.",
+  "note": ""
+ },
+ {
+  "item": "l0012",
+  "reworded": "How did Captain Hawkins manage to overcome the lab-grown warrior in single combat?",
+  "reworded_name": "Captain Hawkins",
+  "no_name": "How does the warship's veteran skipper, who has tracked outpost raiders to a hidden asteroid fortress, beat their lab-grown ringleader, who thinks he is a legendary conqueror reborn, in a one-on-one fight?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0013",
+  "reworded": "After the corporation backs down, what does the group led by Emma keep doing to look after the wilderness?",
+  "reworded_name": "Emma",
+  "no_name": "After a small valley town's eco-activists, aided by a double agent inside the polluting company, sabotage its facilities and stage a huge peaceful protest, what do they keep doing afterwards?",
+  "false_premise": "Why did Emma disband her environmental group as soon as the corporation withdrew from the valley?",
+  "false_premise_name": "Emma",
+  "why_false": "The group never disbands: after the corporation agrees to halt its operations in the valley, the Guardians keep working tirelessly to protect the environment and stay vigilant against new threats.",
+  "note": ""
+ },
+ {
+  "item": "l0014",
+  "reworded": "Why does Alaric conclude that his real adversary is inside himself instead of the menacing figure the townsfolk dread?",
+  "reworded_name": "Alaric",
+  "no_name": "Why does the young dreamer whose old book lets him relive the past and glimpse the future decide that his real adversary is the turmoil in his psyche instead of the sinister entity his neighbours dread?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0015",
+  "reworded": "What foreboding message did Dr. Chen translate from the markings carved at the rim of the gravitational abyss?",
+  "reworded_name": "Dr. Chen",
+  "no_name": "On a routine exploration trip to a faraway galaxy, what grim message does the ship's language expert translate from the inscriptions carved around an unfamiliar gravitational abyss?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0016",
+  "reworded": "Why is the urban backdrop where Ryu operates described as a creature that is always awake?",
+  "reworded_name": "Ryu",
+  "no_name": "In the saga of a hacker with a cybernetic body who assembles a small team to stop a corporation's mind-control implants, why is the futuristic urban backdrop portrayed as a creature that is always awake?",
+  "false_premise": "Why did Miko betray her teammates and help her old employer hunt them down?",
+  "false_premise_name": "Miko",
+  "why_false": "Nobody on the team betrays the others: Miko, a former corporate security guard who turned against the corporation, is Ryu's first recruit and the team destroys the Neural Dawn together.",
+  "note": ""
+ },
+ {
+  "item": "l0017",
+  "reworded": "Why did Sarah Thompson come to embody the aspirations of citizens who were shut out by the governing elite?",
+  "reworded_name": "Sarah Thompson",
+  "no_name": "In the city where an authoritarian mayor who has ruled for ten years narrowly wins re-election against a former spy, why does the youth movement's eloquent leader come to embody the aspirations of the marginalized?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ },
+ {
+  "item": "l0018",
+  "reworded": "What did Kael'thas disclose to the explorers about the origins and abilities of the giant vessel in which he had been confined for ages?",
+  "reworded_name": "Kael'thas",
+  "no_name": "When explorers tracing a strange energy signal reach a colossal spacecraft inside a swirling nebula, what does the occupant who was imprisoned there for ages tell them about the craft's origin and abilities?",
+  "false_premise": "Why did Kael'thas betray the explorers and help the renegade officer who ambushed them seize the ancient vessel?",
+  "false_premise_name": "Kael'thas",
+  "why_false": "Kael'thas never betrays the explorers: he warns them about the Shadow's dangers, they defend him against the rogue admiral's ambush, and they then help him return the artifact to its rightful home.",
+  "note": "original_question asks why Kael'thas revealed this, but the gold paragraph only states what he explained (the Shadow is a relic of a long-lost civilization that harnesses Stardust to travel through spacetime), not his motive; the questions therefore ask what he disclosed."
+ },
+ {
+  "item": "l0020",
+  "reworded": "What did the elderly former servant disclose about the sort of person Lady Isabella was in life and about the state of her ghost?",
+  "reworded_name": "Lady Isabella",
+  "no_name": "What does the elderly former servant who calls on a young couple in their inherited ghost-ridden mansion say about the spectral noblewoman's personality and her restless soul?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": "original_question asks which tragic event kept Lady Isabella's spirit trapped, but the gold paragraph does not name that event (Sir William's ship lost at sea is in paragraphs 5-6); the questions ask the main fact of the gold paragraph instead: what the former servant says about Isabella's character and her trapped, restless spirit."
+ },
+ {
+  "item": "l0021",
+  "reworded": "Why will the example set by Aron and his former adversary keep encouraging people centuries from now?",
+  "reworded_name": "Aron",
+  "no_name": "In the dystopian tale where a young mechanic finds a hidden energy source and the assassin sent by venerable rulers to kill him becomes his ally, why will their deeds keep encouraging people centuries from now?",
+  "false_premise": null,
+  "false_premise_name": null,
+  "why_false": null,
+  "note": ""
+ }
+]
