@@ -13,4 +13,4 @@ task1/artifacts/chunks_greedy/
 task1/artifacts/chunks_greedy_meta/
 
 # not published
-docs/
+/docs/
