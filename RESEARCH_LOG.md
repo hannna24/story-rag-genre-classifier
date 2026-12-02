@@ -25,9 +25,9 @@ read in its favour afterwards. Each row links to the full report with the number
 | 9 | Are the eval questions too easy? | new set: reworded and no-name versions of the same questions, plus 40 false-premise ones | recall@5 with bge: 0.98 original → **0.57 reworded → 0.36 no-name** | the real weakness found; drove the next experiments | [hard questions](task1/docs/task1_hard_questions.md) |
 | 10 | Find the story first, then the passage? | rank the 999 stories, rerank only the top-3 stories' chunks | no-name 0.36 → 0.38 (rule needed +10), original 0.98 → 0.85 | **rejected**; showed the gold passage is among the candidates 93% of the time, so **the reranker is the bottleneck** | [story-level search](task1/docs/task1_story_level_search.md) |
 | 11 | A stronger reranker? | Qwen3-Reranker-0.6B, bge-reranker-v2-m3, **gte-reranker-modernbert-base** | gte: reworded 0.57 → 0.77, no-name 0.36 → 0.74 (p < 0.0001), original unchanged; **confirmed on 45 new paired items** (no-name 0.29 → 0.67) | gte passes the retrieval rule | [reranker test](task1/docs/task1_reranker_test.md) |
-| 12 | Does better retrieval give better answers? | full chatbot with bge vs gte, answers graded blind | correct answers on hard questions **50% → 77%**, wrong answers 17 vs 17; but regression cases 36 vs 38 of 40 (rule needed 37) | rule missed by one case → back to bge, and a larger check was planned | [answers check](task1/docs/task1_reranker_e2e.md) |
+| 12 | Does better retrieval give better answers? | full chatbot with bge vs gte, answers graded blind | correct answers on hard questions **50% → 77%**, wrong answers 17 vs 17; but regression cases 36 vs 38 of 40 (rule needed 37) | rule missed by one case → back to bge for a few hours, until a larger check on 290 cases (next row) | [answers check](task1/docs/task1_reranker_e2e.md) |
 | 13 | Is the regression real? | 290 regression cases, both rerankers, scored by the cases' own checks | **267 vs 267**; no-answer cases 7 vs 6 failures (allowed +2) | **gte becomes the reranker** | [regression check](task1/docs/task1_reranker_regression.md) |
-| 14 | An outside approach (adaptive weighted fusion, no reranker)? | tested on our questions | story hit@1 on hard questions 54% vs 84% for our pipeline | **rejected** | [adaptive fusion](task1/docs/task1_adaptive_fusion.md) |
+| 14 | An adaptive weighted fusion search (no reranker)? | tested on our questions | story hit@1 on hard questions 54% vs 84% for our pipeline | **rejected** | [adaptive fusion](task1/docs/task1_adaptive_fusion.md) |
 | 15 | Give the reranker more passages (story expansion)? | add all chunks of gte's best 3 stories | recall@5 on hard questions 76% → 82% (passes), but the passage in the LLM's prompt stays 84% → 84% | **passes the retrieval rule, not adopted** (no gain where it matters) | [story expansion](task1/docs/task1_story_expansion.md) |
 
 ### Why the final approach
@@ -35,8 +35,8 @@ Route every question with the LLM and check what it extracts against SQLite (ID 
 touch vectors). Search detail questions with hybrid BM25 + dense, rerank with **gte**, then give the LLM the best
 chunks with ± 1 neighbour. Hybrid search was chosen because names matter. gte was chosen because, on the hard
 questions, it was the single change that moved both retrieval (+29 points) and correct answers (+26 points), without
-losing any regression cases. The ideas that changed the search itself were rejected by their own rules. Result: 267 of
-290 end-to-end cases pass. Peak VRAM is 11.49 GB of the 24 GB budget.
+losing any regression cases. The ideas that changed how candidates are found (story-first search, adaptive weighting, story expansion) were rejected or not adopted by their own rules. Result: 267 of
+290 end-to-end cases pass. Peak VRAM is 11.49 GB for the chatbot as shipped and 11.34 GB with the Task 2 adapter loaded, of the 24 GB budget.
 Overview: [task1_overview.md](task1/docs/task1_overview.md).
 
 ---
@@ -50,12 +50,12 @@ Overview: [task1_overview.md](task1/docs/task1_overview.md).
 | 2 | How to protect Task 1? | full fine-tuning, merged LoRA, rehearsal with QA data, **adapter switched off for chat** | adapter loaded and off: logit difference **0.0**, 40 / 40 answers word-for-word identical | **adapter off for chat** (proven by measurement, not assumed) |
 | 3 | Classifier form? | LoRA + linear head (first choice) vs **generative** (the model writes the label) | generative shares one prompt and decoder with zero-shot, so before/after differs only in the weights | **generative**, decoding constrained to the 99 names |
 | 4 | Fine-tuning method? | LoRA on a bf16 base vs **QLoRA** (4-bit base) | T4 has no bf16 and 15.6 GB; 4-bit leaves room for full stories (≤ 4,068 tokens) | **QLoRA** r 16 |
-| 5 | Baseline? | zero-shot with the same prompt; TF-IDF + logistic regression | test 0.420 zero-shot; TF-IDF 0.650 on validation | reference points |
+| 5 | Baseline? | zero-shot with the same prompt; TF-IDF + logistic regression | validation: zero-shot 0.41, TF-IDF 0.65 (top 3 0.86, 2 ms per story; 5-fold cross-validation 0.54 ± 0.03); test: zero-shot 0.420 | reference points |
 | 6 | Faster attention kernels? | flash-linear-attention | 6.50 vs 6.11 s/story on T4 (no gain) | not used |
-| 7 | How many epochs? | 1 / 2 / 3, two independent runs | validation 0.610 / 0.720 / **0.750**; run-to-run spread 2–6 points | **run 2, epoch 3**; **test 0.715**, macro F1 0.686 |
+| 7 | How many epochs? | 1 / 2 / 3, validation scored after each | validation 0.610 / 0.720 / **0.750**; epoch 3 adds 3 points, inside the noise of a 100-story validation set | **epoch 3**; **test 0.715** (95% interval 0.65 to 0.77), macro F1 0.686 |
 | 8 | Paragraph-window augmentation? | +790 windows of ~768 tokens | validation 0.760 (rule ≥ 0.77); informational test 0.675 | **not adopted** |
 | 9 | Train on generated stories? | +333 stories written from the dataset's own prompt | best validation 0.770 (rule ≥ 0.80) | **rejected** |
-| 10 | Score all 99 genres, calibrate, average adapters? | 4 adapters | best 0.770 (rule ≥ 0.80) | **rejected**; the right genre is in the top 3 for ~90% of stories |
+| 10 | Score all 99 genres, calibrate, average models? | 4 models | best 0.770 (rule ≥ 0.80) | **rejected**; the right genre is in the top 3 for ~90% of stories |
 | 11 | How sure is 0.715, and what limits it? | confidence intervals; error analysis | most errors are between overlapping labels (Comedy / Satire → Humor, Technological Thriller → Techno-Thriller) | the ceiling is the label set, not the model |
 
 ### Why the final approach
@@ -82,10 +82,11 @@ between near-synonym labels. Full report: [task2_report.md](task2/docs/task2_rep
 | 9 | Server memory? | default vs `--cache-ram 0` (+ fewer checkpoints) | LLM private memory 5.35 → 2.63 GB, same pass rate | adopted; whole system ≈ 3.7 GB | [memory](task3/docs/step5e_llm_memory.md) |
 | 10 | No-LLM routes for exact lookups | Lookup mode (SQLite only) | 0.03–10 ms | adopted | [modes timing](task3/docs/step5f_modes_timing.md) |
 | 11 | Summaries are slow (35–144 s) | write all 999 once offline, audit 30 | summary 0.6 s; audit 26 faithful / 4 minor / 0 major | adopted | [offline summaries](task3/docs/step6_offline_summaries.md) |
-| 12 | Speculative decoding (n-gram, no draft model)? | two settings, re-tested on a quiet laptop | decode 4.69–5.76 vs 4.97–5.32 tok/s (within noise) | **not adopted** | [progress log](task3/docs/task3_progress_log.md) |
+| 12 | Speculative decoding (n-gram, no draft model)? | two settings, re-tested on a quiet laptop | decode 4.69–5.76 vs 4.97–5.32 tok/s (within noise) | **not adopted** | [quiet re-test](task3/docs/step4_cpu_chatbot_q_ng36.md), [progress log](task3/docs/task3_progress_log.md) |
 | 13 | Skip the reranker when hybrid is confident? | margin rules, offline | best rule saves ~1.6 s for −2 points recall@5 | **not adopted** | [rerank skip](task3/docs/step7_rerank_skip.md) |
-| 14 | Prune the context to the best sentences? | top-12 / top-8 sentences | saves up to ~7 s but loses 1–2 of 21 questions | **not adopted** | [prune context](task3/docs/step8_prune_context.md) |
-| 15 | Weight pruning, distillation | considered | no sparse kernels in llama.cpp; both need GPU retraining incl. the adapter | skipped | [progress log](task3/docs/task3_progress_log.md) |
+| 14 | Prune the context to the best sentences? | top-12 / top-8 sentences | saves up to ~7 s but loses 1–2 of 21 questions | **not adopted** | [prune context](task3/docs/step8_prune_context.md), [top 8 on 21 cases](task3/docs/step4_cpu_chatbot_q_prune8.md) |
+| 15 | Weight pruning, distillation | considered | no sparse kernels in llama.cpp; both need GPU retraining incl. the adapter | skipped; distillation not planned (a TF-IDF reference scored 0.65 against the adapter's 0.75) | [progress log](task3/docs/task3_progress_log.md) |
+| 16 | How would it be deployed in production? | one machine vs copies of the three-server stack behind a load balancer | about 100 detail questions an hour per machine is arithmetic (3,600 s ÷ 35.3 s); no load test; only one laptop measured | **recommended plan, not deployed** | [deployment plan](task3/docs/deployment_plan.md) |
 
 ### Why the final approach
 One `llama-server` runs the 4B Q4_K_M with the genre adapter, next to Q8_0 servers for the embedder and the

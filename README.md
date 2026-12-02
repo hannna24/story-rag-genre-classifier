@@ -7,6 +7,7 @@ A chatbot that answers questions about the stories in
 **Start here:**
 - **Research log:** [`RESEARCH_LOG.md`](RESEARCH_LOG.md): what was explored and tried for each task, the evidence,
   and why the final approach was chosen.
+- **Presentation and Word documentation:** submitted separately, not part of this repository.
 - **Task 1:** [`task1/docs/task1_overview.md`](task1/docs/task1_overview.md): assumptions, architecture, model
   choices, measured results, VRAM evidence, limitations, and links to every decision record. Example questions with
   the chatbot's real answers: [`task1/docs/task1_examples.md`](task1/docs/task1_examples.md).
@@ -14,6 +15,7 @@ A chatbot that answers questions about the stories in
   time and hardware, metrics at each stage with figures, proof that Task 1 is preserved, challenges.
 - **Task 3:** [`task3/docs/task3_progress_log.md`](task3/docs/task3_progress_log.md): optimizations, latency
   benchmarks and their method, accuracy / speed trade-offs, memory; one report per step in `task3/docs/`.
+  The deployment plan (recommended, not deployed) is [`task3/docs/deployment_plan.md`](task3/docs/deployment_plan.md).
 
 | | Result |
 |---|---|
@@ -25,6 +27,8 @@ A chatbot that answers questions about the stories in
 | Task 3: CPU chatbot (laptop, 4 cores) | 90% of 40 cases pass (GPU 95%); detail question median 35.3 s, first words after 25.5 s; ID / genre / title lookups 0.03–10 ms |
 | Task 3: CPU classifier | accuracy 0.768 on 99 test stories (GPU 0.747, 94 / 99 identical); median 34 s per story |
 | Task 3: memory | ≈ 3.7 GB RAM for the whole system (LLM + embedder + reranker + app) |
+| Task 3: tried and not adopted | the 2B model (75% pass vs 90%), n-gram speculative decoding (no gain beyond the 7% run-to-run spread), sentence pruning (saves up to ~7 s but loses 2 of 21 answers), skipping the reranker (−2 points of recall@5) |
+| Task 3: deployment | a plan, not deployed: copies of the three-server stack behind a load balancer; about 100 detail questions an hour per machine is arithmetic, not a load test |
 
 ## Setup
 Python 3.11+. Install [Git LFS](https://git-lfs.com) before cloning (`git lfs install`): the Task 2 adapter and
@@ -35,6 +39,8 @@ pip install -r requirements.txt
 ```
 On Windows, use python.org Python (`py`), not MSYS2/MinGW Python: MSYS2 has no PyPI wheels, so pandas and
 tokenizers try to compile from source.
+If a script stops with a `UnicodeEncodeError` on Windows (for example on `--help`), switch the console to UTF-8 first:
+`set PYTHONUTF8=1` (cmd) or `$env:PYTHONUTF8=1` (PowerShell).
 
 The built index is included (`task1/artifacts/index_shift/`: SQLite, BM25 and vectors), so the chatbot runs
 without rebuilding anything. Models (Qwen3.5-4B, Qwen3-Embedding-0.6B, gte-reranker-modernbert-base) are downloaded
@@ -125,8 +131,8 @@ python src/eval/make_examples.py      # rebuilds docs/task1_examples.md from the
 The same Qwen3.5-4B with a **QLoRA adapter** that writes the genre name; decoding is constrained to the 99 genres
 and only the story text is used. The adapter is switched on for classification and off for the chatbot, so Task 1
 runs on the unchanged base model. Run from the project root; Task 2 reads Task 1's cleaned stories
-(`task1/artifacts/dataset/stories_clean.jsonl`) and, for the QA check, Task 1's chatbot. The final adapter (run 2, epoch 3, selected on validation) is
-`task2/artifacts/qlora_3ep/adapters/epoch_3/`; the other runs keep their logs and predictions but not their weights.
+(`task1/artifacts/dataset/stories_clean.jsonl`) and, for the QA check, Task 1's chatbot. The final adapter (epoch 3, selected on validation) is
+`task2/artifacts/qlora_3ep/adapters/epoch_3/`; the later experiments (windows, generated stories) keep their logs and predictions but not their weights.
 
 ```bash
 python task2/src/1_make_splits.py                                                   # CPU
@@ -139,8 +145,17 @@ python task2/src/2_zero_shot.py --split test --adapter task2/artifacts/qlora_3ep
 python task2/src/4_qa_preservation.py --adapter task2/artifacts/qlora_3ep/adapters/epoch_3
 python task2/src/5_make_figures.py                                                  # CPU
 ```
-Training took 2 h 08 min on Kaggle 2× T4, peak 9.2 GB per GPU. Steps 6–9 are the later experiments (generated
-stories, label scoring) described in the report.
+Training took 2 h 08 min on Kaggle 2× T4, peak 9.2 GB per GPU. Steps 6–10 are the later experiments, described in
+the report (sections 8b and 8c):
+
+```bash
+python task2/src/9_tfidf_scores.py                      # CPU: TF-IDF + logistic regression, no LLM
+python task2/src/6_check_synthetic.py --resume          # GPU: the model labels the 333 generated stories
+#   training with them: task2/notebooks/task2_kaggle_synth.ipynb; with windows: 3_train_qlora.py --augment-windows 768
+python task2/src/7_score_all_labels.py --adapter <adapter dir> --name <name> --split val   # GPU: a score for all 99 genres
+python task2/src/8_analyze_label_scores.py --adapters <name> <name> ...                      # CPU: average and correct the scores
+python task2/src/10_confidence_and_ceiling.py           # CPU: confidence intervals and the error analysis
+```
 
 ## Task 3: CPU deployment
 Three llama.cpp servers (no torch at runtime) and the same chatbot code:
@@ -161,12 +176,19 @@ Included, because we made them:
 python task3/src/4_cpu_chatbot.py --stream --tag final     # starts the 3 servers, runs the 40 cases, writes the report
 python task3/src/3_cpu_classify.py --server-args="--cache-ram 0 --ctx-checkpoints 8"   # genre classifier benchmark
 ```
+The tests of the options that were **not** adopted (2B model, n-gram decoding, sentence pruning, skipping the reranker) have
+their reports in `task3/docs/` (`step4_cpu_chatbot_2b.md`, `step4_cpu_chatbot_q_*.md`, `step7_rerank_skip.md`,
+`step8_prune_context.md`) and are summarised in `task3/docs/task3_progress_log.md`. The deployment plan is
+`task3/docs/deployment_plan.md`: it is a recommendation; nothing was deployed beyond the laptop runs above.
+
 Run from the project root. The UI on the CPU stack is `task1/src/chatbot/app.py` (run from `task1/`) with `--llm llamacpp:<url> --embedder llamacpp:<url>
 --rerank llamacpp:<url> --rerank-depth 20 --k 2 --window 1`, against the three running servers.
 
 ## Project layout
 ```
 README.md, requirements.txt
+docs/             not published in this repository (the assessment brief, the final slide deck and the Word
+                  documentation are submitted separately)
 task1/            Task 1 — the chatbot (run its commands from here)
   src/indexing/     pipeline steps 1–4 and 6 (numbered in run order) + story_utils.py
   src/retrieval/    search.py (lookups, BM25, dense, hybrid RRF, context windows), rerank.py (cross-encoder);

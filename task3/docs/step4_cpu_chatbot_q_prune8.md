@@ -1,4 +1,4 @@
-# Task 3 · step 4 — chatbot on CPU, baseline (no latency optimizations yet)
+# Task 3 · quiet-laptop test — sentence pruning, best 8 sentences (21 detail cases)
 
 - Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz, 15.8 GB RAM; power at start: AC 100%, at end: AC 100%
 - Three llama-servers: LLM 8 threads; embedder Q8_0 4 threads; reranker Q8_0 8 threads, top 20 of the hybrid list; torch imported in the app: False

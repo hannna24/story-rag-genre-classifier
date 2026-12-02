@@ -1,4 +1,4 @@
-# Task 3 — CPU deployment: progress log (2026-11-29 → 2026-11-30)
+# Task 3 — CPU deployment: progress log (2026-11-29 → 2026-12-02)
 
 What was done from the start of Task 3, in order: the goal of each step, what happened, what went
 wrong and how it was fixed, the measured results, and what was decided. Every number comes from a
@@ -16,7 +16,7 @@ run whose report is linked; nothing here is estimated unless marked *estimate*.
 | Detail question, time until the user sees text (median) | 47.8 s (full answer at once) | **26.5 s** (streamed first word) |
 | Detail question, total (median / p95) | 47.8 / 94.1 s | 33.6–36.4 / ~59 s |
 | ID / genre / title request | ~4 s (LLM router) | **0.03–10 ms** (Lookup mode, no model) |
-| Story summary, repeated | ~25–145 s each time | **0.0 s** (cached after the first time) |
+| Story summary | 35–144 s (live 4B) | **0.6 s** (all 999 written once, offline, by Claude) |
 | RAM, whole system (private) | > 10 GB demanded → laptop out of memory | **≈ 3.7 GB** |
 | Chatbot quality (40 cases) | GPU 95% pass | CPU 90% pass (2 cases of 40; routes 100% correct) |
 | Genre classifier accuracy (99 test stories) | GPU 0.747 | CPU **0.768** (94/99 identical predictions) |
@@ -26,7 +26,11 @@ Main optimizations applied: 4-bit quantization (Q4_K_M) of the LLM, 8-bit (Q8_0)
 reranker, everything served by llama.cpp (no torch at runtime), one LLM for both tasks with the genre
 adapter switched per request, prompt-prefix caching, reranking only the top 20 candidates, a smaller
 answer context, streaming, a smaller server memory footprint, and two no-router UI modes (Lookup,
-Summarize) with a summary cache.
+Summarize) with 999 summaries written once, offline.
+
+Tested and **not adopted**: the 2B model as the chatbot, sentence-level context pruning, n-gram speculative
+decoding (twice, the second time on a quiet laptop) and skipping the reranker when the search is sure.
+The deployment plan for production is written down but **not deployed** (see the sections after step 5f).
 
 ---
 
@@ -292,6 +296,57 @@ against the servers).
 
 ---
 
+## Step 6 — Summaries written once, offline
+
+**Why:** a live summary by the 4B took 35–144 s on the CPU, and the stories never change.
+**What:** Claude (Sonnet agents) wrote a 3–5 sentence summary for each of the 999 stories, in 50 batches of 20,
+using only the story text; they are stored in `artifacts/cache/summaries.db` with the label
+`precomputed:Claude` and looked up before any live generation. A live summary by the 4B is written only if one is
+missing. **Audit:** 30 random stories read by 3 independent reviewers: 26 faithful, 4 minor slips, 0 major; the 4 errors
+were fixed and re-imported. **Result:** Summarize takes 0.6 s (was 35–144 s); the whole cache is 0.66 MB.
+Report: [step6_offline_summaries.md](step6_offline_summaries.md). Adopted.
+
+## Enhancement tests (2026-11-30 → 2026-12-01)
+
+Each idea was tested on the same cases and judged on pass rate and time. The timings below were taken on a quiet
+laptop (AC power, sleep off, nothing else open); the normal setup was run twice as a control and the two runs differ
+by about 7%, so smaller differences are noise.
+
+**The 2B model as the chatbot** — [step4_cpu_chatbot_2b.md](step4_cpu_chatbot_2b.md). The same 40 cases and settings;
+only the answer model changed (the genre adapter was trained on the 4B, so it was not loaded). Pass 75% (4B 90%),
+correct route 88% (100%), detail question median / p95 21.8 / 42.1 s (35.3 / 68.9 s), first text 16.0 s (25.5 s),
+private memory 2.2 GB (3.7 GB). The router sent 5 of 40 questions the wrong way. **Not used: the 4B stays.**
+
+**Speculative decoding (n-gram, no draft model)** — [first test](step4_cpu_chatbot_t33_ngram.md) (busy laptop, no gain) and
+the quiet re-test ([run 1](step4_cpu_chatbot_q_base.md), [run 2](step4_cpu_chatbot_q_base2.md),
+[n 4 / m 8](step4_cpu_chatbot_q_ng48.md), [n 3 / m 6](step4_cpu_chatbot_q_ng36.md); script `task3/src/run_quiet_batch.sh`).
+Writing speed 4.97 and 5.32 tokens/s without guessing (the two controls), 4.69 and 5.76 with it; 18 of 21 passed in every run.
+The best result is inside the 7% gap between the controls. Probable reason (not tested): the answers are short and use
+new words, so few guesses are right. Only two settings were tried. **Not adopted.**
+
+**Skipping the reranker when the search is sure (offline)** — [step7_rerank_skip.md](step7_rerank_skip.md), 86 questions with
+the saved reranker scores. Best rule: skip 21% of the time, recall@5 0.953 → 0.930, about 1.2–1.6 s saved per question
+(an estimate). **Not adopted; kept as an option.**
+
+**Sentence-level context pruning** — offline [step8_prune_context.md](step8_prune_context.md), then the real model on 21 detail
+cases ([top 8](step4_cpu_chatbot_q_prune8.md), [top 12](step4_cpu_chatbot_q_prune12.md)). Each sentence is scored by the
+summed IDF of the question's content words it contains (no model, no extra server); the best 8 or 12 sentences plus the
+neighbour on each side are kept, inside the reranker's top 2 passages. Pass 18 of 21 today (two runs), 17 with 12 sentences,
+16 with 8; prompt reading 17.3 s → 14.2 s / 10.2 s; median total 41.0 and 35.5 s → 40.8 s / 30.6 s. Saves up to about 7 s but
+loses 2 correct answers. **Not adopted; the code (`src/chatbot/prune.py`, flag `--prune-top`) stays, off by default.**
+
+**Not done:** a distilled router or classifier (it needs GPU training; a TF-IDF reference scored 0.65 on validation against
+0.75 for the adapter, so a small replacement would also lose accuracy) and a per-story state cache for follow-up questions
+(not run). Weight and layer pruning were skipped: llama.cpp has no sparse kernels and layer pruning needs retraining with a
+new adapter.
+
+## Deployment plan (recommended, not deployed)
+
+Written in [deployment_plan.md](deployment_plan.md): one machine runs three llama.cpp servers and the app (3.66 GB of RAM,
+170 s warm-up); more users are served by more machines behind a load balancer. About 100 detail questions an hour per
+machine is **arithmetic** (3,600 s ÷ 35.3 s), not a load test. Not measured: several users at once, any machine other than
+this laptop. The repository has no container image, health-check service or load test.
+
 ## Problems and fixes
 
 | problem | cause | fix |
@@ -307,7 +362,8 @@ against the servers).
 | answer prompt too long (1,384 tokens) | 4 passages each with neighbours | 2 passages with neighbours |
 | LLM server memory up to 9.1 GB | llama-server's default 8 GB host prompt cache + 32 checkpoints/slot | `--cache-ram 0 --ctx-checkpoints 8`, 6,144 ctx/slot |
 | ~4 s router call even for an id or title | every Chat question goes through the LLM router | Lookup and Summarize modes (router kept in Chat) |
-| repeated summaries cost 35–145 s each | whole story read every time | SQLite summary cache |
+| summaries cost 35–144 s each on the first request | the 4B reads the whole story | SQLite cache, then all 999 written once offline (step 6) |
+| speed differences of a few percent looked like gains | identical runs differ by about 7%; a busy laptop and one laptop sleep spoiled earlier runs | AC power, sleep off, nothing else open, the normal setup run twice as a control |
 
 ## Decisions (who, when)
 
@@ -315,7 +371,7 @@ against the servers).
 |---|---|---|
 | 11-29 | runtime: llama.cpp b12845, `llama-server` | proposed, accepted |
 | 11-29 | quantization Q4_K_M (Q4_0 rejected on measurement) | measurement |
-| 11-29 | **4B only** (no 2B) | user |
+| 11-29 | **4B only** (no 2B) — the 2B was tested later, see below | user |
 | 11-29 | **no pruning, no distillation** for now | user |
 | 11-29 | classifier: full story, no length sweep; **99 test stories** (1 per genre), laptop | user |
 | 11-29 | **fix memory first**, then measure the chatbot | user |
@@ -326,6 +382,13 @@ against the servers).
 | 11-30 | server memory setting **M2** | proposed, accepted |
 | 11-30 | **UI modes Chat / Lookup / Summarize; LLM router kept in Chat**; summaries generated on first request and cached | user |
 | 11-30 | router left as is (no grammar / shorter-JSON changes) | user |
+| 11-30 | summaries written once, offline, by Claude (not by the deployed 4B) | user |
+| 11-30 | 2B tested on the 40 cases; **4B stays** | measurement |
+| 11-30 | distilled router / classifier **not planned** (needs GPU training) | user |
+| 11-30 | skipping the reranker: **not adopted**, kept as an option | proposed, accepted |
+| 11-30, 12-01 | n-gram speculative decoding **not adopted** (re-tested on a quiet laptop) | measurement |
+| 12-01 | sentence-level pruning **not adopted**, off by default | measurement |
+| 12-02 | deployment plan: recommended, **not deployed**; no load test | proposed, accepted |
 
 ## Final benchmark — every setting combined
 
@@ -354,19 +417,19 @@ and to the GPU for 5/5; latency unchanged (~30 s per full story).
 
 1. ~~Final 40-case benchmark~~ — done (above).
 2. ~~Classifier RAM re-check with M2~~ — done (above).
-3. Watch the UI stream live against the three servers.
-4. Step 6: deployment (serving setup, Docker, health checks, warm-up, scaling, monitoring) and the
-   Task 3 write-up (optimizations and their effect on latency and quality, benchmark method, accuracy vs
-   speed, what we would do with stricter latency targets and the theoretical limit).
+3. ~~Watch the UI stream live against the three servers~~ — done.
+4. ~~Deployment plan and the Task 3 write-up~~ — written ([deployment_plan.md](deployment_plan.md), the Word documentation and the slides); the plan is not deployed.
+5. Open: a load test with several users at once, a run on a server CPU, converting the gte reranker for llama.cpp
+   (the CPU chatbot still uses bge), a cheaper router, reusing stored passage states (per-story cache), a shorter classifier input.
 
 ## Files
 
 | what | where |
 |---|---|
-| scripts | `task3/src/1_cpu_smoke_test.py`, `2_compare_models.py`, `3_cpu_classify.py`, `4_cpu_chatbot.py`, `5_check_retrieval_backends.py`, `5b_rerank_depth.py`, `6_time_modes.py` |
-| reports | `task3/docs/step1_…` to `step5f_…` (linked above) |
+| scripts | `task3/src/1_cpu_smoke_test.py`, `2_compare_models.py`, `3_cpu_classify.py`, `4_cpu_chatbot.py`, `5_check_retrieval_backends.py`, `5b_rerank_depth.py`, `6_time_modes.py`, `7_rerank_skip.py`, `8_prune_context.py`, `run_quiet_batch.sh` |
+| reports | `task3/docs/step1_…` to `step8_…`, `step4_cpu_chatbot_*.md` (one per run), `deployment_plan.md` (linked above) |
 | raw results | `task3/artifacts/` (predictions, per-case results, server logs) |
 | changed Task 1 code (additive; GPU behaviour unchanged) | `src/chatbot/llm.py` (llamacpp backend, streaming), `src/retrieval/search.py` (embedder override, rerank depth), `src/retrieval/rerank.py` (llamacpp reranker), `src/chatbot/chatbot.py` (embedder / rerank_depth / on_token), `src/chatbot/app.py` (modes, streaming, CPU flags) |
-| new code | `src/chatbot/modes.py`, `tests/test_modes.py` |
+| new code | `src/chatbot/modes.py`, `src/chatbot/prune.py` (off by default), `src/chatbot/claude_summaries.py`, `tests/test_modes.py` |
 | models (gitignored) | `task3/models/` — Qwen3.5-4B Q4_K_M (+ Q4_0, 2B variants from step 2), genre LoRA GGUF, Qwen3-Embedding-0.6B Q8_0, bge-reranker-base Q8_0 |
 | runtime (gitignored) | `task3/runtime/llama-b12845/` (binaries), `task3/runtime/src-b12845/` (conversion scripts), `task3/.venv-convert/` |
