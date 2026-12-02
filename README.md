@@ -2,8 +2,7 @@
 
 A chatbot that answers questions about the stories in
 [FareedKhan/1k_stories_100_genre](https://huggingface.co/datasets/FareedKhan/1k_stories_100_genre) (Task 1), a
-99-genre classifier built on the same LLM (Task 2), and both running on a laptop CPU (Task 3). The brief is
-`docs/Nlp_Task.pdf`.
+99-genre classifier built on the same LLM (Task 2), and both running on a laptop CPU (Task 3).
 
 **Start here:**
 - **Task 1:** [`task1/docs/task1_overview.md`](task1/docs/task1_overview.md): assumptions, architecture, model
@@ -13,7 +12,6 @@ A chatbot that answers questions about the stories in
   time and hardware, metrics at each stage with figures, proof that Task 1 is preserved, challenges.
 - **Task 3:** [`task3/docs/task3_progress_log.md`](task3/docs/task3_progress_log.md): optimizations, latency
   benchmarks and their method, accuracy / speed trade-offs, memory; one report per step in `task3/docs/`.
-- **Slides and full write-up:** `docs/presentation/` (deck and Word documentation).
 
 | | Result |
 |---|---|
@@ -157,8 +155,6 @@ Run from the project root. The UI on the CPU stack is `task1/src/chatbot/app.py`
 ## Project layout
 ```
 README.md, requirements.txt
-docs/             the brief (Nlp_Task.pdf); presentation/ (deck, Word documentation, and one "Questions"
-                  deck per task answering each question the brief asks)
 task1/            Task 1 — the chatbot (run its commands from here)
   src/indexing/     pipeline steps 1–4 and 6 (numbered in run order) + story_utils.py
   src/retrieval/    search.py (lookups, BM25, dense, hybrid RRF, context windows), rerank.py (cross-encoder);

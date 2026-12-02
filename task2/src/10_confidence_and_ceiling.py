@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """
-10_confidence_and_ceiling.py — Task 2, T2-5 (confidence intervals) and T2-3 (why 0.715 is hard to beat)
+10_confidence_and_ceiling.py — Task 2: confidence intervals, and why 0.715 is hard to beat
 =======================================================================================================
 
 CPU only, from predictions already saved on disk (nothing is run on a model). Prints a markdown report and
 writes it to task2/docs/t2_5_confidence_report.md.
 
-T2-5  How sure are we of the numbers on 200 test stories?
+Confidence intervals: how sure are we of the numbers on 200 test stories?
     * accuracy of the final model with a 95% Wilson interval and a 95% bootstrap interval (stories resampled)
     * macro F1 with a bootstrap interval
     * the gain over the zero-shot baseline with a PAIRED bootstrap interval (same stories, same resample) and an
       exact McNemar test (only the stories where exactly one of the two models is right count)
     * the same pair of numbers for final vs the augmented run (informational test from section 8 of the report)
 
-T2-3  What limits the accuracy?
+The ceiling: what limits the accuracy?
     Of the test errors, how many are between labels that overlap in meaning?
     Two readings, kept apart on purpose:
       (a) a RULE: the two names share a word (ignoring "fiction"), e.g. "Psychological Horror" / "Horror"
@@ -141,13 +141,13 @@ def main() -> None:
     other = [e for e in err if e not in either]
 
     L = []
-    L.append("# Task 2 — T2-5 confidence intervals and T2-3 what limits the accuracy (test set, 200 stories)")
+    L.append("# Task 2 — confidence intervals and what limits the accuracy (test set, 200 stories)")
     L.append("")
     L.append("Computed on the laptop by `task2/src/10_confidence_and_ceiling.py` from the saved test predictions "
              f"(no model run). Bootstrap: {REPS:,} resamples of the 200 stories, seed {SEED}; the paired comparisons use the "
              "same resamples for both models.")
     L.append("")
-    L.append("## T2-5 How sure are we of the numbers?")
+    L.append("## How sure are we of the numbers?")
     L.append("")
     L.append("| Quantity | Value | 95% interval | How |")
     L.append("|---|---|---|---|")
@@ -165,10 +165,10 @@ def main() -> None:
     L.append("Reading: the true accuracy of this model on new stories like these is plausibly anywhere in about "
              f"{lo_w:.2f}–{hi_w:.2f}; the gain over zero-shot is far outside that noise. The difference between the final "
              f"model and the augmented run ({d_aug:+.3f}) is inside it, which agrees with the \"no reliable gain\" decision. "
-             "On the 100 validation stories the interval is wider still (0.66–0.83 for 0.750, see the T2-2 report), so "
+             "On the 100 validation stories the interval is wider still (0.66–0.83 for 0.750, see the all-genre scoring report), so "
              "differences of 2–4 points between runs cannot be told apart from chance with 100 or 200 stories.")
     L.append("")
-    L.append("## T2-3 Why 0.715 is hard to beat")
+    L.append("## Why 0.715 is hard to beat")
     L.append("")
     L.append(f"The final model makes {len(err)} errors on {n} test stories. Of these:")
     L.append("")
@@ -183,7 +183,7 @@ def main() -> None:
              "of the loss is label overlap, not a measured score. The rule row is the objective part.")
     L.append("")
     L.append("Evidence from other runs (not recomputed here): on the 100 validation stories the right genre is in the model's "
-             "top 3 for about 90% (T2-2 report, `t2_2_label_scores_report.md`) — so the model usually knows the answer "
+             "top 3 for about 90% (`t2_2_label_scores_report.md`) — so the model usually knows the answer "
              "is one of a few neighbours but cannot choose between them; a TF-IDF baseline with no LLM already "
              "reaches 0.86 top-3 on the same stories.")
     L.append("")
