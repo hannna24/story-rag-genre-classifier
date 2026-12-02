@@ -5,6 +5,8 @@ A chatbot that answers questions about the stories in
 99-genre classifier built on the same LLM (Task 2), and both running on a laptop CPU (Task 3).
 
 **Start here:**
+- **Research log:** [`RESEARCH_LOG.md`](RESEARCH_LOG.md): what was explored and tried for each task, the evidence,
+  and why the final approach was chosen.
 - **Task 1:** [`task1/docs/task1_overview.md`](task1/docs/task1_overview.md): assumptions, architecture, model
   choices, measured results, VRAM evidence, limitations, and links to every decision record. Example questions with
   the chatbot's real answers: [`task1/docs/task1_examples.md`](task1/docs/task1_examples.md).
